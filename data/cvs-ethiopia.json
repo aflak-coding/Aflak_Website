@@ -3215,7 +3215,8 @@
       "ref": "E-312",
       "status": "hidden",
       "xc": 1,
-      "xe": 1
+      "xe": 1,
+      "photo": ""
     },
     {
       "name": "Yegle Tadesse",
@@ -3259,7 +3260,8 @@
       "exp": "new",
       "ref": "E-315",
       "status": "available",
-      "pp": "d60f9f7861bd1a56"
+      "pp": "d60f9f7861bd1a56",
+      "xd": 1
     },
     {
       "name": "Ekram Yimer Yimam",
@@ -3273,7 +3275,8 @@
       "exp": "new",
       "ref": "E-316",
       "status": "available",
-      "pp": "01f9bbe3942d97d0"
+      "pp": "01f9bbe3942d97d0",
+      "xd": 1
     },
     {
       "name": "Fatuma Ahmed Faris",
@@ -3287,7 +3290,8 @@
       "exp": "new",
       "ref": "E-317",
       "status": "available",
-      "pp": "15b744257e1f8f1b"
+      "pp": "15b744257e1f8f1b",
+      "xd": 1
     },
     {
       "name": "Gulima Yimer Yimam",
@@ -3301,7 +3305,8 @@
       "exp": "new",
       "ref": "E-318",
       "status": "available",
-      "pp": "2cf15810c5fd3199"
+      "pp": "2cf15810c5fd3199",
+      "xd": 1
     },
     {
       "name": "Hadya Yirga Fetene",
@@ -3315,7 +3320,8 @@
       "exp": "new",
       "ref": "E-319",
       "status": "available",
-      "pp": "dc77db8bfa496a27"
+      "pp": "dc77db8bfa496a27",
+      "xd": 1
     },
     {
       "name": "Hayat Sindew Ali",
@@ -3329,7 +3335,8 @@
       "exp": "new",
       "ref": "E-320",
       "status": "available",
-      "pp": "f96af6e99b280714"
+      "pp": "f96af6e99b280714",
+      "xd": 1
     },
     {
       "name": "Kemila Ahmed Yasin",
@@ -3343,7 +3350,8 @@
       "exp": "new",
       "ref": "E-321",
       "status": "available",
-      "pp": "888e91612d8b6f88"
+      "pp": "888e91612d8b6f88",
+      "xd": 1
     },
     {
       "name": "Lubaba Beshir Yimer",
@@ -3357,7 +3365,8 @@
       "exp": "new",
       "ref": "E-322",
       "status": "available",
-      "pp": "d8a50bcb6b79e2d9"
+      "pp": "d8a50bcb6b79e2d9",
+      "xd": 1
     },
     {
       "name": "Medina Ahmed Mohammed",
@@ -3371,7 +3380,8 @@
       "exp": "new",
       "ref": "E-323",
       "status": "available",
-      "pp": "8e00014e89d8f2d6"
+      "pp": "8e00014e89d8f2d6",
+      "xd": 1
     },
     {
       "name": "Merema Hussen Muhye",
@@ -3385,7 +3395,8 @@
       "exp": "new",
       "ref": "E-324",
       "status": "available",
-      "pp": "1fca60c9a7a3a0ff"
+      "pp": "1fca60c9a7a3a0ff",
+      "xd": 1
     },
     {
       "name": "Meseret Ali Legese",
@@ -3399,7 +3410,8 @@
       "exp": "new",
       "ref": "E-325",
       "status": "available",
-      "pp": "de5663581015e881"
+      "pp": "de5663581015e881",
+      "xd": 1
     },
     {
       "name": "Meseret Gesese Misganaw",
@@ -3413,7 +3425,8 @@
       "exp": "new",
       "ref": "E-326",
       "status": "available",
-      "pp": "b732d52a123529b2"
+      "pp": "b732d52a123529b2",
+      "xd": 1
     },
     {
       "name": "Nebiyat Ousman Hussen",
@@ -3427,7 +3440,8 @@
       "exp": "new",
       "ref": "E-327",
       "status": "available",
-      "pp": "8ac9ec39f82778ab"
+      "pp": "8ac9ec39f82778ab",
+      "xd": 1
     },
     {
       "name": "Nefisa Awol Asfaw",
@@ -3441,7 +3455,8 @@
       "exp": "new",
       "ref": "E-328",
       "status": "available",
-      "pp": "a61dcc8d31343165"
+      "pp": "a61dcc8d31343165",
+      "xd": 1
     },
     {
       "name": "Seada Muhammed Yimam",
@@ -3455,7 +3470,8 @@
       "exp": "new",
       "ref": "E-329",
       "status": "available",
-      "pp": "94c6de01ef1e1dc3"
+      "pp": "94c6de01ef1e1dc3",
+      "xd": 1
     },
     {
       "name": "Sofia Muhammed Ayalew",
@@ -3469,7 +3485,8 @@
       "exp": "new",
       "ref": "E-330",
       "status": "available",
-      "pp": "8eab7ba9b31710d8"
+      "pp": "8eab7ba9b31710d8",
+      "xd": 1
     },
     {
       "name": "Workabeba Kindu Altaseb",
@@ -3483,7 +3500,8 @@
       "exp": "new",
       "ref": "E-331",
       "status": "hidden",
-      "pp": "f7ebeb650e91d9dd"
+      "pp": "f7ebeb650e91d9dd",
+      "xd": 1
     },
     {
       "name": "Zeyneba Ali Mohammed",
@@ -3497,7 +3515,8 @@
       "exp": "new",
       "ref": "E-332",
       "status": "available",
-      "pp": "170816416ba66f42"
+      "pp": "170816416ba66f42",
+      "xd": 1
     },
     {
       "name": "Zeyneba Nuru Muhammed",
@@ -3511,7 +3530,8 @@
       "exp": "new",
       "ref": "E-333",
       "status": "available",
-      "pp": "aab92f3aa2ba4f4a"
+      "pp": "aab92f3aa2ba4f4a",
+      "xd": 1
     },
     {
       "name": "Zinet Muhammed Seid",
@@ -3525,7 +3545,8 @@
       "exp": "new",
       "ref": "E-334",
       "status": "available",
-      "pp": "d9700840891b6b56"
+      "pp": "d9700840891b6b56",
+      "xd": 1
     },
     {
       "name": "Zumra Mohammed Hussen",
@@ -3539,7 +3560,78 @@
       "exp": "new",
       "ref": "E-335",
       "status": "available",
-      "pp": "42f6f15c6fe7379e"
+      "pp": "42f6f15c6fe7379e",
+      "xd": 1
+    },
+    {
+      "nat": "n4",
+      "name": "Samrawit Habtamu Jejaw",
+      "ref": "E-336",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 23,
+      "exp": "new",
+      "status": "available",
+      "pp": "857f21ec4a4a3bd9",
+      "file": "cvs/ethiopia/SAMRAWIT  HABTAMU  JEJAW.pdf",
+      "photo": "cvs/photos/ethiopia-samrawit-habtamu-jejaw-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Temre Ahmed Muhammed",
+      "ref": "E-337",
+      "job": "svc1",
+      "rel": "m",
+      "st": "s",
+      "age": 30,
+      "exp": "new",
+      "status": "available",
+      "pp": "36a8a010401923fb",
+      "file": "cvs/ethiopia/TEMRE AHMED MUHAMMED (MUSLIM).pdf",
+      "photo": "cvs/photos/ethiopia-temre-ahmed-muhammed-muslim-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Tesfanesh Shumet Ayenew",
+      "ref": "E-338",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 25,
+      "exp": "new",
+      "status": "available",
+      "pp": "f563e975f1c61eea",
+      "file": "cvs/ethiopia/share-1795990954637-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
+      "photo": "cvs/photos/ethiopia-share-1795990954637-temre-ahmed-muhammed-muslim-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Meseret Abate Yizezew",
+      "ref": "E-339",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 24,
+      "exp": "new",
+      "status": "available",
+      "pp": "1a25343ec86c5634",
+      "file": "cvs/ethiopia/share-1795991280522-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
+      "photo": "cvs/photos/ethiopia-share-1795991280522-temre-ahmed-muhammed-muslim-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Tigist Ferede Muche",
+      "ref": "E-340",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 25,
+      "exp": "new",
+      "status": "available",
+      "pp": "d4d7a53b1a8021bc",
+      "file": "cvs/ethiopia/share-1795991556441-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
+      "photo": "cvs/photos/ethiopia-share-1795991556441-temre-ahmed-muhammed-muslim-b.jpg"
     }
   ]
 }
