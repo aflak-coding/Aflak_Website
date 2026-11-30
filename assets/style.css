@@ -410,9 +410,13 @@ body::before{background:linear-gradient(var(--veil),var(--veil)),url("img/site-b
 /* ===== round 13: CV filters, status, footer links, form note ===== */
 .cv-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end;margin:0 0 22px;padding:16px;background:color-mix(in srgb,var(--surface) 88%,transparent);border:1px solid var(--line);border-radius:16px}
 .cv-filters[hidden]{display:none}
-.cv-f{display:grid;gap:4px;font-size:14px;color:var(--muted)}
-.cv-f select{min-height:42px;padding:6px 10px;font-size:15px}
+.cv-f{display:grid;gap:4px;font-size:14px;color:var(--muted);text-align:center}
+.cv-f select{min-height:42px;padding:6px 10px;font-size:15px;text-align:center;text-align-last:center}
 .cv-reset{min-height:42px;padding:6px 14px;font-size:14px}
+.cv-f-acts{display:flex;gap:8px;grid-column:1/-1;justify-content:center}
+.cv-search{flex:0 1 260px;min-height:46px;font-size:16px;font-weight:700}
+.cv-f-acts .cv-reset{flex:0 1 140px;white-space:nowrap}
+@media (max-width:600px){.cv-search{flex:3 2 0}.cv-f-acts .cv-reset{flex:2 1 0;padding:6px 10px}}
 .cv-none{grid-column:1/-1;margin:0;padding:22px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:14px}
 .cv-badge{display:inline-block;margin-top:6px;padding:2px 12px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.7}
 .cv-badge.available{background:#DDF3E6;color:#136B3A}
@@ -569,6 +573,7 @@ html[lang="en"] .flag .nm::after{content:"View CVs \2192"}
 .cv-grid.pg-r{animation:pgInR .45s cubic-bezier(.2,.8,.2,1) both}
 @media (prefers-reduced-motion:reduce){.cv-grid.pg-l,.cv-grid.pg-r{animation:none}}
 @media (max-width:700px){.cv-pager{gap:6px}.cv-pager .pg{min-width:40px;height:40px;padding:0 8px}}
+@media (max-width:380px){.cv-pager{gap:4px}.cv-pager .pg{min-width:34px;height:38px;padding:0 4px}}
 
 /* ===== v29: نافذة بيانات التواصل ===== */
 .pickdlg{width:min(420px,100% - 24px);padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--ink)}
@@ -593,8 +598,8 @@ html[lang="en"] .flag .nm::after{content:"View CVs \2192"}
 
 /* ===== v33: بحث كل الجنسيات + مشاركة النتائج + فلتر العمر من/إلى ===== */
 .all-nat{text-align:center;margin:18px 0 56px}
-.cv-age-in{display:flex;gap:6px}
-.cv-age-in input{width:72px;padding:10px 8px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;text-align:center}
+.cv-age-in{display:flex;gap:6px;justify-content:center}
+.cv-age-in input{flex:1 1 0;min-width:0;width:72px;padding:10px 8px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;text-align:center}
 .cv-age-in input:focus{outline:2px solid var(--hero);outline-offset:1px}
 .cv-share{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;padding:12px;border:1px dashed var(--hero);border-radius:14px;background:color-mix(in srgb,var(--hero) 6%,transparent)}
 .cv-share[hidden]{display:none}
@@ -608,11 +613,19 @@ html[lang="en"] .flag .nm::after{content:"View CVs \2192"}
 #cvDlgPick.cv-off,#cvDlgPick:disabled{opacity:.65;cursor:not-allowed;pointer-events:none}
 
 /* ===== v42: زر كل الجنسيات بخلفية الأعلام ===== */
-.btn-flags{position:relative;overflow:hidden;isolation:isolate;border:0;padding:0;min-width:min(100%,320px);min-height:52px;border-radius:14px;cursor:pointer;color:#fff;font:inherit;font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s}
+.btn-flags{position:relative;overflow:hidden;isolation:isolate;border:0;padding:0;min-width:min(100%,340px);min-height:58px;border-radius:14px;cursor:pointer;color:#fff;font:inherit;font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s}
 .btn-flags:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.26)}
 .btn-flags:focus-visible{outline:3px solid var(--hero);outline-offset:3px}
 .btn-flags .bf-strip{position:absolute;inset:0;display:flex;direction:ltr;z-index:-2}
 .btn-flags .bf-strip svg{flex:1 1 0;min-width:0;height:100%;display:block}
-.btn-flags::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(10,20,30,.52)}
-.btn-flags .bf-t{display:block;padding:14px 28px;font-size:1.05rem;text-shadow:0 1px 4px rgba(0,0,0,.6)}
-@media (max-width:600px){.btn-flags{width:100%}.btn-flags .bf-t{padding:14px 16px}}
+.btn-flags::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(10,20,30,.62)}
+.btn-flags::after{content:"";position:absolute;inset:4px;border:1.5px solid rgba(255,255,255,.55);border-radius:10px;pointer-events:none}
+.btn-flags .bf-in{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px}
+.btn-flags .bf-ic{width:22px;height:22px;flex:none}
+.btn-flags .bf-go{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--teal);font-weight:900;font-size:17px;line-height:1;transition:transform .15s}
+.btn-flags .bf-go::before{content:"\2190"}
+[dir=ltr] .btn-flags .bf-go::before{content:"\2192"}
+.btn-flags:hover .bf-go{transform:translateX(-3px)}
+[dir=ltr] .btn-flags:hover .bf-go{transform:translateX(3px)}
+.btn-flags .bf-t{display:block;font-size:1.1rem;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+@media (max-width:600px){.btn-flags{width:100%}.btn-flags .bf-in{padding:16px 14px}}
