@@ -16,7 +16,7 @@
       addr:"شارع خالد بن الوليد، حي قرطبة، الدور الأول فوق صيدلية كنوز، مكتب 34، الرياض",
       c_hours:"ساعات العمل", hours:"يوميًا من 9 صباحًا حتى 5 مساءً", c_social:"حسابات التواصل", c_map:"فتح في خرائط جوجل", ct_h:"بيانات التواصل", ct_pin:"شركة أفلاك للاستقدام", team_h:"فريق العمل", team_sub:"اختر ما يناسبك وتواصل معنا مباشرة عبر واتساب أو الاتصال.", team_wa:"تواصل عبر واتساب", team_call:"اتصال", ft_support:"لمزيد من الدعم", mail_subj:"استفسار عن خدمات الاستقدام", mail_body:"السلام عليكم،\n\nأرغب في الاستفسار عن خدمات الاستقدام لديكم.\n\nالخدمة المطلوبة:\nالجنسية المفضلة:\nالاسم:\nرقم الجوال:\n\nشكرًا لكم.", msg_team:"السلام عليكم، أود التواصل بخصوص خدمات أفلاك للاستقدام.",
       f_h:"استفسار", f_type:"الخدمة المطلوبة", f_nat:"الجنسية المفضلة", f_name:"الاسم", f_phone:"رقم الجوال", f_note:"استفسارك (اختياري)", f_send:"أرسل استفسارك عبر واتساب", any:"أي جنسية",
-      cv_newtab:"فتح في تبويب جديد", cv_close:"إغلاق", cv_back:"رجوع للجنسيات", cv_title:"السير الذاتية: ", cv_count:"{n} سيرة ذاتية متاحة", cv_view:"عرض السيرة الذاتية (PDF)", cv_pick:"اختيار وإرسال عبر واتساب", rev_h:"آراء عملائنا", rev_sub:"بعض ما كتبه عملاؤنا عنا على خرائط جوجل.", rev_src:"خرائط جوجل", flt_job:"المهنة", flt_avl:"التوفر", flt_all:"الكل", flt_reset:"إعادة ضبط", flt_none:"لا توجد سير ذاتية مطابقة. جرّب تغيير التصفية أو تواصل معنا.", flt_of:"من", nat_all:"كل الجنسيات", btn_all:"ابحث في كل الجنسيات", f_nat:"الجنسية", f_from:"من", f_to:"إلى", sh_copy:"نسخ القائمة", sh_wa:"إرسال عبر واتساب", sh_link:"نسخ رابط النتائج", sh_zip:"تحميل الملفات (ZIP)", sh_n:"عدد السير", sh_ofn:"من {n}", sh_zipping:"جاري التحميل {i}/{n}...", sh_zipfail:"تعذّر تحميل بعض الملفات", sh_done:"تم النسخ ✓", sh_head:"السير الذاتية المناسبة ({n}):", sh_site:"كل النتائج على الموقع:", sh_long:"القائمة طويلة، تم نسخها. الصقها في المحادثة.", pg_prev:"السابق", pg_next:"التالي", pg_page:"صفحة {n}", pg_nav:"صفحات السير الذاتية", avl_available:"متاحة", avl_reserved:"محجوزة", cv_reserved_btn:"محجوزة حاليًا", age_r1:"18–25", age_r2:"26–30", age_r3:"31–35", age_r4:"36–40", age_r5:"41–45", age_r6:"46 فأكثر", job_svc1:"عاملة منزلية", job_svc2:"سائق شخصي", job_svc3:"طباخ / طباخة", job_svc4:"ممرضة منزلية", job_svc5:"مساعدة شخصية", job_svc7:"خياطة", cv_nojob:"سيرة ذاتية", cv_flipback:"رجوع", f_priv_a:"بإرسال الطلب فإنك توافق على", ft_privacy:"سياسة الخصوصية", ft_srv:"خدماتنا:", ft_nats:"الجنسيات:", fl_svc1:"عاملة منزلية", fl_svc2:"سائق خاص", fl_svc3:"طباخ / طباخة", fl_svc4:"ممرضة منزلية", fl_svc5:"مساعدة شخصية",
+      cv_newtab:"فتح في تبويب جديد", cv_close:"إغلاق", cv_back:"رجوع للجنسيات", cv_title:"السير الذاتية: ", cv_count:"{n} سيرة ذاتية متاحة", cv_view:"عرض السيرة الذاتية (PDF)", cv_pick:"اختيار وإرسال عبر واتساب", rev_h:"آراء عملائنا", rev_sub:"بعض ما كتبه عملاؤنا عنا على خرائط جوجل.", rev_src:"خرائط جوجل", flt_job:"المهنة", flt_avl:"التوفر", flt_all:"الكل", flt_reset:"إعادة ضبط", flt_search:"بحث", flt_none:"لا توجد سير ذاتية مطابقة. جرّب تغيير التصفية أو تواصل معنا.", flt_of:"من", nat_all:"كل الجنسيات", btn_all:"ابحث في كل الجنسيات", f_nat:"الجنسية", f_from:"من", f_to:"إلى", sh_copy:"نسخ القائمة", sh_wa:"إرسال عبر واتساب", sh_link:"نسخ رابط النتائج", sh_zip:"تحميل الملفات (ZIP)", sh_n:"عدد السير", sh_ofn:"من {n}", sh_zipping:"جاري التحميل {i}/{n}...", sh_zipfail:"تعذّر تحميل بعض الملفات", sh_done:"تم النسخ ✓", sh_head:"السير الذاتية المناسبة ({n}):", sh_site:"كل النتائج على الموقع:", sh_long:"القائمة طويلة، تم نسخها. الصقها في المحادثة.", pg_prev:"السابق", pg_next:"التالي", pg_page:"صفحة {n}", pg_nav:"صفحات السير الذاتية", avl_available:"متاحة", avl_reserved:"محجوزة", cv_reserved_btn:"محجوزة حاليًا", age_r1:"18–25", age_r2:"26–30", age_r3:"31–35", age_r4:"36–40", age_r5:"41–45", age_r6:"46 فأكثر", job_svc1:"عاملة منزلية", job_svc2:"سائق شخصي", job_svc3:"طباخ / طباخة", job_svc4:"ممرضة منزلية", job_svc5:"مساعدة شخصية", job_svc7:"خياطة", cv_nojob:"سيرة ذاتية", cv_flipback:"رجوع", f_priv_a:"بإرسال الطلب فإنك توافق على", ft_privacy:"سياسة الخصوصية", ft_srv:"خدماتنا:", ft_nats:"الجنسيات:", fl_svc1:"عاملة منزلية", fl_svc2:"سائق خاص", fl_svc3:"طباخ / طباخة", fl_svc4:"ممرضة منزلية", fl_svc5:"مساعدة شخصية",
       cv_empty:"سيتم إضافة السير الذاتية لهذه الجنسية قريبًا. تواصل معنا على واتساب لنرشّح لك الأنسب.",
       f_age:"العمر", f_rel:"الديانة", f_st:"الحالة", f_exp:"الخبرة", age_u:"{n} سنة", rel_m:"مسلم", rel_o:"غير مسلم", st_s:"غير متزوج", st_m:"متزوج", exp_new:"قادم جديد", exp_prev:"خبرة سابقة",
       msg_pick:"السلام عليكم، أرغب في اختيار: ", msg_cv:"رابط السيرة الذاتية: ", msg_ref:"الرقم المرجعي: ",
@@ -46,7 +46,7 @@
       addr:"Khalid Bin Al Waleed Street, Qurtubah, first floor above Kunooz Pharmacy, office 34, Riyadh",
       c_hours:"Working hours", hours:"Daily, 9 AM to 5 PM", c_social:"Social accounts", c_map:"Open in Maps", ct_h:"Contact details", ct_pin:"Aflaak Recruitment Company", team_h:"Our team", team_sub:"Choose what suits you and contact us directly on WhatsApp or by phone.", team_wa:"Message on WhatsApp", team_call:"Call", ft_support:"More support", mail_subj:"Inquiry about recruitment services", mail_body:"Hello,\n\nI would like to ask about your recruitment services.\n\nService needed:\nPreferred nationality:\nName:\nMobile number:\n\nThank you.", msg_team:"Hello, I would like to ask about Aflaak Recruitment's services.",
       f_h:"Inquiry", f_type:"Service needed", f_nat:"Preferred nationality", f_name:"Name", f_phone:"Mobile number", f_note:"Your inquiry (optional)", f_send:"Send your inquiry on WhatsApp", any:"Any nationality",
-      cv_newtab:"Open in new tab", cv_close:"Close", cv_back:"Back to nationalities", cv_title:"CVs: ", cv_count:"{n} CVs available", cv_view:"View CV (PDF)", cv_pick:"Select & send on WhatsApp", rev_h:"What our clients say", rev_sub:"Some of what our clients wrote about us on Google Maps.", rev_src:"Google Maps", flt_job:"Job", flt_avl:"Availability", flt_all:"All", flt_reset:"Reset", flt_none:"No matching CVs. Try changing the filters or contact us.", flt_of:"of", nat_all:"All nationalities", btn_all:"Search all nationalities", f_nat:"Nationality", f_from:"From", f_to:"To", sh_copy:"Copy list", sh_wa:"Send via WhatsApp", sh_link:"Copy results link", sh_zip:"Download files (ZIP)", sh_n:"Number of CVs", sh_ofn:"of {n}", sh_zipping:"Downloading {i}/{n}...", sh_zipfail:"Some files could not be downloaded", sh_done:"Copied ✓", sh_head:"Matching CVs ({n}):", sh_site:"All results on the website:", sh_long:"The list is long, so it was copied. Paste it in the chat.", pg_prev:"Previous", pg_next:"Next", pg_page:"Page {n}", pg_nav:"CV pages", avl_available:"Available", avl_reserved:"Reserved", cv_reserved_btn:"Currently reserved", age_r1:"18–25", age_r2:"26–30", age_r3:"31–35", age_r4:"36–40", age_r5:"41–45", age_r6:"46+", job_svc1:"Housemaid", job_svc2:"Private driver", job_svc3:"Cook", job_svc4:"Home nurse", job_svc5:"Personal assistant", job_svc7:"Seamstress / Tailor", cv_nojob:"CV", cv_flipback:"Back", f_priv_a:"By sending this request you agree to our", ft_privacy:"Privacy policy", ft_srv:"Our services:", ft_nats:"Nationalities:", fl_svc1:"Housemaid", fl_svc2:"Private driver", fl_svc3:"Cook", fl_svc4:"Home nurse", fl_svc5:"Personal assistant",
+      cv_newtab:"Open in new tab", cv_close:"Close", cv_back:"Back to nationalities", cv_title:"CVs: ", cv_count:"{n} CVs available", cv_view:"View CV (PDF)", cv_pick:"Select & send on WhatsApp", rev_h:"What our clients say", rev_sub:"Some of what our clients wrote about us on Google Maps.", rev_src:"Google Maps", flt_job:"Job", flt_avl:"Availability", flt_all:"All", flt_reset:"Reset", flt_search:"Search", flt_none:"No matching CVs. Try changing the filters or contact us.", flt_of:"of", nat_all:"All nationalities", btn_all:"Search all nationalities", f_nat:"Nationality", f_from:"From", f_to:"To", sh_copy:"Copy list", sh_wa:"Send via WhatsApp", sh_link:"Copy results link", sh_zip:"Download files (ZIP)", sh_n:"Number of CVs", sh_ofn:"of {n}", sh_zipping:"Downloading {i}/{n}...", sh_zipfail:"Some files could not be downloaded", sh_done:"Copied ✓", sh_head:"Matching CVs ({n}):", sh_site:"All results on the website:", sh_long:"The list is long, so it was copied. Paste it in the chat.", pg_prev:"Previous", pg_next:"Next", pg_page:"Page {n}", pg_nav:"CV pages", avl_available:"Available", avl_reserved:"Reserved", cv_reserved_btn:"Currently reserved", age_r1:"18–25", age_r2:"26–30", age_r3:"31–35", age_r4:"36–40", age_r5:"41–45", age_r6:"46+", job_svc1:"Housemaid", job_svc2:"Private driver", job_svc3:"Cook", job_svc4:"Home nurse", job_svc5:"Personal assistant", job_svc7:"Seamstress / Tailor", cv_nojob:"CV", cv_flipback:"Back", f_priv_a:"By sending this request you agree to our", ft_privacy:"Privacy policy", ft_srv:"Our services:", ft_nats:"Nationalities:", fl_svc1:"Housemaid", fl_svc2:"Private driver", fl_svc3:"Cook", fl_svc4:"Home nurse", fl_svc5:"Personal assistant",
       cv_empty:"CVs for this nationality will be added soon. Message us on WhatsApp and we'll suggest the best match.",
       f_age:"Age", f_rel:"Religion", f_st:"Status", f_exp:"Experience", age_u:"{n} years", rel_m:"Muslim", rel_o:"Non-Muslim", st_s:"Single", st_m:"Married", exp_new:"New arrival", exp_prev:"Previous experience",
       msg_pick:"Hello, I would like to select: ", msg_cv:"CV link: ", msg_ref:"Reference no.: ",
@@ -166,7 +166,7 @@
   var curNat=null, page=0;
   function mk(t,c,x){var e=document.createElement(t); if(c) e.className=c; if(x!==undefined) e.textContent=x; return e;}
   function newFlt(){return {job:"",rel:"",st:"",exp:"",nat:"",amin:"",amax:""};}
-  var flt=newFlt();
+  var flt=newFlt(), draft=newFlt(); // flt = المطبّق، draft = اختيارات العميل قبل ما يدوس "بحث"
   var AGE_R={r1:[18,25],r2:[26,30],r3:[31,35],r4:[36,40],r5:[41,45],r6:[46,99]};
   var JOBS=["svc1","svc2","svc3","svc4","svc5","svc7"];
   function visibleList(){
@@ -183,6 +183,7 @@
   }
   function renderFilters(){
     var box=$("cvFilters"), d=D[lang]; box.textContent="";
+    draft=Object.assign(newFlt(),flt);
     if(!visibleList().length){box.hidden=true; return;}
     var defs=[];
     if(curNat==="all") defs.push(["nat",d.f_nat,["n1","n2","n3","n4","n5","n6"].filter(function(k){return (CVS[k]||[]).some(function(w){return w.status!=="hidden";});}).map(function(k){return [k,d[k]];})]);
@@ -193,11 +194,12 @@
       ["exp",d.f_exp,[["new",d.exp_new],["prev",d.exp_prev]]]
     ]);
     var la=mk("label","cv-f cv-age"); la.appendChild(mk("span","",d.f_age));
-    var aw=mk("div","cv-age-in"), tmr=null, ins={};
+    var aw=mk("div","cv-age-in"), ins={};
     [["amin",d.f_from],["amax",d.f_to]].forEach(function(a){
-      var inp=document.createElement("input"); inp.type="number"; inp.min="16"; inp.max="70"; inp.inputMode="numeric"; inp.placeholder=a[1]; inp.setAttribute("aria-label",d.f_age+" "+a[1]); inp.value=flt[a[0]]||"";
+      var inp=document.createElement("input"); inp.type="number"; inp.min="16"; inp.max="70"; inp.inputMode="numeric"; inp.placeholder=a[1]; inp.setAttribute("aria-label",d.f_age+" "+a[1]); inp.value=draft[a[0]]||"";
       ins[a[0]]=inp;
-      inp.addEventListener("input",function(){clearTimeout(tmr); tmr=setTimeout(function(){flt.amin=ins.amin.value; flt.amax=ins.amax.value; page=0; renderList();},250);});
+      inp.addEventListener("input",function(){draft[a[0]]=inp.value;});
+      inp.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault(); runSearch();}});
       aw.appendChild(inp);
     });
     la.appendChild(aw); box.appendChild(la);
@@ -206,13 +208,22 @@
       var sel=document.createElement("select");
       var o0=document.createElement("option"); o0.value=""; o0.textContent=d.flt_all; sel.appendChild(o0);
       df[2].forEach(function(o){var op=document.createElement("option"); op.value=o[0]; op.textContent=o[1]; sel.appendChild(op);});
-      sel.value=flt[df[0]]||"";
-      sel.addEventListener("change",function(){flt[df[0]]=sel.value; page=0; renderList();});
+      sel.value=draft[df[0]]||"";
+      sel.addEventListener("change",function(){draft[df[0]]=sel.value;});
       lab.appendChild(sel); box.appendChild(lab);
     });
+    var acts=mk("div","cv-f-acts");
+    var sb=mk("button","btn btn-wa cv-search",d.flt_search); sb.type="button";
+    sb.insertAdjacentHTML("afterbegin",SEARCH_ICON);
+    sb.addEventListener("click",runSearch);
     var rs=mk("button","btn btn-line cv-reset",d.flt_reset); rs.type="button";
     rs.addEventListener("click",function(){flt=newFlt(); page=0; renderFilters(); renderList();});
-    box.appendChild(rs); box.hidden=false;
+    acts.appendChild(sb); acts.appendChild(rs); box.appendChild(acts); box.hidden=false;
+  }
+  var SEARCH_ICON='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
+  function runSearch(){
+    flt=Object.assign(newFlt(),draft); page=0; renderList();
+    var g=$("cvGrid"); if(g) g.scrollIntoView({behavior:"smooth",block:"start"});
   }
   function matches(w){
     if(flt.job&&w.job!==flt.job) return false;
@@ -342,7 +353,7 @@
     [bz,bc,bw,bl].forEach(function(b){box.appendChild(b);});
   }
   var mqSmall=window.matchMedia("(max-width:700px)");
-  function perPage(){return mqSmall.matches?4:8;}
+  function perPage(){return 10;}
   function filtering(){return !!(flt.job||flt.rel||flt.st||flt.exp||flt.nat||flt.amin||flt.amax);}
   function goPage(n,dir){page=n; renderList(dir); var s=$("cvs"); if(s) s.scrollIntoView({behavior:"smooth",block:"start"});}
   function renderPager(pages){
@@ -366,10 +377,10 @@
     if(!curNat) return;
     var d=D[lang], all=visibleList(), grid=$("cvGrid");
     var list=all.filter(matches).sort(function(x,y){return (x.status==="reserved"?1:0)-(y.status==="reserved"?1:0);});
-    // الترقيم: صفحات بس لو مفيش تصفية. لو العميل بيبحث بالفلاتر يشوف كل النتايج.
-    var per=perPage(), pages=filtering()?1:Math.max(1,Math.ceil(list.length/per));
+    // الترقيم: 10 سير في كل صفحة، سواء فيه بحث أو لأ.
+    var per=perPage(), pages=Math.max(1,Math.ceil(list.length/per));
     if(page>=pages) page=pages-1;
-    var shown=filtering()?list:list.slice(page*per,(page+1)*per);
+    var shown=list.slice(page*per,(page+1)*per);
     $("cvCount").textContent=all.length?(d.cv_count.replace("{n}",list.length)+(list.length!==all.length?" "+d.flt_of+" "+all.length:"")):"";
     $("cvEmpty").hidden=all.length>0;
     grid.textContent="";
