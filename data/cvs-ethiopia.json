@@ -3575,7 +3575,8 @@
       "status": "available",
       "pp": "857f21ec4a4a3bd9",
       "file": "cvs/ethiopia/SAMRAWIT  HABTAMU  JEJAW.pdf",
-      "photo": "cvs/photos/ethiopia-samrawit-habtamu-jejaw-b.jpg"
+      "photo": "cvs/photos/ethiopia-samrawit-habtamu-jejaw-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3589,7 +3590,8 @@
       "status": "available",
       "pp": "36a8a010401923fb",
       "file": "cvs/ethiopia/TEMRE AHMED MUHAMMED (MUSLIM).pdf",
-      "photo": "cvs/photos/ethiopia-temre-ahmed-muhammed-muslim-b.jpg"
+      "photo": "cvs/photos/ethiopia-temre-ahmed-muhammed-muslim-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3603,7 +3605,8 @@
       "status": "available",
       "pp": "f563e975f1c61eea",
       "file": "cvs/ethiopia/share-1795990954637-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
-      "photo": "cvs/photos/ethiopia-share-1795990954637-temre-ahmed-muhammed-muslim-b.jpg"
+      "photo": "cvs/photos/ethiopia-share-1795990954637-temre-ahmed-muhammed-muslim-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3617,7 +3620,8 @@
       "status": "available",
       "pp": "1a25343ec86c5634",
       "file": "cvs/ethiopia/share-1795991280522-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
-      "photo": "cvs/photos/ethiopia-share-1795991280522-temre-ahmed-muhammed-muslim-b.jpg"
+      "photo": "cvs/photos/ethiopia-share-1795991280522-temre-ahmed-muhammed-muslim-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3631,7 +3635,36 @@
       "status": "available",
       "pp": "d4d7a53b1a8021bc",
       "file": "cvs/ethiopia/share-1795991556441-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
-      "photo": "cvs/photos/ethiopia-share-1795991556441-temre-ahmed-muhammed-muslim-b.jpg"
+      "photo": "cvs/photos/ethiopia-share-1795991556441-temre-ahmed-muhammed-muslim-b.jpg",
+      "xd": 1
+    },
+    {
+      "nat": "n4",
+      "name": "Fatuma Ali Hassen",
+      "ref": "E-341",
+      "job": "svc1",
+      "rel": "m",
+      "st": "m",
+      "age": 31,
+      "exp": "new",
+      "status": "available",
+      "pp": "fa4f21298fabb807",
+      "file": "cvs/ethiopia/FATUMA  ALI  HASSEN.pdf",
+      "photo": "cvs/photos/ethiopia-fatuma-ali-hassen-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Meseret Nguse Awoke",
+      "ref": "E-342",
+      "job": "svc1",
+      "rel": "o",
+      "st": "m",
+      "age": 31,
+      "exp": "prev",
+      "status": "available",
+      "pp": "41649cb89f8ad234",
+      "file": "cvs/ethiopia/MESERET EX  CV.pdf",
+      "photo": "cvs/photos/ethiopia-meseret-ex-cv-b.jpg"
     }
   ]
 }
