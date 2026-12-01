@@ -3650,7 +3650,8 @@
       "status": "available",
       "pp": "fa4f21298fabb807",
       "file": "cvs/ethiopia/FATUMA  ALI  HASSEN.pdf",
-      "photo": "cvs/photos/ethiopia-fatuma-ali-hassen-b.jpg"
+      "photo": "cvs/photos/ethiopia-fatuma-ali-hassen-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3664,7 +3665,9 @@
       "status": "available",
       "pp": "41649cb89f8ad234",
       "file": "cvs/ethiopia/MESERET EX  CV.pdf",
-      "photo": "cvs/photos/ethiopia-meseret-ex-cv-b.jpg"
+      "photo": "cvs/photos/ethiopia-meseret-ex-cv-b.jpg",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
