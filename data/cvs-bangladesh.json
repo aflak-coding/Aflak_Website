@@ -994,7 +994,7 @@
       "st": "m",
       "exp": "prev",
       "ref": "A-1037",
-      "status": "reserved",
+      "status": "hidden",
       "xc": 1,
       "xe": 1
     },
@@ -1082,8 +1082,7 @@
       "exp": "new",
       "ref": "B-143",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Chaltu Kebede Rabia",
@@ -1110,8 +1109,7 @@
       "exp": "new",
       "ref": "B-145",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Ekram Seid Yusuf",
@@ -1268,30 +1266,30 @@
       "xd": 1
     },
     {
-      "nat": "n2",
       "name": "Nurjahan Akter",
-      "ref": "B-157",
+      "nat": "n2",
+      "file": "cvs/bangladesh/A21913094.pdf",
+      "photo": "/cvs/photos/bangladesh-a21913094-b.jpg",
       "job": "svc1",
+      "age": 38,
       "rel": "m",
       "st": "m",
-      "age": 38,
       "exp": "prev",
-      "status": "available",
-      "file": "cvs/bangladesh/A21913094.pdf",
-      "photo": "cvs/photos/bangladesh-a21913094-b.jpg"
+      "ref": "B-157",
+      "status": "available"
     },
     {
-      "nat": "n2",
       "name": "Solima Aktar",
-      "ref": "B-158",
+      "nat": "n2",
+      "file": "cvs/bangladesh/A24123845 A.pdf",
+      "photo": "/cvs/photos/bangladesh-a24123845-a-b.jpg",
       "job": "svc1",
+      "age": 31,
       "rel": "m",
       "st": "m",
-      "age": 31,
       "exp": "prev",
-      "status": "available",
-      "file": "cvs/bangladesh/A24123845 A.pdf",
-      "photo": "cvs/photos/bangladesh-a24123845-a-b.jpg"
+      "ref": "B-158",
+      "status": "available"
     }
   ]
 }
