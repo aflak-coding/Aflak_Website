@@ -1082,7 +1082,8 @@
       "exp": "new",
       "ref": "B-143",
       "status": "available",
-      "xd": 1
+      "xd": 1,
+      "photo": ""
     },
     {
       "name": "Chaltu Kebede Rabia",
@@ -1109,7 +1110,8 @@
       "exp": "new",
       "ref": "B-145",
       "status": "available",
-      "xd": 1
+      "xd": 1,
+      "photo": ""
     },
     {
       "name": "Ekram Seid Yusuf",
@@ -1276,7 +1278,9 @@
       "st": "m",
       "exp": "prev",
       "ref": "B-157",
-      "status": "hidden"
+      "status": "hidden",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Solima Aktar",
@@ -1289,7 +1293,9 @@
       "st": "m",
       "exp": "prev",
       "ref": "B-158",
-      "status": "available"
+      "status": "available",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
