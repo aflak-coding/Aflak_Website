@@ -3215,7 +3215,8 @@
       "ref": "E-312",
       "status": "hidden",
       "xc": 1,
-      "xe": 1
+      "xe": 1,
+      "photo": ""
     },
     {
       "name": "Yegle Tadesse",
@@ -3680,7 +3681,8 @@
       "status": "available",
       "pp": "86c97b8b32d4f335",
       "file": "cvs/ethiopia/AHLAM ABAY ABYE.pdf",
-      "photo": "cvs/photos/ethiopia-ahlam-abay-abye-b.jpg"
+      "photo": "cvs/photos/ethiopia-ahlam-abay-abye-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3694,7 +3696,8 @@
       "status": "available",
       "pp": "0d66dd4d3b8042c9",
       "file": "cvs/ethiopia/AMINAT  ENDRIS  ALI.pdf",
-      "photo": "cvs/photos/ethiopia-aminat-endris-ali-b.jpg"
+      "photo": "cvs/photos/ethiopia-aminat-endris-ali-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3708,7 +3711,8 @@
       "status": "available",
       "pp": "1095ed22ca6891a7",
       "file": "cvs/ethiopia/FIRDOS  AHMED  HUSSEN.pdf",
-      "photo": "cvs/photos/ethiopia-firdos-ahmed-hussen-b.jpg"
+      "photo": "cvs/photos/ethiopia-firdos-ahmed-hussen-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3722,7 +3726,8 @@
       "status": "available",
       "pp": "99f534e730b68693",
       "file": "cvs/ethiopia/HALIMA ALI WUSEN.pdf",
-      "photo": "cvs/photos/ethiopia-halima-ali-wusen-b.jpg"
+      "photo": "cvs/photos/ethiopia-halima-ali-wusen-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3736,7 +3741,8 @@
       "status": "available",
       "pp": "130d45b888164306",
       "file": "cvs/ethiopia/KEMILA  ADEM  BEZABH.pdf",
-      "photo": "cvs/photos/ethiopia-kemila-adem-bezabh-b.jpg"
+      "photo": "cvs/photos/ethiopia-kemila-adem-bezabh-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3750,7 +3756,8 @@
       "status": "available",
       "pp": "d979cf0e40a6fd24",
       "file": "cvs/ethiopia/KUBRA YESU8F ASSEN.pdf",
-      "photo": "cvs/photos/ethiopia-kubra-yesu8f-assen-b.jpg"
+      "photo": "cvs/photos/ethiopia-kubra-yesu8f-assen-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3764,7 +3771,8 @@
       "status": "available",
       "pp": "c0d11b4d10de8f64",
       "file": "cvs/ethiopia/NEJAT  YIBAS  TAFESE.pdf",
-      "photo": "cvs/photos/ethiopia-nejat-yibas-tafese-b.jpg"
+      "photo": "cvs/photos/ethiopia-nejat-yibas-tafese-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3778,7 +3786,8 @@
       "status": "available",
       "pp": "fcf246cc34390d8b",
       "file": "cvs/ethiopia/SUALIHA TEFERA AYELE.pdf",
-      "photo": "cvs/photos/ethiopia-sualiha-tefera-ayele-b.jpg"
+      "photo": "cvs/photos/ethiopia-sualiha-tefera-ayele-b.jpg",
+      "xd": 1
     }
   ]
 }
