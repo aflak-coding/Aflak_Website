@@ -3801,7 +3801,9 @@
       "status": "available",
       "pp": "9e9c4ae1e6196b27",
       "file": "cvs/ethiopia/meka-muhammed-assen-exper.pdf",
-      "photo": "cvs/photos/ethiopia-meka-muhammed-assen-exper-b.jpg"
+      "photo": "cvs/photos/ethiopia-meka-muhammed-assen-exper-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n4",
@@ -3815,7 +3817,9 @@
       "status": "available",
       "pp": "9583fb9d9b7132b2",
       "file": "cvs/ethiopia/mekides-wedaje-temechew-exper-chris.pdf",
-      "photo": "cvs/photos/ethiopia-mekides-wedaje-temechew-exper-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-mekides-wedaje-temechew-exper-chris-b.jpg",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }

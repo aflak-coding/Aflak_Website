@@ -1082,7 +1082,8 @@
       "exp": "new",
       "ref": "B-143",
       "status": "available",
-      "xd": 1
+      "xd": 1,
+      "photo": ""
     },
     {
       "name": "Chaltu Kebede Rabia",
@@ -1109,7 +1110,8 @@
       "exp": "new",
       "ref": "B-145",
       "status": "available",
-      "xd": 1
+      "xd": 1,
+      "photo": ""
     },
     {
       "name": "Ekram Seid Yusuf",
@@ -1294,6 +1296,19 @@
       "status": "available",
       "xc": 1,
       "xe": 1
+    },
+    {
+      "nat": "n2",
+      "name": "Date",
+      "ref": "B-159",
+      "job": "svc1",
+      "rel": "m",
+      "st": "m",
+      "age": 35,
+      "status": "available",
+      "pp": "66e7a69f6b0cf1a6",
+      "file": "cvs/bangladesh/laboni-aktar-a133371234.pdf",
+      "photo": "cvs/photos/bangladesh-laboni-aktar-a133371234-b.jpg"
     }
   ]
 }
