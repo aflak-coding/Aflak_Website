@@ -3788,6 +3788,20 @@
       "file": "cvs/ethiopia/SUALIHA TEFERA AYELE.pdf",
       "photo": "cvs/photos/ethiopia-sualiha-tefera-ayele-b.jpg",
       "xd": 1
+    },
+    {
+      "nat": "n4",
+      "name": "Meka Muhammed Assen",
+      "ref": "E-351",
+      "job": "svc1",
+      "rel": "m",
+      "st": "s",
+      "age": 40,
+      "exp": "prev",
+      "status": "available",
+      "pp": "9e9c4ae1e6196b27",
+      "file": "cvs/ethiopia/meka-muhammed-assen-exper.pdf",
+      "photo": "cvs/photos/ethiopia-meka-muhammed-assen-exper-b.jpg"
     }
   ]
 }

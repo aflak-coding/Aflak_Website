@@ -200,7 +200,9 @@
       "exp": "prev",
       "ref": "P-120",
       "status": "available",
-      "pp": "0a87e10ca8049bb3"
+      "pp": "0a87e10ca8049bb3",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Maria Rowena Mercado Araji",
@@ -214,7 +216,9 @@
       "exp": "prev",
       "ref": "P-121",
       "status": "available",
-      "pp": "e0fcf3f53478554e"
+      "pp": "e0fcf3f53478554e",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Primilyn Picayo Ballos",
@@ -227,7 +231,9 @@
       "st": "s",
       "exp": "prev",
       "ref": "P-122",
-      "status": "available"
+      "status": "available",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
