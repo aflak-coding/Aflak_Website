@@ -632,7 +632,7 @@
       "st": "m",
       "exp": "prev",
       "ref": "B-122",
-      "status": "hidden",
+      "status": "available",
       "pp": "9f0e2c14b1c87ee4",
       "xc": 1,
       "xe": 1
@@ -1082,8 +1082,7 @@
       "exp": "new",
       "ref": "B-143",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Chaltu Kebede Rabia",
@@ -1110,8 +1109,7 @@
       "exp": "new",
       "ref": "B-145",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Ekram Seid Yusuf",
