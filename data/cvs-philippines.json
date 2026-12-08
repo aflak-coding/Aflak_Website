@@ -70,7 +70,7 @@
       "st": "m",
       "exp": "new",
       "ref": "P-107",
-      "status": "available",
+      "status": "hidden",
       "xd": 1
     },
     {
@@ -199,7 +199,7 @@
       "st": "m",
       "exp": "prev",
       "ref": "P-120",
-      "status": "available",
+      "status": "hidden",
       "pp": "0a87e10ca8049bb3",
       "xc": 1,
       "xe": 1
