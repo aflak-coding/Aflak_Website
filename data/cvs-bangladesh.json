@@ -1336,7 +1336,9 @@
       "exp": "prev",
       "status": "available",
       "file": "cvs/bangladesh/a16620697-a-1070.pdf",
-      "photo": "cvs/photos/bangladesh-a16620697-a-1070-b.jpg"
+      "photo": "cvs/photos/bangladesh-a16620697-a-1070-b.jpg",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
