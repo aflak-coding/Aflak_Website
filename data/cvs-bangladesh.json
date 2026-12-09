@@ -11,7 +11,7 @@
       "st": "s",
       "exp": "new",
       "ref": "B-101",
-      "status": "available",
+      "status": "hidden",
       "xd": 1
     },
     {
@@ -1082,8 +1082,7 @@
       "exp": "new",
       "ref": "B-143",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Chaltu Kebede Rabia",
@@ -1110,8 +1109,7 @@
       "exp": "new",
       "ref": "B-145",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Ekram Seid Yusuf",
@@ -1298,30 +1296,30 @@
       "xe": 1
     },
     {
-      "nat": "n2",
       "name": "Parven Akter",
-      "ref": "S-995",
+      "nat": "n2",
+      "file": "cvs/bangladesh/a12484894-a-995.pdf",
+      "photo": "/cvs/photos/bangladesh-a12484894-a-995-b.jpg",
       "job": "svc1",
+      "age": 44,
       "rel": "m",
       "st": "m",
-      "age": 44,
       "exp": "prev",
-      "status": "available",
-      "file": "cvs/bangladesh/a12484894-a-995.pdf",
-      "photo": "cvs/photos/bangladesh-a12484894-a-995-b.jpg"
+      "ref": "S-995",
+      "status": "available"
     },
     {
-      "nat": "n2",
       "name": "Date",
-      "ref": "B-159",
+      "nat": "n2",
+      "file": "cvs/bangladesh/laboni-aktar-a133371234.pdf",
+      "photo": "/cvs/photos/bangladesh-laboni-aktar-a133371234-b.jpg",
       "job": "svc1",
+      "age": 35,
       "rel": "m",
       "st": "m",
-      "age": 35,
+      "ref": "B-159",
       "status": "available",
-      "pp": "66e7a69f6b0cf1a6",
-      "file": "cvs/bangladesh/laboni-aktar-a133371234.pdf",
-      "photo": "cvs/photos/bangladesh-laboni-aktar-a133371234-b.jpg"
+      "pp": "66e7a69f6b0cf1a6"
     }
   ]
 }
