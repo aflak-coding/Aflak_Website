@@ -3833,7 +3833,8 @@
       "status": "available",
       "pp": "6f97cdc2e166420d",
       "file": "cvs/ethiopia/ASTER TESFAYE ASFAW  CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-aster-tesfaye-asfaw-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-aster-tesfaye-asfaw-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3847,7 +3848,8 @@
       "status": "available",
       "pp": "a62e453f828301bd",
       "file": "cvs/ethiopia/BIRTUKAN ASEN YESUF.pdf",
-      "photo": "cvs/photos/ethiopia-birtukan-asen-yesuf-b.jpg"
+      "photo": "cvs/photos/ethiopia-birtukan-asen-yesuf-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3861,7 +3863,8 @@
       "status": "available",
       "pp": "5e29977c1dda038e",
       "file": "cvs/ethiopia/HALIMA SEID ALI.pdf",
-      "photo": "cvs/photos/ethiopia-halima-seid-ali-b.jpg"
+      "photo": "cvs/photos/ethiopia-halima-seid-ali-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3875,7 +3878,8 @@
       "status": "available",
       "pp": "ee98126f741857b7",
       "file": "cvs/ethiopia/MEAZA MESFIN TESHALE CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-meaza-mesfin-teshale-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-meaza-mesfin-teshale-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3889,7 +3893,8 @@
       "status": "available",
       "pp": "d569de5fffe819c3",
       "file": "cvs/ethiopia/MESERET KASSA BRLE CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-meseret-kassa-brle-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-meseret-kassa-brle-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3903,7 +3908,8 @@
       "status": "available",
       "pp": "de10af12a134d16d",
       "file": "cvs/ethiopia/SELAM HABTAMU BELAY CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-selam-habtamu-belay-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-selam-habtamu-belay-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -3917,7 +3923,8 @@
       "status": "available",
       "pp": "47453393894953d3",
       "file": "cvs/ethiopia/TEGUADE SISAY FETENE CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-teguade-sisay-fetene-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-teguade-sisay-fetene-chris-b.jpg",
+      "xd": 1
     }
   ]
 }
