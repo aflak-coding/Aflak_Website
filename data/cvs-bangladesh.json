@@ -171,7 +171,7 @@
       "st": "m",
       "exp": "prev",
       "ref": "B-113",
-      "status": "available",
+      "status": "hidden",
       "xc": 1,
       "xe": 1
     },
@@ -1082,8 +1082,7 @@
       "exp": "new",
       "ref": "B-143",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Chaltu Kebede Rabia",
@@ -1110,8 +1109,7 @@
       "exp": "new",
       "ref": "B-145",
       "status": "available",
-      "xd": 1,
-      "photo": ""
+      "xd": 1
     },
     {
       "name": "Ekram Seid Yusuf",
@@ -1326,17 +1324,17 @@
       "pp": "66e7a69f6b0cf1a6"
     },
     {
-      "nat": "n2",
       "name": "Dilufa Akter",
-      "ref": "A-1070",
+      "nat": "n2",
+      "file": "cvs/bangladesh/a16620697-a-1070.pdf",
+      "photo": "/cvs/photos/bangladesh-a16620697-a-1070-b.jpg",
       "job": "svc1",
+      "age": 29,
       "rel": "m",
       "st": "m",
-      "age": 29,
       "exp": "prev",
+      "ref": "A-1070",
       "status": "available",
-      "file": "cvs/bangladesh/a16620697-a-1070.pdf",
-      "photo": "cvs/photos/bangladesh-a16620697-a-1070-b.jpg",
       "xc": 1,
       "xe": 1
     }
