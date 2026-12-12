@@ -339,7 +339,9 @@
       "exp": "prev",
       "ref": "P-129",
       "status": "available",
-      "pp": "60b2ba7c28f31ce4"
+      "pp": "60b2ba7c28f31ce4",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
