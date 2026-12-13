@@ -12,6 +12,7 @@
 ├── nationalities/            صفحات الجنسيات (تتولد من scripts/build_pages.py)
 ├── assets/                   style.css و app.js وبيانات الطاقم/التقييمات والصور
 ├── data/                     cvs-<الدولة>.json: بيانات السير (تتحدث تلقائيًا + من Pages CMS)
+│   └── cv-memory.json        ذاكرة البوت: السير اللي شافها واللي اتحذفت (علشان المحذوفة ما ترجعش)
 ├── cvs/<الدولة>/             ملفات PDF للسير (ارفعها هنا فقط)
 ├── cvs/photos/               صور العاملات (تُستخرج تلقائيًا)
 ├── scripts/                  process_cvs.py (قراءة السير) و build_pages.py (توليد الصفحات)

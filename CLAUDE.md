@@ -33,6 +33,7 @@ Read this first. The owner (Medo / ميدو) is not a developer and is worried a
 | `scripts/process_cvs.py` | CV parser (job, age, religion, status, experience, passport-hash dedupe). |
 | `scripts/cvphoto.py` | Photo cropper (embedded images, scans, and the "Tawasul" template). |
 | `data/cvs-<country>.json` | `{"cvs":[...]}` one file per nationality. |
+| `data/cv-memory.json` | Bot memory, written by `process_cvs.py`: `known` (sha256 of every CV PDF → file/name/ref/pp) and `deleted` (CVs that disappeared from the data). A re-uploaded PDF whose hash or passport hash is in `deleted` is removed instead of re-added; deleted refs are never reused. To restore a CV, remove its entry from `deleted`. Safety: if many CVs vanish at once nothing is marked deleted. |
 
 ## Data model (each CV in `data/cvs-*.json`)
 `nat` (n1 Kenya, n2 Bangladesh, n3 Philippines, n4 Ethiopia, n5 Sri Lanka, n6 Uganda — currently hidden), `name`, `ref`, `job`, `age`, `rel`, `st`, `exp`, `status`, `file`, `photo`.

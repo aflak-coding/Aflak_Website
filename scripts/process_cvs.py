@@ -20,6 +20,9 @@ except Exception:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "cvs.json")  # الملف القديم الموحّد (يتم نقله تلقائيًا للملفات الجديدة)
 DATA_DIR = os.path.join(ROOT, "data")
+# ذاكرة البوت: كل سيرة شافها (بصمة الملف) + السير اللي اتمسحت من الموقع، علشان لو نفس الملف
+# اترفع تاني ما يرجعش لوحده. لإرجاع سيرة ممسوحة: امسح سطرها من "deleted" في الملف ده.
+MEMORY = os.path.join(DATA_DIR, "cv-memory.json")
 
 FOLDERS = {"kenya": ("n1", "K"), "bangladesh": ("n2", "B"), "philippines": ("n3", "P"),
            "ethiopia": ("n4", "E"), "srilanka": ("n5", "S"), "uganda": ("n6", "U")}
@@ -62,6 +65,36 @@ def save_all(data):
                 f.write(text)
     if os.path.exists(DATA):
         os.remove(DATA)
+
+
+def load_memory():
+    """يرجع {"known": {...}, "deleted": {...}} أو None لو الملف مش موجود (أول تشغيلة)."""
+    if not os.path.exists(MEMORY):
+        return None
+    try:
+        with open(MEMORY, encoding="utf-8") as f:
+            obj = json.load(f)
+    except (OSError, ValueError):
+        sys.exit("cv-memory.json تالف: صلّحه أو امسحه قبل التشغيل")
+    return {"known": dict(obj.get("known") or {}), "deleted": dict(obj.get("deleted") or {})}
+
+
+def save_memory(mem):
+    text = json.dumps({"known": dict(sorted(mem["known"].items())), "deleted": dict(sorted(mem["deleted"].items()))},
+                      ensure_ascii=False, indent=1) + "\n"
+    old = open(MEMORY, encoding="utf-8").read() if os.path.exists(MEMORY) else None
+    if old != text:
+        with open(MEMORY, "w", encoding="utf-8") as f:
+            f.write(text)
+
+
+def mem_info(w):
+    out = {"file": norm(w.get("file")), "name": str(w.get("name") or ""), "ref": str(w.get("ref") or "")}
+    if w.get("pp"):
+        out["pp"] = w["pp"]
+    return out
+
+
 NAT_MAP = {"KENYA": "n1", "KENYAN": "n1", "BANGLADESH": "n2", "BANGLADESHI": "n2",
            "PHILIPPINES": "n3", "PHILIPPINE": "n3", "FILIPINO": "n3", "FILIPINA": "n3",
            "ETHIOPIA": "n4", "ETHIOPIAN": "n4", "SRI LANKA": "n5", "SRILANKA": "n5",
@@ -683,6 +716,36 @@ def main():
                 dups.append((o.get("ref", ""), o.get("name", ""), w.get("ref", ""), w.get("name", "")))
             else:
                 pp_seen[w["pp"]] = w
+    # ---- ذاكرة السير الممسوحة
+    mem = load_memory()
+    first_run = mem is None
+    if first_run:
+        mem = {"known": {}, "deleted": {}}
+    # سيرة البوت كان عارفها، وملفها ومكانها مش موجودين في بيانات الموقع دلوقتي = اتمسحت من لوحة التحكم
+    gone = [dg for dg, inf in mem["known"].items() if dg not in seen and inf.get("file") not in known]
+    if gone and (not data or len(gone) > max(20, len(mem["known"]) // 5)):
+        # حماية: لو عدد كبير اختفى مرة واحدة غالبًا ملف البيانات فيه مشكلة، فما نسجلش حاجة كممسوحة
+        print("تحذير: %d سيرة اختفت مرة واحدة من البيانات؛ مش هتتسجل كممسوحة. راجع ملفات data/" % len(gone))
+        gone = []
+    today = datetime.date.today().isoformat()
+    for dg in gone:
+        inf = mem["known"].pop(dg)
+        inf["deleted"] = today
+        mem["deleted"][dg] = inf
+        print("اتسجلت كممسوحة (مش هترجع لو اترفعت تاني): %s - %s" % (inf.get("ref"), inf.get("name")))
+    for dg, w in seen.items():
+        mem["known"][dg] = mem_info(w)
+        mem["deleted"].pop(dg, None)  # رجعت للموقع يدويًا: ما تبقاش ممسوحة
+    deleted_pp = {inf["pp"]: inf for inf in mem["deleted"].values() if inf.get("pp")}
+    # أرقام السير الممسوحة ما تتستخدمش تاني لسيرة جديدة (علشان ما يحصلش لخبطة)
+    for inf in list(mem["known"].values()) + list(mem["deleted"].values()):
+        m = re.match(r"^([A-Z])-(\d+)$", str(inf.get("ref", "")))
+        if m:
+            counters[m.group(1)] = max(counters.get(m.group(1), 100), int(m.group(2)))
+    for w in data:
+        if w.get("pp"):
+            deleted_pp.pop(w["pp"], None)
+
     added = 0
     removed = 0
     defaulted = set()  # سير اتحطت لها مهنة افتراضية (ما اتعرفتش)
@@ -704,6 +767,13 @@ def main():
                 os.remove(pdf)
                 removed += 1
                 continue
+            if digest in mem["deleted"]:
+                o = mem["deleted"][digest]
+                print("اتمسحت قبل كده (%s - %s يوم %s): تم حذف الملف اللي اترفع تاني %s"
+                      % (o.get("ref"), o.get("name"), o.get("deleted"), rel))
+                os.remove(pdf)
+                removed += 1
+                continue
             print("جديد:", rel)
             tmp = tempfile.mkdtemp()
             try:
@@ -719,6 +789,13 @@ def main():
                 if pph and pph in pp_seen:
                     o = pp_seen[pph]
                     print("مكرر (نفس رقم الجواز موجود سابقًا: %s - %s): تم حذف النسخة الزائدة %s" % (o.get("ref"), o.get("name"), rel))
+                    os.remove(pdf)
+                    removed += 1
+                    continue
+                if pph and pph in deleted_pp:
+                    o = deleted_pp[pph]
+                    print("اتمسحت قبل كده (نفس رقم الجواز: %s - %s يوم %s): تم حذف الملف اللي اترفع تاني %s"
+                          % (o.get("ref"), o.get("name"), o.get("deleted"), rel))
                     os.remove(pdf)
                     removed += 1
                     continue
@@ -756,10 +833,12 @@ def main():
             data.append(entry)
             known.add(rel)
             seen[digest] = entry
+            mem["known"][digest] = mem_info(entry)
             added += 1
             print("   ->", {k: v for k, v in entry.items() if k != "file"})
 
     save_all(data)
+    save_memory(mem)
     print("تمت إضافة %d سيرة، واستكمال %d سيرة، وحذف %d ملف مكرر" % (added, filled, removed))
     write_review(data, defaulted, added, removed, dups)
 
