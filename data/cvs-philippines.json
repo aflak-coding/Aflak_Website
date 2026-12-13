@@ -16,21 +16,6 @@
       "xd": 1
     },
     {
-      "name": "CARLON ORGA GAY",
-      "nat": "n3",
-      "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm-1.pdf",
-      "photo": "/cvs/photos/carlon.png",
-      "job": "svc1",
-      "age": 52,
-      "rel": "o",
-      "st": "s",
-      "exp": "prev",
-      "ref": "P-102",
-      "status": "hidden",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "MAY RUFO BOFILL",
       "nat": "n3",
       "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41329-pm.pdf",
@@ -44,34 +29,6 @@
       "status": "hidden",
       "xc": 1,
       "xe": 1
-    },
-    {
-      "name": "MARILOU ADANO VERDADERO",
-      "nat": "n3",
-      "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm-1.pdf",
-      "photo": "/cvs/photos/philippines-whatsapp-image-2026-11-02-at-41330-pm-1-b.jpg",
-      "job": "svc1",
-      "age": 45,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "P-106",
-      "status": "hidden",
-      "xd": 1
-    },
-    {
-      "name": "EMELY MALLARI MENDI",
-      "nat": "n3",
-      "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm.pdf",
-      "photo": "/cvs/photos/philippines-whatsapp-image-2026-11-02-at-41330-pm-b.jpg",
-      "job": "svc1",
-      "age": 49,
-      "rel": "o",
-      "st": "m",
-      "exp": "new",
-      "ref": "P-107",
-      "status": "hidden",
-      "xd": 1
     },
     {
       "name": "SHERWIN RIVERA NAVALES",
@@ -159,50 +116,6 @@
       "ref": "P-117",
       "status": "hidden",
       "xd": 1
-    },
-    {
-      "name": "CV P-118",
-      "nat": "n3",
-      "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm.pdf",
-      "photo": "/cvs/photos/philippines-whatsapp-image-2026-11-02-at-41331-pm-b.jpg",
-      "job": "svc1",
-      "age": 49,
-      "rel": "o",
-      "st": "m",
-      "exp": "new",
-      "ref": "P-118",
-      "status": "hidden",
-      "xd": 1
-    },
-    {
-      "name": "CV P-119",
-      "nat": "n3",
-      "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm.pdf",
-      "photo": "/cvs/photos/philippines-whatsapp-image-2026-11-02-at-41328-pm-b.jpg",
-      "job": "svc1",
-      "age": 45,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "P-119",
-      "status": "hidden",
-      "xd": 1
-    },
-    {
-      "name": "Gloria Sarmiento Palapal",
-      "nat": "n3",
-      "file": "cvs/philippines/GLORIA SARMIENTO PALAPAL.pdf",
-      "photo": "/cvs/photos/2026-12-06-141225.png",
-      "job": "svc1",
-      "age": 51,
-      "rel": "o",
-      "st": "m",
-      "exp": "prev",
-      "ref": "P-120",
-      "status": "hidden",
-      "pp": "0a87e10ca8049bb3",
-      "xc": 1,
-      "xe": 1
     },
     {
       "name": "Maria Rowena Mercado Araji",
@@ -378,16 +291,14 @@
       "name": "Moling Alabat Dalidigan",
       "nat": "n3",
       "file": "cvs/philippines/MOLING ALABAT DALIDIGAN (1).pdf",
-      "photo": "/cvs/photos/philippines-moling-alabat-dalidigan-1-b.jpg",
+      "photo": "/cvs/photos/2026-12-13-141251.png",
       "job": "svc1",
       "age": 51,
       "rel": "m",
       "st": "m",
       "exp": "prev",
       "ref": "P-132",
-      "status": "available",
-      "xc": 1,
-      "xe": 1
+      "status": "available"
     }
   ]
 }
