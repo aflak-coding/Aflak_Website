@@ -355,7 +355,8 @@
       "status": "available",
       "pp": "00dd476712f9cc87",
       "file": "cvs/philippines/AFLAAK CV    - APAN, ALONA SALAZAR.pdf",
-      "photo": "cvs/photos/philippines-aflaak-cv-apan-alona-salazar-b.jpg"
+      "photo": "cvs/photos/philippines-aflaak-cv-apan-alona-salazar-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n3",
@@ -369,7 +370,22 @@
       "status": "available",
       "pp": "216470b4c6431c29",
       "file": "cvs/philippines/AFLAAK CV    - FERNANDEZ, GENOVEVA TAGULAO.pdf",
-      "photo": "cvs/photos/philippines-aflaak-cv-fernandez-genoveva-tagulao-b.jpg"
+      "photo": "cvs/photos/philippines-aflaak-cv-fernandez-genoveva-tagulao-b.jpg",
+      "xc": 1,
+      "xe": 1
+    },
+    {
+      "nat": "n3",
+      "name": "Moling Alabat Dalidigan",
+      "ref": "P-132",
+      "job": "svc1",
+      "rel": "m",
+      "st": "m",
+      "age": 51,
+      "exp": "prev",
+      "status": "available",
+      "file": "cvs/philippines/MOLING ALABAT DALIDIGAN (1).pdf",
+      "photo": "cvs/photos/philippines-moling-alabat-dalidigan-1-b.jpg"
     }
   ]
 }
