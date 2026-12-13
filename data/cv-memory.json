@@ -59,6 +59,12 @@
    "ref": "E-124",
    "pp": "754e535a624eb5ae"
   },
+  "09f12f9e6a72b9699d3edf89c431605a79adcfd0c132c63174ac77c5a0910234": {
+   "file": "cvs/ethiopia/BIZUNESH  TADESSE  BIRU.pdf",
+   "name": "Bizunesh Tadesse Biru",
+   "ref": "E-379",
+   "pp": "d104260a38324869"
+  },
   "0a50dfc454ea1ee0d06de6e042d45113fa6332074082b32673649ab74eff9137": {
    "file": "cvs/ethiopia/MULU  DAGNAW  NEGA.pdf",
    "name": "Mulu Dagnaw Nega",
@@ -185,6 +191,12 @@
    "name": "Rahma Shiro",
    "ref": "E-273"
   },
+  "1649b4f8ebdb07bee0f1afaf6fda6f9c5040b43475062c423936e7dfa3f0a54d": {
+   "file": "cvs/ethiopia/HABTAM  MENGISTIE  MERSHA.pdf",
+   "name": "Habtam Mengistie Mersha",
+   "ref": "E-383",
+   "pp": "bdb964757d3e4de4"
+  },
   "167b3b5b265d2bc6b54abd6e7590cbe3e95439e8fa9db8795b47ee6ce0c020dd": {
    "file": "cvs/ethiopia/ASIYA  SULTAN  ABDO.pdf",
    "name": "Asiya Sultan Abdo",
@@ -237,6 +249,12 @@
    "name": "Beza Awraris Kelilew",
    "ref": "E-283",
    "pp": "be2bf5675a8d23fc"
+  },
+  "212ab2fc5ef20c10f2665c17cd64332725a76617bf586a563ad8def0c731d283": {
+   "file": "cvs/ethiopia/ABEBECH AGAZHE SERU (CHRSTIAN CV).pdf",
+   "name": "Abebech Agazhe Seru",
+   "ref": "E-376",
+   "pp": "1cb4faef74bd55ab"
   },
   "226d5a5a4482495381e740e334841901a30f0dbce676ae527f7dbaa99e41acd3": {
    "file": "cvs/ethiopia/LEYILA  KEDIR  HUSSEN.pdf",
@@ -296,6 +314,12 @@
    "name": "Aster Geto Derbew",
    "ref": "E-114",
    "pp": "06594e47b52aceab"
+  },
+  "2658c287d7b9184825cf45b63207183ac201780a06eadd1b3d548a49e1b9f248": {
+   "file": "cvs/ethiopia/TOYBA  MOHAMMED  SEID (EX CV).pdf",
+   "name": "Toyba Mohammed Seid",
+   "ref": "E-390",
+   "pp": "31c48bc7c16f3613"
   },
   "26a628552abe4b2941367943916c035ce4d17a0c91f43de782625642b3e522ed": {
    "file": "cvs/ethiopia/SEADA CV EX.pdf",
@@ -382,6 +406,12 @@
    "name": "Soretri Bati Guye",
    "ref": "E-174",
    "pp": "25fceee1e7beb601"
+  },
+  "312beafef7576b72569efc62277cbe69fcfc856a21e6325570029c79c5ae6adb": {
+   "file": "cvs/ethiopia/SEADA  AHMED  ABI.pdf",
+   "name": "Seada Ahmed Abi",
+   "ref": "E-388",
+   "pp": "e25357ffc4883eb6"
   },
   "31c9b5b477a13241b2589a212b75c99f55e5cc3111da16209f34d7fc23c6760a": {
    "file": "cvs/kenya/agnes-nyaboke-cv.pdf",
@@ -606,6 +636,12 @@
    "ref": "E-176",
    "pp": "376286f91b041e04"
   },
+  "4a774f871a6092d190d4222d22b41f1bf3fda28dedc276635f2b0ce0cc511e45": {
+   "file": "cvs/ethiopia/ABEBU  SISAY  ARAGE.pdf",
+   "name": "Abebu Sisay Arage",
+   "ref": "E-377",
+   "pp": "b269db2ccd4bda19"
+  },
   "4b044d86ac458c8c2957653f37e9a0f6314f2011b698566c1be42702ba2b8471": {
    "file": "cvs/ethiopia/ZEMAY  ALI  HASSEN.pdf",
    "name": "Zemay Ali Hassen",
@@ -669,6 +705,12 @@
    "ref": "E-334",
    "pp": "d9700840891b6b56"
   },
+  "51c269e30cc3ed97b4444fe3506e34e3bc9898133178803d8362d57b9c0ce510": {
+   "file": "cvs/ethiopia/ZEWUDE  MANAYE  ALEMU.pdf",
+   "name": "Zewude Manaye Alemu",
+   "ref": "E-392",
+   "pp": "894740fbca439a81"
+  },
   "5311b171895d118496e5f8fdd3d2fc74cb5abfe3388897cc6164480248c6c142": {
    "file": "cvs/bangladesh/AKLIMA BEGUM - A00822913 (Skilled) CV.pdf",
    "name": "AKLIMA BEGUM",
@@ -721,6 +763,12 @@
    "ref": "E-305",
    "pp": "cfdcfa17b770266d"
   },
+  "583024cc5571ddd8b564406489a36a0d8abafe077c44c109b210885588077eb8": {
+   "file": "cvs/ethiopia/GENET  GEBREMICHAEL  GEBREHIWOT.pdf",
+   "name": "Genet Gebremichael Gebrehiwot",
+   "ref": "E-381",
+   "pp": "d6352f9d4b85e9dd"
+  },
   "59d54c2552ad72351db70052e2c46a8f3823f03f536a256c65447b27311d1cd6": {
    "file": "cvs/ethiopia/AGERIT CV.pdf",
    "name": "Ageritu Dadi Arido",
@@ -731,6 +779,12 @@
    "file": "cvs/ethiopia/TIGUADED SISAY CV MOHAMMED.pdf",
    "name": "Tiguaded Sisay",
    "ref": "E-375"
+  },
+  "5a3dd0728e1b5d98d7b519dc24c968c3cd4667915a4bf16d30b8a31d8c04070c": {
+   "file": "cvs/ethiopia/TIRUWERK  JEBERU  SETE.pdf",
+   "name": "Tiruwerk Jeberu Sete",
+   "ref": "E-389",
+   "pp": "4b2f85bc0b10489a"
   },
   "5a8af7babb0c695d8d53098fd3131e6db7cecddf19c35a625649d6bcbbb46f9a": {
    "file": "cvs/ethiopia/aynalem-belayneh-bekele.pdf",
@@ -1071,6 +1125,12 @@
    "ref": "E-257",
    "pp": "176459c8aceda28b"
   },
+  "7f0186cfc176a9d00dba797d364bc43b30e88873f814f7df4df7c3627bd62bd8": {
+   "file": "cvs/ethiopia/YESHIWORK  TAFETE  GETACHEW (CHRSTIAN CV).pdf",
+   "name": "Yeshiwork Tafete Getachew",
+   "ref": "E-391",
+   "pp": "65f7894a3f376e66"
+  },
   "7f41a55c4fd56350203c2361473c24c9d0921ff1af45132c7386a26bb53fb68c": {
    "file": "cvs/ethiopia/DEMA  BOSO  LACHEBO.pdf",
    "name": "Dema Boso Lachebo",
@@ -1128,6 +1188,12 @@
    "name": "Stella Sada Jackson",
    "ref": "K-112",
    "pp": "d6aed780174e46b8"
+  },
+  "8638d49c1d7f6b9612cbd709e2b0c62f1c448017dd788cf5c1a5b5d2bd3030c6": {
+   "file": "cvs/ethiopia/SARA  SISAY  ASEFA.pdf",
+   "name": "Sara Sisay Asefa",
+   "ref": "E-387",
+   "pp": "6aec8f23e0f61f66"
   },
   "86f7fc2f2543b346770cf2192987bf51aa75cd92d97046ba322be734ccdde541": {
    "file": "cvs/bangladesh/A11608070 S-1101.pdf",
@@ -1270,6 +1336,12 @@
    "file": "cvs/ethiopia/SEADA ALI CV MOHAMMED.pdf",
    "name": "Seada Ali",
    "ref": "E-373"
+  },
+  "96a20971d05cee4587ed37c0112b9903584b395c5335b54f948b55d0b452dd7e": {
+   "file": "cvs/ethiopia/share-1795738858898-DOC-20261127-WA0026.pdf",
+   "name": "Kebene Teshome Wondimu",
+   "ref": "E-393",
+   "pp": "90ed4bca76be8e71"
   },
   "96c33c7813841e311f257b40f6115c603b5d2a60cb27f330dc2629989c48e457": {
    "file": "cvs/bangladesh/LUCKY AKTER - A02164523 (Skilled) CV.pdf",
@@ -1539,6 +1611,12 @@
    "ref": "E-333",
    "pp": "aab92f3aa2ba4f4a"
   },
+  "b8f423da86a8a82345eb43e8e8927e3ddbfa0ff8dd733823b1378cc8cfb18d22": {
+   "file": "cvs/ethiopia/LIKE  BEYENE  KETEMA.pdf",
+   "name": "Like Beyene Ketema",
+   "ref": "E-384",
+   "pp": "c3c954dcc2c1b954"
+  },
   "b9b86cb543ff095c5e7fc9972945dfac3c6a8bea68f4ef054cf040bf81577313": {
    "file": "cvs/ethiopia/SEADA  HUSSEN  ALI.pdf",
    "name": "Seada Hussen Ali",
@@ -1675,6 +1753,12 @@
    "name": "Ahlam Abay Abye",
    "ref": "E-343",
    "pp": "86c97b8b32d4f335"
+  },
+  "c866b62be0faa878152615db0731a465388ba81461897b7ba9b6282cfab055fa": {
+   "file": "cvs/ethiopia/FKIRADDIS  YIBABE  DILE.pdf",
+   "name": "Fkiraddis Yibabe Dile",
+   "ref": "E-380",
+   "pp": "0c87ece99416608b"
   },
   "c8df5b66564aa93a97d13747421fadb51a5869d11b1a3cec0f9c2e6fbf37c72e": {
    "file": "cvs/bangladesh/REHENA - A22784679 (Skilled) CV.pdf",
@@ -2007,6 +2091,12 @@
    "ref": "E-164",
    "pp": "708f4991c1abbab9"
   },
+  "ed57ba0477c255a059fe901b36ceca04d078edafd8a3ede0adb69761727fe6af": {
+   "file": "cvs/ethiopia/GENET  SISAY  WORKU.pdf",
+   "name": "Genet Sisay Worku",
+   "ref": "E-382",
+   "pp": "3ace535ae9dd8c9e"
+  },
   "ed62dcd3911bb9894fd66d58a88b409dbf77fc35d8e7c40ae724fd248052ad87": {
    "file": "cvs/ethiopia/JEMILA  YIMAM  AHMED.pdf",
    "name": "Jemila Yimam Ahmed",
@@ -2077,6 +2167,12 @@
    "ref": "E-351",
    "pp": "9e9c4ae1e6196b27"
   },
+  "f5b9372884d23694b0ff36bff508b61dbf158907d8ff623f3d5eda99cf60aa50": {
+   "file": "cvs/ethiopia/MARSHET  TESHOME  HAILU.pdf",
+   "name": "Marshet Teshome Hailu",
+   "ref": "E-385",
+   "pp": "b7b62218603cdeb6"
+  },
   "f5ecceb503cef121399d8a6116011561f23c427ec7cbbca8a4dd7344ee0dd0b3": {
    "file": "cvs/ethiopia/EKRAM SEID CV YUSUF.pdf",
    "name": "Ekram Seid",
@@ -2123,6 +2219,12 @@
    "ref": "E-129",
    "pp": "88cbf6aa85e870dc"
   },
+  "f93b590e449db073df9e1a83efa7b0d6dfd509cabdf4efae9d908400a5c3b36f": {
+   "file": "cvs/ethiopia/MULU  WUBETU  MEKONNEN.pdf",
+   "name": "Mulu Wubetu Mekonnen",
+   "ref": "E-386",
+   "pp": "413f164966eec3c9"
+  },
   "fac17ca253bab7ea48b41b6248510670e24ceaf53632d502fd8ad6237316bce2": {
    "file": "cvs/ethiopia/LUBABA  MEKONNEN  WUSSEN.pdf",
    "name": "Lubaba Mekonnen Wussen",
@@ -2138,6 +2240,12 @@
    "file": "cvs/bangladesh/a04179757-f-859.pdf",
    "name": "Mst Ajama",
    "ref": "A-859"
+  },
+  "fb831a50a8f094c506e5f9d49cb84a5b7199190d006031a9c338539e64ca02e4": {
+   "file": "cvs/ethiopia/AMBERIYA  MENSUR  SHEYCHO.pdf",
+   "name": "Amberiya Mensur Sheycho",
+   "ref": "E-378",
+   "pp": "f8345ca4d2210ad2"
   },
   "fbf6a299c6216194f0ef806f3e9710f8cc35f818f140befab4d6a832d26a22c1": {
    "file": "cvs/ethiopia/FIRDOS  AHMED  HUSSEN.pdf",
