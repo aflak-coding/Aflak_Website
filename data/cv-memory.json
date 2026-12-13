@@ -1,0 +1,2204 @@
+{
+ "known": {
+  "007e452ce3b371ed4b2d41737c5065944f20bb600a98f95d2dc3ffb76defa0cd": {
+   "file": "cvs/ethiopia/MEDINA  MOHAMMED  DAMTE.pdf",
+   "name": "Medina Mohammed Damte",
+   "ref": "E-255",
+   "pp": "6bd3ef0a41ba178d"
+  },
+  "01e2c54dc7a560afe5334f1d22199680ffe739e6758340502105a01a6fe6f877": {
+   "file": "cvs/ethiopia/LUBABA  MOHAMMED  UMER.pdf",
+   "name": "Lubaba Mohammed Umer",
+   "ref": "E-291",
+   "pp": "097ff6c2cfe56339"
+  },
+  "022e0dc5ec92b1ead5f7e85ec1286a24d5d8823ba02367b1834aa49b7bad6b03": {
+   "file": "cvs/ethiopia/TEMRE AHMED MUHAMMED (MUSLIM).pdf",
+   "name": "Temre Ahmed Muhammed",
+   "ref": "E-337",
+   "pp": "36a8a010401923fb"
+  },
+  "0570585244808984b28c9065c613b54f7755e2a48305074f8fbc6125ed6487dc": {
+   "file": "cvs/ethiopia/HIKMA  MUHAMMED  OUMER.pdf",
+   "name": "Hikma Muhammed Oumer",
+   "ref": "E-251",
+   "pp": "76fdc52e8e976238"
+  },
+  "05c9dfe7d83fd112a3209e79a48ad1189b349f30cb990f7688051a3776655ea3": {
+   "file": "cvs/ethiopia/SEMIRA CV.pdf",
+   "name": "Semira Hamdela Shafi",
+   "ref": "E-170",
+   "pp": "8c3314da86d1de73"
+  },
+  "064c972d75255f3c63194f64b7d22a0cfae52a4539035856a0e73e103565ba8d": {
+   "file": "cvs/ethiopia/FIKER DESSIE  ALENE.pdf",
+   "name": "Fiker Dessie Alene",
+   "ref": "E-286",
+   "pp": "22265de4ad9874df"
+  },
+  "075225f7781046ffb28c4f277cb7e54b30df83f1087e9401dc5ebb4dc6229c05": {
+   "file": "cvs/ethiopia/SEFIYA  HUSSEN  SHANE.pdf",
+   "name": "Sefiya Hussen Shane",
+   "ref": "E-167",
+   "pp": "b9ce33a5c5522486"
+  },
+  "0757866857acdba68b9275e30f25822c998682fe829b80a9a2cfc5feb0b45282": {
+   "file": "cvs/ethiopia/MILKI  UMER  KASIM.pdf",
+   "name": "Milki Umer Kasim",
+   "ref": "E-297",
+   "pp": "a1f9815c8e6e1c96"
+  },
+  "085a8d04208dec0c3c4db488482956c08cec01ebb6da122425c11ce887dddc69": {
+   "file": "cvs/bangladesh/A05964141 A-1036.pdf",
+   "name": "Aklima",
+   "ref": "B-137"
+  },
+  "08d544e719c7921e6125b3d1400b6888706bc48eadc57cc59b9175185b1b1685": {
+   "file": "cvs/ethiopia/ERUKIYA AHMED  SEID.pdf",
+   "name": "Erukiya Ahmed Seid",
+   "ref": "E-124",
+   "pp": "754e535a624eb5ae"
+  },
+  "0a50dfc454ea1ee0d06de6e042d45113fa6332074082b32673649ab74eff9137": {
+   "file": "cvs/ethiopia/MULU  DAGNAW  NEGA.pdf",
+   "name": "Mulu Dagnaw Nega",
+   "ref": "E-299",
+   "pp": "62aa3c062ff0cd03"
+  },
+  "0a7c952a6ce21609686b464af4e5b3696e8c41c642d1bd8d53b92469fc019e40": {
+   "file": "cvs/bangladesh/BIRTUKAN ASFAW CV MOHAMMED.pdf",
+   "name": "Birtukan Asfaw Mohammed",
+   "ref": "B-142"
+  },
+  "0ab61190ae24ca458caf5ca4e939a3cd6ad6d5807294ed5a0e7df03df3683e6c": {
+   "file": "cvs/ethiopia/MISRA  HASAN  GURACHA.pdf",
+   "name": "Misra Hasan Guracha",
+   "ref": "E-152",
+   "pp": "a8b031678a34bc39"
+  },
+  "0b4e7b50262f3fb57c83a731a9e74c9de12e02e3d946d1891852b303e8a3c57c": {
+   "file": "cvs/philippines/MOLING ALABAT DALIDIGAN (1).pdf",
+   "name": "Moling Alabat Dalidigan",
+   "ref": "P-132"
+  },
+  "0cfffbbabfcb9b79fae2dcfb728c5fea8a11b9d425f1b675915f2bedb1635da0": {
+   "file": "cvs/ethiopia/SIMEGN  NIGUS  ADANE.pdf",
+   "name": "Simegn Nigus Adane",
+   "ref": "E-302",
+   "pp": "6c1cb0cf525f3e64"
+  },
+  "0dc3621f6e2a75f9c3519a8d444296c29144eeb69b476872878b2f1ce84d95ee": {
+   "file": "cvs/ethiopia/FATUMA  AYALEW  ALEKA.pdf",
+   "name": "Fatuma Ayalew Aleka",
+   "ref": "E-126",
+   "pp": "0ba6b88502943a8c"
+  },
+  "0df764d8af65625f7401fbdf3d600ba0d602dad37967fbac9f0455bd713dc89d": {
+   "file": "cvs/ethiopia/MESERET  BAYE  FELEKE.pdf",
+   "name": "Meseret Baye Feleke",
+   "ref": "E-150",
+   "pp": "79fee90c6b167917"
+  },
+  "0e3a3d468487ca77f9fde4a7f6419139914923cac2d4cdcc4cbf7faa5b503696": {
+   "file": "cvs/ethiopia/AMINAT  AHMED  ASSEN1.pdf",
+   "name": "Aminat Ahmed Assen",
+   "ref": "E-264",
+   "pp": "4f07fd1c9adb2b06"
+  },
+  "0e9f355323ce57ddb0f7ab641925d2e3d6621eae4bf4ecaa6a3002ea3642e844": {
+   "file": "cvs/bangladesh/NIGIST KEMACHEW CV YUSUF.pdf",
+   "name": "Nigist Kemachew Yusuf",
+   "ref": "B-152"
+  },
+  "0f43ca1e30340e8c9d42e8ee5b230ee8fa2ecd2e7bd825c39f03255bc65e1bfa": {
+   "file": "cvs/bangladesh/a03022065-a-1029.pdf",
+   "name": "Rabeya Begum",
+   "ref": "S-1029"
+  },
+  "0f4d10f673aa594ffb20936b285e8e2af252cf65e118f819885c191c0e447927": {
+   "file": "cvs/ethiopia/SEBONTU  HUSSEIN  TITA.pdf",
+   "name": "Sebontu Hussein Tita",
+   "ref": "E-166",
+   "pp": "57ddddf21fbea24f"
+  },
+  "0fdcfefa80239a86558f045f54c39e8420ede57241b9708f74e92f7761fd2f97": {
+   "file": "cvs/ethiopia/ZEHARA  KASSAYE  YIMAM.pdf",
+   "name": "Zehara Kassaye Yimam",
+   "ref": "E-189",
+   "pp": "59937833973a6b9f"
+  },
+  "10f39ce9004841efe08ec7cf3f011eedb36641ab5b1ed034d631e9619ad6efb4": {
+   "file": "cvs/bangladesh/a20669500-a-1029.pdf",
+   "name": "Shahana",
+   "ref": "A-1029"
+  },
+  "10fe297c1db2291b93a5489e7ab8d7962973411501182971096a92fbb400ad25": {
+   "file": "cvs/ethiopia/SOFIYA  DAWUD  RESHID.pdf",
+   "name": "Sofiya Dawud Reshid",
+   "ref": "E-173",
+   "pp": "65e43efb5a81ded5"
+  },
+  "11035f0520d46b8e2da309b41b139a79aa41a8cc30bd7fc319401502bd6facef": {
+   "file": "cvs/ethiopia/ENATYE  ALEMU  ESHETU.pdf",
+   "name": "Enatye Alemu Eshetu",
+   "ref": "E-199",
+   "pp": "786bb65f04347ddd"
+  },
+  "118773f3cbf8b6d0fef9b8c07122090c2925e2cf977eae5ca9b0ec0073a43808": {
+   "file": "cvs/ethiopia/HAWI  WENDIMU  BEKELE.pdf",
+   "name": "Hawi Wendimu Bekele",
+   "ref": "E-138",
+   "pp": "3c584c238641d70f"
+  },
+  "125f36e7ee56abdb76bffa91cc25fb7478f23018391f6defadbf462cbd49829d": {
+   "file": "cvs/philippines/MARIA ROWENA MERCADO ARAJI.pdf",
+   "name": "Maria Rowena Mercado Araji",
+   "ref": "P-121",
+   "pp": "e0fcf3f53478554e"
+  },
+  "136cf07d725184b43a690079b2ed8e4f383ca61c4b65ffb9293f73cfbe3fdcc1": {
+   "file": "cvs/ethiopia/MOMINA  SULTAN  GISHE.pdf",
+   "name": "Momina Sultan Gishe",
+   "ref": "E-298",
+   "pp": "809fce06b08c3167"
+  },
+  "1385e777f78d46e63f1cf28f18dfc05034bdf9d73ec2fc7e133e8e9e79b8fcdd": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm.pdf",
+   "name": "CV P-118",
+   "ref": "P-118"
+  },
+  "13c6b0098fe286347f8d85caeda66d52bdc3d4e22653a52b060223781201accf": {
+   "file": "cvs/ethiopia/FATUMA CV.pdf",
+   "name": "Fatuma Abate Seid",
+   "ref": "E-130",
+   "pp": "e69775fa95d5722c"
+  },
+  "13f8c0ae48d96f5df9b82523771bc147d365001bbdf8d0f891eee69e67b980bb": {
+   "file": "cvs/ethiopia/SITINA  ENDRIS   ARAGAW.pdf",
+   "name": "Sitina Endris Aragaw",
+   "ref": "E-172",
+   "pp": "db53a9401359e64e"
+  },
+  "1446563a2d0762a2221cd40c8ed983f040a2d1c4bffffdedcb8e3cf44b3760f9": {
+   "file": "cvs/ethiopia/BIRTUKAN  SEID  ALI.pdf",
+   "name": "Birtukan Seid Ali",
+   "ref": "E-284",
+   "pp": "1ea637d4bb1027e4"
+  },
+  "15a5fb688cbafd8592bddd8b15664efab82ecf9ce4e3fc70ddabab7ce07f6ac5": {
+   "file": "cvs/ethiopia/rahma-shiro.pdf",
+   "name": "Rahma Shiro",
+   "ref": "E-273"
+  },
+  "167b3b5b265d2bc6b54abd6e7590cbe3e95439e8fa9db8795b47ee6ce0c020dd": {
+   "file": "cvs/ethiopia/ASIYA  SULTAN  ABDO.pdf",
+   "name": "Asiya Sultan Abdo",
+   "ref": "E-111",
+   "pp": "c0dd43e4c6872414"
+  },
+  "17b0cc4a03806aa2b1451482ebd731313d8e386da03d83a81838d73c6166c4e1": {
+   "file": "cvs/ethiopia/ATALA  HAILE  CHANE.pdf",
+   "name": "Atala Haile Chane",
+   "ref": "E-279",
+   "pp": "c25a14a75a8d448c"
+  },
+  "17efa2e5bf933da58af0ec3818c0fd053758c89f3e0ab2a5e9003b6e3599cd17": {
+   "file": "cvs/ethiopia/SEADA  ALEBACHEW  MOLLA.pdf",
+   "name": "Seada Alebachew Molla",
+   "ref": "E-228",
+   "pp": "57d1b0d92fedbdf0"
+  },
+  "18e88b1c075078c696b552015dd8c8447e7a1388e35fda14dafc6bdf38cc4b21": {
+   "file": "cvs/ethiopia/ZINET  MOHAMMED  ALI.pdf",
+   "name": "Zinet Mohammed Ali",
+   "ref": "E-197",
+   "pp": "a9629c4f76a54c96"
+  },
+  "19f917ba47e896f4d0a4239f7e527c8fe8ee940d1638586a708bc53482c1e382": {
+   "file": "cvs/bangladesh/1448.pdf",
+   "name": "Nusrat Arifin Papiya",
+   "ref": "B-112"
+  },
+  "1b3a139c6108423e6b7ac3238ab525ebe35f8802782ff776be7adc74d58b52cd": {
+   "file": "cvs/ethiopia/SOFIA  MUHAMMED  AYALEW.pdf",
+   "name": "Sofia Muhammed Ayalew",
+   "ref": "E-330",
+   "pp": "8eab7ba9b31710d8"
+  },
+  "1c1d874ad3ac61ec75701a63cacef92192161aa4206da69ac81b4e0b2a9eaebb": {
+   "file": "cvs/ethiopia/SEMIRA  SEID  KEBEDE.pdf",
+   "name": "Semira Seid Kebede",
+   "ref": "E-230",
+   "pp": "388c4c3be6973ad7"
+  },
+  "1e722a7aa531b5c02a71c6bdf4b6475890a3e01e951adc85c2dfea608f8a2c0a": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm-1.pdf",
+   "name": "CARLON ORGA GAY",
+   "ref": "P-102"
+  },
+  "20d01ac90ddf6f292016feeb14d16e401fbe2ef7b465250c967438e63796c8d6": {
+   "file": "cvs/ethiopia/SHIBASH  MUHAMMED  AHMED.pdf",
+   "name": "Shibash Muhammed Ahmed",
+   "ref": "E-171",
+   "pp": "e2ce36650347d7d3"
+  },
+  "2118ad97791b26d9d64593e1ed31d918fc32574cb7b9d186214afcb1d9b90350": {
+   "file": "cvs/ethiopia/BEZA  AWRARIS  KELILEW.pdf",
+   "name": "Beza Awraris Kelilew",
+   "ref": "E-283",
+   "pp": "be2bf5675a8d23fc"
+  },
+  "226d5a5a4482495381e740e334841901a30f0dbce676ae527f7dbaa99e41acd3": {
+   "file": "cvs/ethiopia/LEYILA  KEDIR  HUSSEN.pdf",
+   "name": "Leyila Kedir Hussen",
+   "ref": "E-146",
+   "pp": "4aa74e41c91d8c49"
+  },
+  "2370d7090e5ed0f53692d30d83e2cabad79ddcae04d0a06d0bb0f4ca5f0436de": {
+   "file": "cvs/bangladesh/A04082441 S-1036.pdf",
+   "name": "Milan Begum",
+   "ref": "A-417"
+  },
+  "23a3b2c97e3d5ed5b438126ddffc4d7aaad3ec39d4d7c2a30f0f305c0bc4a1eb": {
+   "file": "cvs/ethiopia/MESERET  ALI  LEGESE.pdf",
+   "name": "Meseret Ali Legese",
+   "ref": "E-325",
+   "pp": "de5663581015e881"
+  },
+  "23a5e8c3adc34bcb72aa5772c2f74c112716993a1d888a66574aa29ac0bd2b7e": {
+   "file": "cvs/ethiopia/BIRTIKAN  MERSHA  MENGISTU.pdf",
+   "name": "Birtikan Mersha Mengistu",
+   "ref": "E-119",
+   "pp": "158678e6b44a1617"
+  },
+  "23c149d31f4a48bb99389a37cefae5b68ceb2d0a1190d7dfbf141b8975cf56bb": {
+   "file": "cvs/ethiopia/BONTU  SISAY  MITIKU.pdf",
+   "name": "Bontu Sisay Mitiku",
+   "ref": "E-207",
+   "pp": "1df86eb8369d979e"
+  },
+  "23fdf3a7efa254cd7acbe14f9ae98b2c0899943508247a4aefc4820a4fc63328": {
+   "file": "cvs/ethiopia/BARA  MIESO  WEYA.pdf",
+   "name": "Bara Mieso Weya",
+   "ref": "E-281",
+   "pp": "89a9f96139d85dfc"
+  },
+  "24074abda9cd3a2e19da040db8e03b6803498baa4ef7dc679d236308e186995c": {
+   "file": "cvs/ethiopia/FIREHIWOT  BELEGE  WOLDE.pdf",
+   "name": "Firehiwot Belege Wolde",
+   "ref": "E-132",
+   "pp": "658964a13281ff5f"
+  },
+  "254023573a39c8c5f17425a28c51a70eb9752b4a9f8ca9a4f33f7d6152b9c35f": {
+   "file": "cvs/ethiopia/MESERET KASSA BRLE CHRIS.pdf",
+   "name": "Meseret Kassa Brle",
+   "ref": "E-357",
+   "pp": "d569de5fffe819c3"
+  },
+  "25837519631b8ea706c51fc1fa37c0e80d01c626f15e2651b780b772a328f9e0": {
+   "file": "cvs/ethiopia/EMAN  ENDRIS  YIMER.pdf",
+   "name": "Eman Endris Yimer",
+   "ref": "E-211",
+   "pp": "831b4eaf23c3f871"
+  },
+  "25a7299f896c4a537a1db2569e263eab0d3afc0a1a8f51e350eea60c05752cef": {
+   "file": "cvs/ethiopia/ASTER CV.pdf",
+   "name": "Aster Geto Derbew",
+   "ref": "E-114",
+   "pp": "06594e47b52aceab"
+  },
+  "26a628552abe4b2941367943916c035ce4d17a0c91f43de782625642b3e522ed": {
+   "file": "cvs/ethiopia/SEADA CV EX.pdf",
+   "name": "Seada Seid Aragaw",
+   "ref": "E-245",
+   "pp": "8499777e79f083e0"
+  },
+  "270e0df24502f27a780a100d030332a82aec4188d999e1505926fb3b1a8f9722": {
+   "file": "cvs/ethiopia/NEFISA  AWOL  ASFAW.pdf",
+   "name": "Nefisa Awol Asfaw",
+   "ref": "E-328",
+   "pp": "a61dcc8d31343165"
+  },
+  "274407d4f548076a2f69aa88e34c6dd4fd5c9d2b99c753577fcdd397b404dc48": {
+   "file": "cvs/ethiopia/FATUMA  ALI  HASSEN.pdf",
+   "name": "Fatuma Ali Hassen",
+   "ref": "E-341",
+   "pp": "fa4f21298fabb807"
+  },
+  "276e66c86006cf5b6e773acc017d365506999d3cf5239cd6b4932e72a8b1eb5f": {
+   "file": "cvs/ethiopia/SEADA   ALYU  MUHAMMED.pdf",
+   "name": "Seada Alyu Muhammed",
+   "ref": "E-258",
+   "pp": "09bd97e39e23a4d6"
+  },
+  "289c32237b828135ed1c470d499b2961849810f88e4cb91c76e5d152cca98e99": {
+   "file": "cvs/ethiopia/SEMIRA  YIMAM  TEFERA.pdf",
+   "name": "Semira Yimam Tefera",
+   "ref": "E-301",
+   "pp": "787262384042dc37"
+  },
+  "2bc2faa1734977d7706824be008cb61242ef705de951f53343c46cb70a01b71c": {
+   "file": "cvs/ethiopia/AZIZA  YESUF  INDRIS.pdf",
+   "name": "Aziza Yesuf Indris",
+   "ref": "E-206",
+   "pp": "d36dedfd06cb5cc9"
+  },
+  "2c333658581dbf721279b8a69611f48ce00fb9f3717b1793c702bc38d36f1d6f": {
+   "file": "cvs/ethiopia/MEDINA  AWOL  MEHAMED.pdf",
+   "name": "Medina Awol Mehamed",
+   "ref": "E-219",
+   "pp": "0d508417cec50d7e"
+  },
+  "2c538fc6dd08dd56ebadb2c2cf0516d524b89327791cc89cf02b4bd7b5750eb3": {
+   "file": "cvs/ethiopia/ZEYTUNA  USMAN  HASENO.pdf",
+   "name": "Zeytuna Usman Haseno",
+   "ref": "E-196",
+   "pp": "3d96dee7f876d09d"
+  },
+  "2c7b023ff074419a49d95ba71ea843fd0d15b6f8bf26642773659c3b0951b05a": {
+   "file": "cvs/ethiopia/RAHMET CV.pdf",
+   "name": "Rahmet Ali Adem",
+   "ref": "E-156",
+   "pp": "d01d9924c03d4011"
+  },
+  "2d926acb056cb8dd2b04a31f618d724edcf7bd555ea427433b6855949b506909": {
+   "file": "cvs/bangladesh/a09501227-a-1024.pdf",
+   "name": "Shuly Begum",
+   "ref": "S-1024"
+  },
+  "2e43dfaf5e77b6d4e448e0dbb8b1a3873e2a91b324ec232e83792831962201e6": {
+   "file": "cvs/bangladesh/A20169259 A-1038.pdf",
+   "name": "Sumana",
+   "ref": "B-138"
+  },
+  "2fd7b5e5e37a0373a0d98f5dc5da39c79b4633f781ad45edcb863cebfb47cb44": {
+   "file": "cvs/ethiopia/KUBRA  MUHAMMED  EBIRE.pdf",
+   "name": "Kubra Muhammed Ebire",
+   "ref": "E-253",
+   "pp": "f5b7f17a61c3e800"
+  },
+  "30103dc29b13adca0d4aab6eb9bad7803c058a4ad8637aa54e2751f73ea20283": {
+   "file": "cvs/bangladesh/a17719500-a-964.pdf",
+   "name": "Mst Monjila Akter Koli",
+   "ref": "S-964"
+  },
+  "303783bc681379bc75195824b6fa81408c11e1a0c981a6e8f81623d87cc83551": {
+   "file": "cvs/ethiopia/TEMIR YIMER.pdf",
+   "name": "Temir Yimer",
+   "ref": "E-312"
+  },
+  "310b26060ebb3e314a9c94e2a3620543e06089bb706ab1c18b078dbfceba0026": {
+   "file": "cvs/ethiopia/SORETRI  BATI  GUYE.pdf",
+   "name": "Soretri Bati Guye",
+   "ref": "E-174",
+   "pp": "25fceee1e7beb601"
+  },
+  "31c9b5b477a13241b2589a212b75c99f55e5cc3111da16209f34d7fc23c6760a": {
+   "file": "cvs/kenya/agnes-nyaboke-cv.pdf",
+   "name": "Agnes Nyaboke Ondieki",
+   "ref": "K-101",
+   "pp": "ee21b688296d6276"
+  },
+  "31d7a32057af4f0244bd23f14bf26338ac0618fc845933cdc0303a1226ad4644": {
+   "file": "cvs/ethiopia/KEMILA AHMED  YASIN.pdf",
+   "name": "Kemila Ahmed Yasin",
+   "ref": "E-321",
+   "pp": "888e91612d8b6f88"
+  },
+  "3244ebc01fd75ba20813e8b30b3904f78423011c9afffa274b418fc49bff484d": {
+   "file": "cvs/bangladesh/MST MONJUARA BEGUM - A12772964 (Skilled) CV.pdf",
+   "name": "MST MONJUARA BEGUM",
+   "ref": "B-128"
+  },
+  "326816e938e3884acd8c16ea1c94ccce82f578b3312c8f3b059e725c1d18cbab": {
+   "file": "cvs/ethiopia/SEADA   MOHAMMED  SEID.pdf",
+   "name": "Seada Mohammed Seid",
+   "ref": "E-259",
+   "pp": "f11f450453b73b40"
+  },
+  "330a573b8e6ed8918a870f06fa8268110c4a6ae5b2a8784b5841904827969686": {
+   "file": "cvs/bangladesh/ASMA AKTER.pdf",
+   "name": "ASMA AKTER",
+   "ref": "B-122",
+   "pp": "9f0e2c14b1c87ee4"
+  },
+  "3450b1aa8858499d9f73981709764249b367dd2fc0dc1a49c699577db9f2422d": {
+   "file": "cvs/ethiopia/RAHMET  TRSHOME  KEBEDE.pdf",
+   "name": "Rahmet Trshome Kebede",
+   "ref": "E-225",
+   "pp": "e72047c780827da4"
+  },
+  "347548e832b469a589ab61ee7849c28ad14bf07572f69060cd41d6307f0b327c": {
+   "file": "cvs/philippines/Driver Filipino.pdf",
+   "name": "ABDULBARI ABAD MANTAWIL",
+   "ref": "P-123",
+   "pp": "c70857d580465d71"
+  },
+  "35038fa0513c37db20c169975e676159cbf6a0d8eb5238712225cd9b8571c5d0": {
+   "file": "cvs/ethiopia/TOYIBA  KINDU  ABATE.pdf",
+   "name": "Toyiba Kindu Abate",
+   "ref": "E-180",
+   "pp": "3b1528a163916c6e"
+  },
+  "364439de8dc50846c6481d33bd55729a296b193690a5f9a5d9e73b46bca5c89b": {
+   "file": "cvs/bangladesh/FETEHYA HUSSEIN CV MOHAMMED.pdf",
+   "name": "Fetehya Hussein Mohammed",
+   "ref": "B-148"
+  },
+  "36cd61ea8090dbd94eca12a0156a4ee5a85b3997d85cc475b5a2fb99bcd8c250": {
+   "file": "cvs/ethiopia/MEKA  JEMAL  DAWUD1.pdf",
+   "name": "Meka Jemal Dawud",
+   "ref": "E-268",
+   "pp": "6ba554a4f4632480"
+  },
+  "3889001462e8bde06cc353dd3a8424e5173b1f17f3717fe078cc8ae740441538": {
+   "file": "cvs/bangladesh/JANU=A14752150 CV.pdf",
+   "name": "JANU",
+   "ref": "B-123",
+   "pp": "83d8999cce357d92"
+  },
+  "39840f6d1fd8efd5dbf70ac946ca71ffdd7d7945a7a539c4f8752cf40fe653cb": {
+   "file": "cvs/ethiopia/ASTER TESFAYE ASFAW  CHRIS.pdf",
+   "name": "Aster Tesfaye Asfaw",
+   "ref": "E-353",
+   "pp": "6f97cdc2e166420d"
+  },
+  "398d12c266ce3078bb58d65e9330a804f34288bda4dd6bc468e1e89fdfe7dc12": {
+   "file": "cvs/ethiopia/ETENESH CV.pdf",
+   "name": "Etenesh Fikadu Zeleke",
+   "ref": "E-125",
+   "pp": "a86c66d9c91ed939"
+  },
+  "39ac33de29d0036b9fa52fe1763c28b05983816b06a15f9228732ccf85f506f5": {
+   "file": "cvs/ethiopia/MESERET  FENTAW  TAYE.pdf",
+   "name": "Meseret Fentaw Taye",
+   "ref": "E-295",
+   "pp": "b0dd3bacc38fc0af"
+  },
+  "3a5f5926603fd079c5f148742ae1c1f9c4298bddf0b7b1e4011bb8bbc9e870b6": {
+   "file": "cvs/ethiopia/TARIKUWA  ANDARGE  TSEGA.pdf",
+   "name": "Tarikuwa Andarge Tsega",
+   "ref": "E-235",
+   "pp": "b7f351885668ca1a"
+  },
+  "3abb39bbb2784bc1a1c35a8d1556a983442db78a0832bec1f1f867f0163df090": {
+   "file": "cvs/ethiopia/MESERET  KETEMA  BEKELE.pdf",
+   "name": "Meseret Ketema Bekele",
+   "ref": "E-296",
+   "pp": "9f2b03f16aa2b818"
+  },
+  "3c15f02d142405bf5b15b24eb96b4b3956bff206ddaf183ecbee64034a214fa7": {
+   "file": "cvs/bangladesh/A11745906 S-1037.pdf",
+   "name": "Shahdia",
+   "ref": "A-1037"
+  },
+  "3c9f94d38215a7cdc63c068bdca2e445dd924ff431df3709285a2c8a6fca0da6": {
+   "file": "cvs/bangladesh/BUZUAYO ABI CV YUSUF.pdf",
+   "name": "Buzuayo Abi Yusuf",
+   "ref": "B-143"
+  },
+  "3d957b9d54e13604e0377f8697e8977d481d7688dee4f99ae20bdc38164512eb": {
+   "file": "cvs/ethiopia/BELAY CV.pdf",
+   "name": "Belay Seyid Musa",
+   "ref": "E-242",
+   "pp": "f195b6d01ff8781e"
+  },
+  "3da83036a932346b5311d5a75df0c870cb90b728868054537e44c1d10c43574a": {
+   "file": "cvs/ethiopia/SEADA  AHMED  ENDRIS.pdf",
+   "name": "Seada Ahmed Endris",
+   "ref": "E-163",
+   "pp": "f1410fe833e4500b"
+  },
+  "3f279f25528612c939678d1466528a31523ff40264772e19f79a7466b496c2f2": {
+   "file": "cvs/ethiopia/SEKINA  MUSA  GELETE.pdf",
+   "name": "Sekina Musa Gelete",
+   "ref": "E-168",
+   "pp": "1732d2b341318719"
+  },
+  "3f4393076ab156f269f130023ecd1075eceed09707406b99ae1789dc7cc36e0d": {
+   "file": "cvs/ethiopia/TIZTA  MOGES  JNIFU.pdf",
+   "name": "Tizta Moges Jnifu",
+   "ref": "E-178",
+   "pp": "b4f1df37461bcaa2"
+  },
+  "3fc301cd47954eda03d53e12d045375fe6f1d2835c0f766965c4800f48d87411": {
+   "file": "cvs/ethiopia/HAYAT  BAYE  TASEW.pdf",
+   "name": "Hayat Baye Tasew",
+   "ref": "E-141",
+   "pp": "6752a72160a0e2a2"
+  },
+  "40bb716811ad53f2911ec0ecc435cebcdafc618054649993492bcc99e0e9b9bc": {
+   "file": "cvs/bangladesh/KEDJA ABATE CV YUSUF.pdf",
+   "name": "Kedja Abate Yusuf",
+   "ref": "B-150"
+  },
+  "40edfdb3f8a98b31a4426ac65cefad8637d1e401380c2ff6504a269af8232080": {
+   "file": "cvs/ethiopia/WUDIE  BIRARA  AYANAW.pdf",
+   "name": "Wudie Birara Ayanaw",
+   "ref": "E-184",
+   "pp": "76398ac85adec170"
+  },
+  "40f6b8191ee448b79c4292db88b3cc163746d5119a6225f456e9290f8594c901": {
+   "file": "cvs/bangladesh/PARI BANU - A05476790 (Skilled) CV.pdf",
+   "name": "PARI BANU",
+   "ref": "B-130"
+  },
+  "416974dc1259b1786746cad5da19f00a2ceb78e4bfba55d293162bf0c5a54f96": {
+   "file": "cvs/ethiopia/HAYAT  AHMED  SEID.pdf",
+   "name": "Hayat Ahmed Seid",
+   "ref": "E-140",
+   "pp": "6d5bda49843b3ecb"
+  },
+  "4185f52de51b7cb1b366c939ad5e4fbaf6706f4f1253fedaaba87708a82c8ef1": {
+   "file": "cvs/ethiopia/HAWA CV.pdf",
+   "name": "Hawa Yimam Abdela",
+   "ref": "E-215",
+   "pp": "09677fca9328e2c2"
+  },
+  "4214754c4b78628babbcd7eafe34a8509cb2649d399f0856acafd0ed2e174828": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm.pdf",
+   "name": "CV P-119",
+   "ref": "P-119"
+  },
+  "422f3ee06c389554577c683c0ffd57fe3f37ccf90ddd3eac3983f49f93b4cfdc": {
+   "file": "cvs/ethiopia/zewde-akele.pdf",
+   "name": "Zewde Akele",
+   "ref": "E-274"
+  },
+  "438122df96c8865992709ab8d1cfa07ff79163370c672230283d826cf7aaa955": {
+   "file": "cvs/ethiopia/TOYBA  WASE  ASFAW.pdf",
+   "name": "Toyba Wase Asfaw",
+   "ref": "E-306",
+   "pp": "9a637ddbb016ec9d"
+  },
+  "43d4c1486034f59351e0734caeb3ac808e8b0d0b62cb3b1fba83ed532fdacee5": {
+   "file": "cvs/ethiopia/MUNIRA ABDELA  DUBISO.pdf",
+   "name": "Munira Abdela Dubiso",
+   "ref": "E-300",
+   "pp": "3ab4b36b0f6b8754"
+  },
+  "43db17d5e4f772ffbd0966e06fd05d3eea76115812c6018796a1aef22ab77aef": {
+   "file": "cvs/ethiopia/HAWA  MOHAMMED  ENDRIS.pdf",
+   "name": "Hawa Mohammed Endris",
+   "ref": "E-136",
+   "pp": "3ff8dc06d0b52ec4"
+  },
+  "44c8d07b687af4a9494c97f7346c771097fc15df272dcaf1ece530ca612fbd2b": {
+   "file": "cvs/ethiopia/NEIMA  YESUF  BESHR.pdf",
+   "name": "Neima Yesuf Beshr",
+   "ref": "E-269",
+   "pp": "cf8347c289c8f52b"
+  },
+  "45311d5e8bdd8fe78a147cefc646691bec0bc853680d6d53d776f294d3c119d5": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm.pdf",
+   "name": "EMELY MALLARI MENDI",
+   "ref": "P-107"
+  },
+  "466460f44f33a24260c75fb006dd630799cb0ba571d544d312c8798c9f45f625": {
+   "file": "cvs/bangladesh/a20911459-a-1036.pdf",
+   "name": "Lucky Akter",
+   "ref": "S-1036"
+  },
+  "4685703ff86f44982581791f3f3282fc3f8d94db952866e9c142ed3464063eac": {
+   "file": "cvs/bangladesh/A22655770 A-1035.pdf",
+   "name": "Mst Zahanara Begum",
+   "ref": "S-1035"
+  },
+  "47e6972d49344699bf2fbfd64d55b98abbf31fe78404fea318e7633d059dcc21": {
+   "file": "cvs/ethiopia/HANA ABERA CV.pdf",
+   "name": "Hana Abera Negasa",
+   "ref": "E-134",
+   "pp": "f6c106155e6922e2"
+  },
+  "49798cc13d208c0d0f61a5f7fd3eff7d9d119a00c19a16dc2df2b6bb4133dafb": {
+   "file": "cvs/ethiopia/TADELU CV.pdf",
+   "name": "Tadelu Dedasa Golga",
+   "ref": "E-176",
+   "pp": "376286f91b041e04"
+  },
+  "4b044d86ac458c8c2957653f37e9a0f6314f2011b698566c1be42702ba2b8471": {
+   "file": "cvs/ethiopia/ZEMAY  ALI  HASSEN.pdf",
+   "name": "Zemay Ali Hassen",
+   "ref": "E-190",
+   "pp": "f6a302a1a33de4eb"
+  },
+  "4ba1a048b93942632e5169e194a5b452ed98568b2494c58d106392176ebc7a3f": {
+   "file": "cvs/ethiopia/KEMERU  AHMED  DUBE.pdf",
+   "name": "Kemeru Ahmed Dube",
+   "ref": "E-144",
+   "pp": "d30ae913c9d7b074"
+  },
+  "4bd2d3f0399401f3ef80d99a4811fffbf8cf28d96739cc359ab0ec27f1212501": {
+   "file": "cvs/ethiopia/ASHA  ABDALA  WACHA.pdf",
+   "name": "Asha Abdala Wacha",
+   "ref": "E-108",
+   "pp": "00ff720f8081afb8"
+  },
+  "4d3939bb85010a5aea9315ccf83a1e518384fcc5438374d1b5d24671fcb7c98f": {
+   "file": "cvs/ethiopia/SUALIHA TEFERA AYELE.pdf",
+   "name": "Sualiha Tefera Ayele",
+   "ref": "E-350",
+   "pp": "fcf246cc34390d8b"
+  },
+  "4e19a2748681bb9ea4e8aa96c2dc729e96f13d0d6e402715693e30dbd83e1aa5": {
+   "file": "cvs/ethiopia/ALFIYA  JEMAL  HEBO.pdf",
+   "name": "Alfiya Jemal Hebo",
+   "ref": "E-106",
+   "pp": "4b606f5269419020"
+  },
+  "4fa678c32c183847bccf28717cf9f857a95db239a7f44650cec6dd3efeb1b5fa": {
+   "file": "cvs/bangladesh/1287.pdf",
+   "name": "Mst Bith Akter",
+   "ref": "B-118"
+  },
+  "4fdec109f22de4fcc766e56a7f6e514b52ee72b7685a9568d77a5d90cde5a886": {
+   "file": "cvs/bangladesh/a16620697-a-1070.pdf",
+   "name": "Dilufa Akter",
+   "ref": "A-1070"
+  },
+  "500535b68880d142e9704beaad73722ffdf2eb751a4cf0961ccb40a4b82882c3": {
+   "file": "cvs/ethiopia/HAWA  ABEBE  HUSSEN.pdf",
+   "name": "Hawa Abebe Hussen",
+   "ref": "E-266",
+   "pp": "46b3c0e30c734240"
+  },
+  "504bb39d6b1b41f094ce769adb8b918c8fc6ca2c35f96a99550174cd4387a275": {
+   "file": "cvs/bangladesh/1385.pdf",
+   "name": "Mst Somi Begum",
+   "ref": "B-108"
+  },
+  "50769d6044dcf4ad051d65b99b0eef145385a5c50fcba1c45c2a943a973e4334": {
+   "file": "cvs/ethiopia/SEMIRA  YIMER  ALI.pdf",
+   "name": "Semira Yimer Ali",
+   "ref": "E-231",
+   "pp": "475bc189adc1723f"
+  },
+  "51b43316b444e8cd5d1aedfcb455b2d3ae4fa8c43a50c2e236eb25a8963991ec": {
+   "file": "cvs/ethiopia/ZINET  MUHAMMED  SEID.pdf",
+   "name": "Zinet Muhammed Seid",
+   "ref": "E-334",
+   "pp": "d9700840891b6b56"
+  },
+  "5311b171895d118496e5f8fdd3d2fc74cb5abfe3388897cc6164480248c6c142": {
+   "file": "cvs/bangladesh/AKLIMA BEGUM - A00822913 (Skilled) CV.pdf",
+   "name": "AKLIMA BEGUM",
+   "ref": "B-121"
+  },
+  "531271aabf226780a8c37cf65c45e8727a1d7e2b9b3b059db034210a83f55651": {
+   "file": "cvs/ethiopia/KELEMUA  DAGNE  CHERNET.pdf",
+   "name": "Kelemua Dagne Chernet",
+   "ref": "E-142",
+   "pp": "d70ef848eeb0cad4"
+  },
+  "548f24f35b53d7ce410f5ab8042c925e495ed310eafc1c2d2e5a4787e9b36237": {
+   "file": "cvs/bangladesh/1443.pdf",
+   "name": "Sabina Akther",
+   "ref": "B-101"
+  },
+  "54c3dd56a6686f86eb310972dd4c79a9b5616fa5c0e33700b04a05bb2a922f9f": {
+   "file": "cvs/ethiopia/FOZIYA  MAMADI  NINE.pdf",
+   "name": "Foziya Mamadi Nine",
+   "ref": "E-287",
+   "pp": "95d184d9c53dbb37"
+  },
+  "54fbca16fb09fcc8881e89d159687225458efc475a24b88a1bc07f126048b623": {
+   "file": "cvs/ethiopia/HALIMA  YIMER  MUHAMMED.pdf",
+   "name": "Halima Yimer Muhammed",
+   "ref": "E-133",
+   "pp": "7333611856eb9801"
+  },
+  "555db0e9bb32ebbde622b3d89288e0d383bd06f5ef13fc68e6f0c1991f036ed9": {
+   "file": "cvs/ethiopia/MEYMUNA  WADO  KABETO.pdf",
+   "name": "Meymuna Wado Kabeto",
+   "ref": "E-151",
+   "pp": "5e5efa1696426aa1"
+  },
+  "56eb830e1c542e2afaeb7b1ba9f79a68c2309382709973c1272fd16b0905d95f": {
+   "file": "cvs/ethiopia/MEAZA  KILO  GUDUNO.pdf",
+   "name": "Meaza Kilo Guduno",
+   "ref": "E-147",
+   "pp": "38f0e12839eefd65"
+  },
+  "5812d701d70b70ef4a1cd5905f31b9f41739db4aa1484a68c00691e55b8510ae": {
+   "file": "cvs/ethiopia/BIRTUKAN  NEGESE  CHALA.pdf",
+   "name": "Birtukan Negese Chala",
+   "ref": "E-120",
+   "pp": "21d11e263c6f3589"
+  },
+  "58146be224b9c9c5d7f681e92b033c2561f9f9a1174d63f037a084b882eba41e": {
+   "file": "cvs/ethiopia/TOLESHI  GADISA  NEGA.pdf",
+   "name": "Toleshi Gadisa Nega",
+   "ref": "E-305",
+   "pp": "cfdcfa17b770266d"
+  },
+  "59d54c2552ad72351db70052e2c46a8f3823f03f536a256c65447b27311d1cd6": {
+   "file": "cvs/ethiopia/AGERIT CV.pdf",
+   "name": "Ageritu Dadi Arido",
+   "ref": "E-102",
+   "pp": "9125ad4ae45a3441"
+  },
+  "5a1c25bad3715e8d975e0bce776389fb01bc1e3945464512a2079c31e233a0b6": {
+   "file": "cvs/bangladesh/TIGUADED SISAY CV MOHAMMED.pdf",
+   "name": "Tiguaded Sisay Mohammed",
+   "ref": "B-156"
+  },
+  "5a8af7babb0c695d8d53098fd3131e6db7cecddf19c35a625649d6bcbbb46f9a": {
+   "file": "cvs/ethiopia/aynalem-belayneh-bekele.pdf",
+   "name": "Aynalem Belayneh Bekele",
+   "ref": "E-262",
+   "pp": "182ffffbd92186f3"
+  },
+  "5aee3183471dc25a4877e9e7128ec9eeb0124ddf6741d17f89883a318694db3a": {
+   "file": "cvs/ethiopia/ASELEF  YIMER  ALI.pdf",
+   "name": "Aselef Yimer Ali",
+   "ref": "E-315",
+   "pp": "d60f9f7861bd1a56"
+  },
+  "5b27a9b33c25b62c6c96988584c1ac77ff9dcc7814c6109436dda13076e23dc0": {
+   "file": "cvs/bangladesh/a19068816-a-870.pdf",
+   "name": "Lipi Akter",
+   "ref": "B-114"
+  },
+  "5c0f0937579bddc16e00620dc04b2688381aea36439c29c0d8f8b675a411ecbd": {
+   "file": "cvs/philippines/House Worker Filipino 2.pdf",
+   "name": " SITTIE ABAO ABANG",
+   "ref": "P-125"
+  },
+  "5c22900d8a2b20ae12582236543e7260b8ff4f7d60b122d2438ac694c8382163": {
+   "file": "cvs/ethiopia/MEHEFUZA SEID.pdf",
+   "name": "Mehefuza Seid",
+   "ref": "E-310"
+  },
+  "5c2f5ab206a51b21e1bb51d26a4d9be63aeb0b5a1cc269e3e6f30907e0214971": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41334-pm.pdf",
+   "name": "FERRERAS ROLAND ESTEVES",
+   "ref": "P-112"
+  },
+  "5c32e892c29e27e847bed888ae8252a5885d7aedb3ae3866b59a73ec01d1c6f9": {
+   "file": "cvs/philippines/Driver Phillipen.pdf",
+   "name": "FERNAN LOMIBAO SAMSON",
+   "ref": "P-124"
+  },
+  "5c9286aca753f94bf1f6d94e32f8307c9da6656a33392978fe6afbe08e7747a2": {
+   "file": "cvs/ethiopia/ZERITU  ALI  WOLDE.pdf",
+   "name": "Zeritu Ali Wolde",
+   "ref": "E-191",
+   "pp": "9f8525dafad1fd20"
+  },
+  "5c992378bfa860feaa9949e13d9dbf251525545dccfed868a6c029baa7d2c536": {
+   "file": "cvs/bangladesh/a11065868-a-1026.pdf",
+   "name": "Sultana Parvin",
+   "ref": "S-1026"
+  },
+  "5ee655153b7b93b853107470dfb1cf744e190788528de0f46a3f7e4783c942f3": {
+   "file": "cvs/bangladesh/a14326661-a-699.pdf",
+   "name": "Mousumi Khatun",
+   "ref": "A-699"
+  },
+  "6033684fe069b22bff031b960e0eca8337aa57037a833a57f6c300916e8661a4": {
+   "file": "cvs/bangladesh/KONJIT BASHA (1).pdf",
+   "name": "Konjit Basha",
+   "ref": "B-151"
+  },
+  "609ded3d96d99e70c4e8b95f2df4c9fd34a0140c6c43ad9d35618e0937bfb897": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41335-pm.pdf",
+   "name": "ESMAIL A. AGUILAR",
+   "ref": "P-114"
+  },
+  "60c25f333904f8620a9807188edce3c7944ccbd114e63e39df2fd7b6e72c3340": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41332-pm.pdf",
+   "name": "RODEL APANI GARCIA",
+   "ref": "P-111"
+  },
+  "61059ed7e756a582ebefea2690dcb09b8280ff05510e5977d13e3de0c9a5a1f5": {
+   "file": "cvs/ethiopia/share-1795990954637-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
+   "name": "Tesfanesh Shumet Ayenew",
+   "ref": "E-338",
+   "pp": "f563e975f1c61eea"
+  },
+  "61924425c73ac707cc1da3f223806ce13c462fc4cde8b603b5370d5b764ee3fd": {
+   "file": "cvs/ethiopia/KUBRA  MOHAMMED  AHMED.pdf",
+   "name": "Kubra Mohammed Ahmed",
+   "ref": "E-201",
+   "pp": "eaed0f254a54e9cb"
+  },
+  "61e7fdb9cd48197e2edad4e7f9c43ff62e1aa47efa90cf4cde094784ec1659e5": {
+   "file": "cvs/ethiopia/BONYU  GADISA  AMBESA.pdf",
+   "name": "Bonyu Gadisa Ambesa",
+   "ref": "E-208",
+   "pp": "7d9ca821b702be3f"
+  },
+  "61f1059c8300a434f76fd72a8e0f5d9c7b9914b72012fb6b360e313bd1e5f4f0": {
+   "file": "cvs/kenya/mesalimu-mwinyi.pdf",
+   "name": "Mesalimu Mwinyi Mwakileo",
+   "ref": "K-109",
+   "pp": "a766611e93d2831b"
+  },
+  "6240c57df3421289f75994533ed3c23f822ac24d823db679b9c7e0030f7776c6": {
+   "file": "cvs/philippines/AFLAAK CV    - FERNANDEZ, GENOVEVA TAGULAO.pdf",
+   "name": "Fernandez, Genoveva Tagulao",
+   "ref": "P-131",
+   "pp": "216470b4c6431c29"
+  },
+  "6267b2848c46601ef762bc12784558b8da151ba58a02fee8ee34bcd0adb50a91": {
+   "file": "cvs/bangladesh/1454.pdf",
+   "name": "Mst Amena Begum",
+   "ref": "B-113"
+  },
+  "62881b5a7dfaae94356efc183eac67801c5846c1f74b2815bdfbd900bafc73c3": {
+   "file": "cvs/ethiopia/ZEHAB  SEID  MOHAMMED.pdf",
+   "name": "Zehab Seid Mohammed",
+   "ref": "E-188",
+   "pp": "c69a6f260a2d0875"
+  },
+  "63fa68518ca783e6ce5eea6fb3b4366dfbb9a17427bb533a32140edcd419ed1a": {
+   "file": "cvs/ethiopia/ALEMITU  ALEBEL  ASFAW.pdf",
+   "name": "Alemitu Alebel Asfaw",
+   "ref": "E-241",
+   "pp": "e4f7f7b447319445"
+  },
+  "656b0db71227c7f746b73cbf568cffa2667db84773181cb9e42a8095f5137531": {
+   "file": "cvs/ethiopia/LUBABA  BESHIR  YIMER.pdf",
+   "name": "Lubaba Beshir Yimer",
+   "ref": "E-322",
+   "pp": "d8a50bcb6b79e2d9"
+  },
+  "664cc9470707b0a946e933bad5eb97e8d6ee8b970eb0ddfe82240b30c47cdde3": {
+   "file": "cvs/bangladesh/1446.pdf",
+   "name": "Mst Sima Akter",
+   "ref": "B-135"
+  },
+  "667f1048263293f44f3e1bf2b1f54762219565c99c83ce8458164910f0002c52": {
+   "file": "cvs/ethiopia/KUBRA YESU8F ASSEN.pdf",
+   "name": "Kubra Yesu8f Assen",
+   "ref": "E-348",
+   "pp": "d979cf0e40a6fd24"
+  },
+  "6682d76f00555667898aa941dbebe775ebb3f835595fa2a80cc98fa8720505fa": {
+   "file": "cvs/ethiopia/SHEMSIYA CV.pdf",
+   "name": "Shemsiya Kemal Shukre",
+   "ref": "E-232",
+   "pp": "41f45fc7faa30634"
+  },
+  "6701c705488611c201c89b7ebfcbcdb77c719dc68c756c0fb0417a79d0a10f8c": {
+   "file": "cvs/ethiopia/WDIYE  ASSENU  ALI.pdf",
+   "name": "Wdiye Assenu Ali",
+   "ref": "E-237",
+   "pp": "56e8eb974075724c"
+  },
+  "67ecb60c62bca098a044eea246c5e86446269937c254c8bd239dfc07ed5ae06d": {
+   "file": "cvs/bangladesh/el0449941-a-938.pdf",
+   "name": "Shafia",
+   "ref": "S-938"
+  },
+  "6853d7a19ac022a0e5f5f66a5c95ec1bee28373c6a0efadb229612c015542ed9": {
+   "file": "cvs/ethiopia/SEADA  MUHAMMED  YIMAM.pdf",
+   "name": "Seada Muhammed Yimam",
+   "ref": "E-329",
+   "pp": "94c6de01ef1e1dc3"
+  },
+  "6870af8c0f7c15b891ac4c3cbdf882312edb1356bc15d2343f8746998df3baa3": {
+   "file": "cvs/ethiopia/BUNGULE  TINKATA  MULATU.pdf",
+   "name": "Bungule Tinkata Mulatu",
+   "ref": "E-209",
+   "pp": "4470a16d756f00e0"
+  },
+  "689b2c24df43a03e44433df7a3499f3597841049336b8838a5fc98dd49b582dd": {
+   "file": "cvs/ethiopia/ASIYA CV.pdf",
+   "name": "Asya Mohammed Damtaw",
+   "ref": "E-112",
+   "pp": "5e3fe89518e06dd1"
+  },
+  "69f0f4019550dfcde8db52a5c906a150b2e10b68b4b6c6b7120517aef57f6c8f": {
+   "file": "cvs/ethiopia/HADYA  YIRGA  FETENE.pdf",
+   "name": "Hadya Yirga Fetene",
+   "ref": "E-319",
+   "pp": "dc77db8bfa496a27"
+  },
+  "6a8ae4d9015d1dc318acad9643d68a0569dc46779567acb320cb62bf97e78cac": {
+   "file": "cvs/philippines/AFLAAK CV    - APAN, ALONA SALAZAR.pdf",
+   "name": "Apan, Alona Salazar",
+   "ref": "P-130",
+   "pp": "00dd476712f9cc87"
+  },
+  "6b4b77ad64bf6cbad748ec3ca84f8efb7225219135beef014766444913726c9a": {
+   "file": "cvs/bangladesh/1464.pdf",
+   "name": "Sahinur Begum",
+   "ref": "B-136"
+  },
+  "6c26bec51196586cbdb5863c4872ed77a33a224d2be00841475ff7f6b06e5590": {
+   "file": "cvs/bangladesh/BEREKET ZERIHUN.pdf",
+   "name": "Bereket Zerihun",
+   "ref": "B-141"
+  },
+  "6c4603c1be7ed6a9accb843c576f96f2d600799c44c07f1eb20afae21dbbd1d9": {
+   "file": "cvs/ethiopia/ZEYNEBA CV.pdf",
+   "name": "Zeyneba Sebseb Amede",
+   "ref": "E-195",
+   "pp": "4c249faa231b7b10"
+  },
+  "6d0d8716972354d523c89eb602268dbd75d7b7a32ffad10388c7debeccc7cb3d": {
+   "file": "cvs/ethiopia/share-1795991556441-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
+   "name": "Tigist Ferede Muche",
+   "ref": "E-340",
+   "pp": "d4d7a53b1a8021bc"
+  },
+  "6d6d6fa1388bffb08c9fc75350c86ae8a5c29732e93706b9844f7f8e95bd17a7": {
+   "file": "cvs/bangladesh/A15120340 A-923.pdf",
+   "name": "Mst Daije Banu",
+   "ref": "A-923"
+  },
+  "6e006d4c002ebeb4d5401f982f9e6a97b01ee63069204a43b462036881ee81a0": {
+   "file": "cvs/ethiopia/TADELECH  GETNET  GEREMEW.pdf",
+   "name": "Tadelech Getnet Geremew",
+   "ref": "E-175",
+   "pp": "8c16e893d7b47277"
+  },
+  "6e69e11f4a050085f2f6b8a16497b58a5969cf21d3b93c0fe4452a313ef34c27": {
+   "file": "cvs/bangladesh/GENET BIRKU CV YUSUF.pdf",
+   "name": "Genet Birku Yusuf",
+   "ref": "B-149"
+  },
+  "6edb40b3b03d1d5dd5f6ad0bcecd2a39d1709d1ee13af53d464448c3d21036ed": {
+   "file": "cvs/ethiopia/TSEHAY  KIBRET  GASHE.pdf",
+   "name": "Tsehay Kibret Gashe",
+   "ref": "E-182",
+   "pp": "70aa3785055eb52c"
+  },
+  "73c822b385bb63a13db0825dabb246394003c87975005e08f651884ad7746968": {
+   "file": "cvs/bangladesh/A17578419 A-948.pdf",
+   "name": "Aklima",
+   "ref": "S-948"
+  },
+  "740cb1956fe66a920cafc3c7c2cc8c2705b50b8d416a99eb52e6e0f3c38fdbf3": {
+   "file": "cvs/ethiopia/RUZIYA  HUSSEN  KUMBI.pdf",
+   "name": "Ruziya Hussen Kumbi",
+   "ref": "E-158",
+   "pp": "b7d367ef150f5a23"
+  },
+  "7551890964036d34f93b4a8dca5164ec6ed8e9b280d03d053fed6e5023a2bc61": {
+   "file": "cvs/ethiopia/SEMIRA  YIMAM  AHMED.pdf",
+   "name": "Semira Yimam Ahmed",
+   "ref": "E-169",
+   "pp": "063cb9ad1616284c"
+  },
+  "75544541487b645b68b59f7b4af582c3329f61bc9e85931653cc24abf051b04f": {
+   "file": "cvs/ethiopia/TOYBA  YIMER  ALI.pdf",
+   "name": "Toyba Yimer Ali",
+   "ref": "E-202",
+   "pp": "03e4055c783fe56b"
+  },
+  "763d5470a7e4b78f8b3f85cb95321479ccc73bbe246227112cc48d2b17e5149c": {
+   "file": "cvs/ethiopia/TIGIST  DESALEGN  ANDARGE.pdf",
+   "name": "Tigist Desalegn Andarge",
+   "ref": "E-177",
+   "pp": "37c1ac13c652e90e"
+  },
+  "77f71da38819fb9535487a532564887521abb527ae5c126e0a374a73aa113c84": {
+   "file": "cvs/ethiopia/KENZIE  HUSSEN  BEYENE.pdf",
+   "name": "Kenzie Hussen Beyene",
+   "ref": "E-218",
+   "pp": "b1a4a0852f512436"
+  },
+  "7828053cf7638ed9ab684cf9554bb3031a34367434d9dcf6c624cb01647105d5": {
+   "file": "cvs/kenya/khaira-swalehe-kodi-cv.pdf",
+   "name": "Khaira Swalehe Kodi",
+   "ref": "K-107",
+   "pp": "d23b53e840baff88"
+  },
+  "7828981ad85c3041d2f969553cff855bb9c09dbf425d28c9eb51186ffeb01dc0": {
+   "file": "cvs/ethiopia/MEDINA  AHMED  MOHAMMED.pdf",
+   "name": "Medina Ahmed Mohammed",
+   "ref": "E-323",
+   "pp": "8e00014e89d8f2d6"
+  },
+  "7874ec72e4c913751ab67e7e4ef54566c285f862ce527832ec1c29aee001bf74": {
+   "file": "cvs/kenya/eddahwalowekitolome-housemaidcv.pdf",
+   "name": "Eddah Walowe Kitolome",
+   "ref": "K-103",
+   "pp": "d473040917b377df"
+  },
+  "796bd178284e21130f748ca639908398c87f7cb27fefbea816d3fefc42c41304": {
+   "file": "cvs/ethiopia/HALIMET  MUHAMMED  ADEM.pdf",
+   "name": "Halimet Muhammed Adem",
+   "ref": "E-200",
+   "pp": "3e64bc14539d5aee"
+  },
+  "79a1b595ff4e4df1677ec23f9eff10ad9ce3cac2f9214952b537dd5e977ed02a": {
+   "file": "cvs/bangladesh/1241.pdf",
+   "name": "Mst Asma Begum",
+   "ref": "B-116"
+  },
+  "79d286e77b867b2ef8b281b67f2e31af3f6262ca3e0ec3aeededcc40a4db2ef8": {
+   "file": "cvs/ethiopia/NEIMA  BESHIR  KASSA.pdf",
+   "name": "Neima Beshir Kassa",
+   "ref": "E-153",
+   "pp": "261f9b7fb9d991c5"
+  },
+  "7b1ab8f47d153f60d8abaeb1f41c8dc8d5cc0b59849e31123002562e830414f8": {
+   "file": "cvs/bangladesh/RITA KARMAKAR - A08236593 (Skilled) CV.pdf",
+   "name": "RITA KARMAKAR",
+   "ref": "B-133"
+  },
+  "7b99d02312719accb52a1f7a1352dc62b61061f442b0e9db56ea61b3967e0d90": {
+   "file": "cvs/ethiopia/FATUMA  UMER  KATO.pdf",
+   "name": "Fatuma Umer Kato",
+   "ref": "E-128",
+   "pp": "343d3b6ed548e1a5"
+  },
+  "7bcd2adb4a8847f3d3a38d8969d4953ef8d686df8338ea01c7962908996d230c": {
+   "file": "cvs/ethiopia/SUADA ABADURA ABAMILKI CV.pdf",
+   "name": "Suada Abadura Abamalka",
+   "ref": "E-246",
+   "pp": "6931bd9ff927a703"
+  },
+  "7c72518c05b1a45573b7dee9f8944fbe0e17af7a0a3c3b223f360263a4272421": {
+   "file": "cvs/ethiopia/AYNALEM  TEGEGNE  ADEM.pdf",
+   "name": "Aynalem Tegegne Adem",
+   "ref": "E-115",
+   "pp": "8bac6d2b86492ce8"
+  },
+  "7ca706506db04abb33fe69a053e47341e200ae26b56bb05bdd764281ad9bb450": {
+   "file": "cvs/bangladesh/a22686188-a-1017.pdf",
+   "name": "Mohna Khatun",
+   "ref": "S-1017"
+  },
+  "7db117e6d6a6d0afd901496a9c8ae23fe9e44e317f8029356150bf982a917dbb": {
+   "file": "cvs/ethiopia/SIMEGN  YIMER  YESHAW.pdf",
+   "name": "Simegn Yimer Yeshaw",
+   "ref": "E-233",
+   "pp": "7d582d15364b4321"
+  },
+  "7dc6e154169f13339496a38cc8df1f513075e48799e481210102420ca90e7b81": {
+   "file": "cvs/kenya/mwanakombo-juma-kidato-cv.pdf",
+   "name": "Mwanakombo Juma Kidato",
+   "ref": "K-111",
+   "pp": "667c750698950dc9"
+  },
+  "7ec9881a5073640d8bf6293ea3857f3ce105b34b7d5c548c969824b1324d078a": {
+   "file": "cvs/ethiopia/MESERET DEMIS BIRHANE.pdf",
+   "name": "Meseret Demis Birhane",
+   "ref": "E-257",
+   "pp": "176459c8aceda28b"
+  },
+  "7f41a55c4fd56350203c2361473c24c9d0921ff1af45132c7386a26bb53fb68c": {
+   "file": "cvs/ethiopia/DEMA  BOSO  LACHEBO.pdf",
+   "name": "Dema Boso Lachebo",
+   "ref": "E-285",
+   "pp": "c1bc72a914d34ed2"
+  },
+  "7fcf18cef00c6984d19ce5d49e95762433c333f9d12ef2f19a1e4152687a44cb": {
+   "file": "cvs/bangladesh/a16142912-a-1023.pdf",
+   "name": "Paruma",
+   "ref": "S-1023"
+  },
+  "803d5a18d9205825852877c5a1662957f15aaf63f252ebf68c2d95c751fe9c02": {
+   "file": "cvs/ethiopia/BILKISA  USMAN  HASENO.pdf",
+   "name": "Bilkisa Usman Haseno",
+   "ref": "E-118",
+   "pp": "47a471d376b76b32"
+  },
+  "8048f4576f4af0e3dfdf1a8e85e549f67e9180579de264c9928022881d8d5b50": {
+   "file": "cvs/ethiopia/ASNAKU  BETEMARIAM  DAMISSIE.pdf",
+   "name": "Asnaku Betemariam Damissie",
+   "ref": "E-113",
+   "pp": "f660dd488160a85e"
+  },
+  "81806b6f44fadb00d4e1366fd74f18c55e81a4cc8a3c054b75974cf2ff8fa50d": {
+   "file": "cvs/bangladesh/RABIA ALI CV MOHAMMED.pdf",
+   "name": "Rabia Ali Mohammed",
+   "ref": "B-153"
+  },
+  "8198d2fac286b2db0130402ef1760d374f4eb39189698d6d37f930574093129a": {
+   "file": "cvs/ethiopia/HAYAT  SEID  ALI.pdf",
+   "name": "Hayat Seid Ali",
+   "ref": "E-250",
+   "pp": "3fa2f08a180e3f70"
+  },
+  "834465f5ffce586698103d8b735e9970643f3ac403840c45375261e7541b7db5": {
+   "file": "cvs/ethiopia/ZEYNEBA  SIRAJ  RESHID.pdf",
+   "name": "Zeyneba Siraj Reshid",
+   "ref": "E-194",
+   "pp": "1e28193b458110b4"
+  },
+  "83e8104e789b508d9c75d60a2eccac53c384ab124b86f16872c264789e178ae0": {
+   "file": "cvs/ethiopia/ZUMRA  MOHAMMED  HUSSEN.pdf",
+   "name": "Zumra Mohammed Hussen",
+   "ref": "E-335",
+   "pp": "42f6f15c6fe7379e"
+  },
+  "848cee37834fc3002c7575447ce0857cf6330708e382db81829dd639755a58ad": {
+   "file": "cvs/ethiopia/HALIMA  GEREMEW   ESHETE.pdf",
+   "name": "Halima Geremew Eshete",
+   "ref": "E-213",
+   "pp": "9fcc0db81a10af2c"
+  },
+  "862ae2b0c6212053e779f1b73644522ae88b8a2deef193c99a2dc89d59ec5f66": {
+   "file": "cvs/kenya/stella-sada.pdf",
+   "name": "Stella Sada Jackson",
+   "ref": "K-112",
+   "pp": "d6aed780174e46b8"
+  },
+  "86f7fc2f2543b346770cf2192987bf51aa75cd92d97046ba322be734ccdde541": {
+   "file": "cvs/bangladesh/A11608070 S-1101.pdf",
+   "name": "Shahida",
+   "ref": "A-1101"
+  },
+  "87233de40c776b2ce7da7d197177320da63ebda13e572be0321de2c9c819fc3d": {
+   "file": "cvs/philippines/evelyn-flores-masangkay-1.pdf",
+   "name": "Evelyn Flores Masangkay",
+   "ref": "P-129",
+   "pp": "60b2ba7c28f31ce4"
+  },
+  "8769fd9fbeb88a15f75deb629c35469cee7f111a66254bcab869a5497858ef1b": {
+   "file": "cvs/ethiopia/YEROSANE CV.pdf",
+   "name": "Yerosan Abebe Assefa",
+   "ref": "E-185",
+   "pp": "2cc5762fe80160a1"
+  },
+  "877649fe279c1bba801ec666565d738ec1479c7621cc8bbe09c5b0a83eb87a85": {
+   "file": "cvs/ethiopia/HALO  MUKTAR  HASEN.pdf",
+   "name": "Halo Muktar Hasen",
+   "ref": "E-289",
+   "pp": "e283c1b70f433483"
+  },
+  "8982bc99badc8d1e583b0e301a4949ae90b32df2197b0dcb7cd290dc53f1947b": {
+   "file": "cvs/ethiopia/ALAYECH   SILESHI   ATIRSAW.pdf",
+   "name": "Alayech Sileshi Atirsaw",
+   "ref": "E-263",
+   "pp": "55a1f18ba9e9c4fc"
+  },
+  "898f414efe8ffeccf4bd2125e36f2992583e939e193807f7c072287bb127ddd1": {
+   "file": "cvs/ethiopia/HABTAM  TADIE  MELAKU.pdf",
+   "name": "Habtam Tadie Melaku",
+   "ref": "E-288",
+   "pp": "38d44e69db0ee402"
+  },
+  "8b11d98b0864669d3f7a1fd319236f028d48b2595b8fdebd9d80cca941eec7b4": {
+   "file": "cvs/ethiopia/ABDETU  MUHAMMED  ALIYI.pdf",
+   "name": "Abdetu Muhammed Aliyi",
+   "ref": "E-203",
+   "pp": "513c1461733be4df"
+  },
+  "8b8cdf43d23ec701dd9a612eba7a24077d93b519bd1a17a810172e6cab59899b": {
+   "file": "cvs/bangladesh/a06624516-a.pdf",
+   "name": "Jahanara",
+   "ref": "B-139"
+  },
+  "8bba61964a8ccb82e6431cb425b5298d968c1939cfd777f9ae3e6175ac8277d7": {
+   "file": "cvs/ethiopia/MAHDER  SINTAYEHU  DEJENE.pdf",
+   "name": "Mahder Sintayehu Dejene",
+   "ref": "E-292",
+   "pp": "f2ff2e9d660b794b"
+  },
+  "8bda3cd2c32cf50ead90f7eaa55e247ebc1f6ca770ad45b933c139425a7a4fb8": {
+   "file": "cvs/ethiopia/ZINET AWOL  SEID.pdf",
+   "name": "Zinet Awol Seid",
+   "ref": "E-198",
+   "pp": "e3d6dae91690efbc"
+  },
+  "8c45c99d39a6cffd793f4ab029ecad227d281cd34fa9a58eaccd1ec01aa61cce": {
+   "file": "cvs/ethiopia/YETEMEGN  YESHU  MEKONEN.pdf",
+   "name": "Yetemegn Yeshu Mekonen",
+   "ref": "E-186",
+   "pp": "09c1fd3d9dc7a929"
+  },
+  "8cc941d465f170e5ee8d5e792ea8d496ba3308bd19ebd238f850a544199ff8da": {
+   "file": "cvs/ethiopia/KEMILA  ADEM  BEZABH.pdf",
+   "name": "Kemila Adem Bezabh",
+   "ref": "E-347",
+   "pp": "130d45b888164306"
+  },
+  "8d02b0c8ba8b873761314852b2f23b73786e2aa37292cc6a6bc9076b1cb3273e": {
+   "file": "cvs/ethiopia/WORKABEBA  KINDU  ALTASEB.pdf",
+   "name": "Workabeba Kindu Altaseb",
+   "ref": "E-331",
+   "pp": "f7ebeb650e91d9dd"
+  },
+  "8d0f30247e93d563ef0bc9f50c1e5084d09b9a4b5008f19d7b33549e7f53a53a": {
+   "file": "cvs/bangladesh/A17940519 A-1034.pdf",
+   "name": "Mst Josna",
+   "ref": "B-140"
+  },
+  "8f1da2904d5d87dc745e7e8813654ae60dfea6353e99be69e62d047b6d651626": {
+   "file": "cvs/ethiopia/MEDINA  WORKU  HAILE.pdf",
+   "name": "Medina Worku Haile",
+   "ref": "E-293",
+   "pp": "f1f44a0f860adc4c"
+  },
+  "90171182e667477900b978a2aa14cda48fb968e7dd83bb98aa7bb348c31d36a6": {
+   "file": "cvs/bangladesh/A23562497 S-1033.pdf",
+   "name": "Sonia Akter",
+   "ref": "S-1033"
+  },
+  "9070260b17e91e6ec85a2131446b8d5f2da945e5f25ad7870d05012e9c1ca7f3": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm-2.pdf",
+   "name": "SHERWIN RIVERA NAVALES",
+   "ref": "P-109"
+  },
+  "913e58a04cade4cf2f7172255f107cdee956419d126e00471fa0a27457fd379a": {
+   "file": "cvs/ethiopia/NEJAT  YIBAS  TAFESE.pdf",
+   "name": "Nejat Yibas Tafese",
+   "ref": "E-349",
+   "pp": "c0d11b4d10de8f64"
+  },
+  "92fcc56424668b76f484dfe1a08a0d338ea38a0832111619c9e4d4f319b310bf": {
+   "file": "cvs/ethiopia/HAWA CV EX.pdf",
+   "name": "Hawa Yoyb Yimam",
+   "ref": "E-244",
+   "pp": "f6d223854f64adda"
+  },
+  "937e0f82bc6f7d121fa48cc6785399d12b0a2d2bb40ad174677ee3b686ea954b": {
+   "file": "cvs/bangladesh/PURNIMA MALLICK - B00292350 (Skilled) CV.pdf",
+   "name": "PURNIMA MALLICK",
+   "ref": "B-131"
+  },
+  "939a05af4b65403f45e4e8bb07b4249f9d3bd985e826fc4e68bfa44c3bffa7fe": {
+   "file": "cvs/bangladesh/1439.pdf",
+   "name": "Nahida Akter",
+   "ref": "B-106"
+  },
+  "93fa1c060dde5510eb2a8a208df2c133e180f0af94722567d61c53cf07cf0f3d": {
+   "file": "cvs/ethiopia/MISAW  ALI  SIRAJ.pdf",
+   "name": "Misaw Ali Siraj",
+   "ref": "E-223",
+   "pp": "ca4468107c989e05"
+  },
+  "948f9440291c935d3f9e9174cbd8383342d0867b0544038bdbfad8605cf801be": {
+   "file": "cvs/ethiopia/MEAZA MESFIN TESHALE CHRIS.pdf",
+   "name": "Meaza Mesfin Teshale",
+   "ref": "E-356",
+   "pp": "ee98126f741857b7"
+  },
+  "9537f2cfb0c4b48034a4b7b8aacdb9ae5c0d5c86702973f3815293457b032157": {
+   "file": "cvs/ethiopia/SADA  DIBA  LENJISO.pdf",
+   "name": "Sada Diba Lenjiso",
+   "ref": "E-161",
+   "pp": "e634affca891fae0"
+  },
+  "9647be5e4c798f875e4e2e0a260c8c05b3edf38e3178055abd633cf92df29462": {
+   "file": "cvs/bangladesh/SEADA ALI CV MOHAMMED.pdf",
+   "name": "Seada Ali Mohammed",
+   "ref": "B-154"
+  },
+  "96c33c7813841e311f257b40f6115c603b5d2a60cb27f330dc2629989c48e457": {
+   "file": "cvs/bangladesh/LUCKY AKTER - A02164523 (Skilled) CV.pdf",
+   "name": "LUCKY AKTER",
+   "ref": "B-124"
+  },
+  "96dab96e22e9bc1eba78e7a6610fa106c6a70c8c510fa12772bc7a18b5d0c256": {
+   "file": "cvs/ethiopia/MEKA  AYALEW  ASSEN.pdf",
+   "name": "Meka Ayalew Assen",
+   "ref": "E-256",
+   "pp": "9e1cca4f5fdbedfb"
+  },
+  "98360381e53e8ffecfaa091c3a06634619ca21157ab8db6bf9d2ffb35e8a4fe1": {
+   "file": "cvs/bangladesh/ERAHMET ESHETU CV MOHAMMED.pdf",
+   "name": "Erahmet Eshetu Mohammed",
+   "ref": "B-147"
+  },
+  "9885cf5137794d9dbaa9540954a2bb84c5d21fb5a6b057de76b8267ccccb4213": {
+   "file": "cvs/ethiopia/ALFIYA  BULO  BORU.pdf",
+   "name": "Alfiya Bulo Boru",
+   "ref": "E-104",
+   "pp": "be0f5557314c5d4b"
+  },
+  "9889429c28cb00a764d73fe425bd8d9c9b921572a3ce36d67b95ccbdb460819e": {
+   "file": "cvs/ethiopia/ZEYNEBA  ALI  MOHAMMED.pdf",
+   "name": "Zeyneba Ali Mohammed",
+   "ref": "E-332",
+   "pp": "170816416ba66f42"
+  },
+  "98c85e309476f23dd5f26fdeb8570ae5866880b86fb5985c570faf55d2172c7e": {
+   "file": "cvs/ethiopia/ZEYNEBA  ABDU  YESUF.pdf",
+   "name": "Zeyneba Abdu Yesuf",
+   "ref": "E-240",
+   "pp": "6448c6a1d1094f3d"
+  },
+  "98c908a0fbc775a0cd60f944629c55d5d3352053283c26ae92ddc6d15812568c": {
+   "file": "cvs/ethiopia/GULIMA  YIMER  YIMAM.pdf",
+   "name": "Gulima Yimer Yimam",
+   "ref": "E-318",
+   "pp": "2cf15810c5fd3199"
+  },
+  "99677abb1b8fc12c1673d6fbf48988cbc0089c2fd48eb50e843aead76a4ff8bf": {
+   "file": "cvs/ethiopia/ARABE  KEDIR  SHABE.pdf",
+   "name": "Arabe Kedir Shabe",
+   "ref": "E-107",
+   "pp": "cef36e0b5d88db1c"
+  },
+  "9980f157eb439af666586d3cdbaa7d1aff3848c593e91e4e6e0b99458eaaa760": {
+   "file": "cvs/ethiopia/ALFIYA  JAMBO  GEBRBICHA.pdf",
+   "name": "Alfiya Jambo Gebrbicha",
+   "ref": "E-105",
+   "pp": "059fc67964c8ae7a"
+  },
+  "99caee4eb9176fc7439bf3b41b1d98e97ba062824264fdf888b8b414367e8b1e": {
+   "file": "cvs/ethiopia/ALIYA URGESA  KONTERI.pdf",
+   "name": "Aliya Urgesa Konteri",
+   "ref": "E-275",
+   "pp": "c93f182fb128a7fb"
+  },
+  "9a5a3740b35b00581da4640d4dae146a9ac19219cfea2fb11f9e6dd7d56e63ee": {
+   "file": "cvs/bangladesh/TELILE TOLOSA CV YUSUF.pdf",
+   "name": "Telile Tolosa Yusuf",
+   "ref": "B-155"
+  },
+  "9b75842e46ce74f98667653affbc37069c429200b217ae006f4fd5700f6f0970": {
+   "file": "cvs/kenya/margaret-murugi-2.pdf",
+   "name": "Margaret Murugi Njoki",
+   "ref": "K-108",
+   "pp": "d7cf24368a75b178"
+  },
+  "9d5df33c8c052e4f932cce8e6348c18a24050c1842d45d698c99258e0dd9b706": {
+   "file": "cvs/bangladesh/a17926714-a-676.pdf",
+   "name": "Mst Parvina Begum",
+   "ref": "A-676"
+  },
+  "9eb2f581f532845201f73742569f7bfb88ec801054fc6066bcbf37b5e746532e": {
+   "file": "cvs/ethiopia/EKRAM  ENDRIS  ALI.pdf",
+   "name": "Ekram Endris Ali",
+   "ref": "E-122",
+   "pp": "f071c1ed39a73d3b"
+  },
+  "9f00710b64d6ff885fa7c0ad754f5c4b5f77935ff277702c59b802bf6968d4f0": {
+   "file": "cvs/ethiopia/ASLIYA  MUHAMMED  ALIYI.pdf",
+   "name": "Asliya Muhammed Aliyi",
+   "ref": "E-277",
+   "pp": "bc9a84976c72baa6"
+  },
+  "9f720e3da9838a46a814f93e8ea827730403040d38bf9b5c8a3a03216923cf16": {
+   "file": "cvs/bangladesh/en0241012-a-1034.pdf",
+   "name": "Asma Begum",
+   "ref": "S-1034"
+  },
+  "a00b695f3c57c9842895176bc4cba8fdd376987a477324437d82b180e8a4dd94": {
+   "file": "cvs/philippines/House Worker Filipino 4.pdf",
+   "name": "PARA JALANI ERION",
+   "ref": "P-127",
+   "pp": "7f20e6a89769779a"
+  },
+  "a1c1a5a93df9f629949db4662a285d501770b8a78738044363bc1f5fb665fbed": {
+   "file": "cvs/ethiopia/ATSEDE  SISAY  GEDIYON.pdf",
+   "name": "Atsede Sisay Gediyon",
+   "ref": "E-280",
+   "pp": "d01da39fe5b6a3aa"
+  },
+  "a255e241e08ff964c7e64ba2aaad99651960d791143a85e885c735db7f30315e": {
+   "file": "cvs/bangladesh/1445.pdf",
+   "name": "Lipy Akter",
+   "ref": "B-111"
+  },
+  "a2665526f31814eeba9a28282a595f19535c62dfaea5e8672b849ea6167b4490": {
+   "file": "cvs/ethiopia/MEBRIHIT GEBREHIWET         GEBREMESKEL.pdf",
+   "name": "Gebremeskel",
+   "ref": "E-148",
+   "pp": "3b173307ac60d295"
+  },
+  "a26bade8b363b31ccb7781375b9f0dc0c5ee61fa593ad7a90b7ebc13dc962c68": {
+   "file": "cvs/ethiopia/ZEYINEBA  ENDRIS  YIMER.pdf",
+   "name": "Zeyineba Endris Yimer",
+   "ref": "E-192",
+   "pp": "9d2c166a6c56950a"
+  },
+  "a43297379ad8f6e8380de9f52c5e7b7f56ff28698388684b0e262143e231ed9c": {
+   "file": "cvs/bangladesh/a04481959-a-941.pdf",
+   "name": "Mst Munni",
+   "ref": "S-941"
+  },
+  "a4ca633d4cb020964cc09ed5d3fe96d080aaab389d15f0867063572afeceb9aa": {
+   "file": "cvs/ethiopia/TADILA  WORKIYE  BIRHAN.pdf",
+   "name": "Tadila Workiye Birhan",
+   "ref": "E-304",
+   "pp": "e6ec013045ae2525"
+  },
+  "a534428e904a9dbf4d32695850c90b96b072a2b830b9d9c79a9f765e7d6f7ae3": {
+   "file": "cvs/ethiopia/NEBIYAT  OUSMAN  HUSSEN.pdf",
+   "name": "Nebiyat Ousman Hussen",
+   "ref": "E-327",
+   "pp": "8ac9ec39f82778ab"
+  },
+  "a5d7e65be5629a81f2ef3cefbff269e6608b42ed8577ed9aaa635e38a43de4ef": {
+   "file": "cvs/ethiopia/YEGLE TADESSE.pdf",
+   "name": "Yegle Tadesse",
+   "ref": "E-313"
+  },
+  "a69f966d2d02ceb595d6a53988d8c69b618586c7f80b9140f86bcb73d0e7ccb2": {
+   "file": "cvs/ethiopia/ASHIYA  MUSA  TURA.pdf",
+   "name": "Ashiya Musa Tura",
+   "ref": "E-110",
+   "pp": "76c21e01dba5be14"
+  },
+  "a6e6a472b4f80e0731804a1b49afffbf5b5ba6234167da976770ca95c4b6e4eb": {
+   "file": "cvs/ethiopia/ZEYTUNA  BULO  WAKO.pdf",
+   "name": "Zeytuna Bulo Wako",
+   "ref": "E-308",
+   "pp": "295f221f46ac6990"
+  },
+  "a7007d2ebfa1728e3b77d72e0e3662f558c590afeedf535ad9a611aa72daaffe": {
+   "file": "cvs/bangladesh/1368.pdf",
+   "name": "Shima Akter",
+   "ref": "B-117"
+  },
+  "a74523c5485465e586f226d68ad27d50cc2d105a3078ff4d3eafa578dc7b979d": {
+   "file": "cvs/ethiopia/MESERET EX  CV.pdf",
+   "name": "Meseret Nguse Awoke",
+   "ref": "E-342",
+   "pp": "41649cb89f8ad234"
+  },
+  "a75ed5ea3d1c95e9c6e76b2ae8e5801714e1191a357bf838b4d2b21f6c6a6aa6": {
+   "file": "cvs/philippines/PRIMILYN PICAYO BALLOS.pdf",
+   "name": "Primilyn Picayo Ballos",
+   "ref": "P-122"
+  },
+  "a75ff46a58f19b02498e297d1030172d09be7610f4fa0ee561d60f4d17d78cbf": {
+   "file": "cvs/ethiopia/SEADA  AHMED  ABEBE1.pdf",
+   "name": "Seada Ahmed Abebe",
+   "ref": "E-162",
+   "pp": "9fed2102e5c10e44"
+  },
+  "a77f8b72b5b1edff7dd1696d060a8ed014d867df5081f79eeb1cbfec3f54f341": {
+   "file": "cvs/bangladesh/EBISE BEYENE CV RABIA.pdf",
+   "name": "Ebise Beyene Rabia",
+   "ref": "B-145"
+  },
+  "a7cb2f34f05597781c5e8378193c34c2c2ca2c7f81a1e1798079d9f73fd4321e": {
+   "file": "cvs/ethiopia/AZIZA  KEDIR  ABADIGA.pdf",
+   "name": "Aziza Kedir Abadiga",
+   "ref": "E-116",
+   "pp": "92b6750d2235dfaf"
+  },
+  "a934e28db0ffede4cfdc2e0ace0d24ab710bc919f58bda2265c7a27fe2e08bd7": {
+   "file": "cvs/ethiopia/kemeriya-jemal.pdf",
+   "name": "Kemeriya Jemal",
+   "ref": "E-272"
+  },
+  "aa9807367fe0110286bab520055ef02f291715a8983c741628539adcc388011e": {
+   "file": "cvs/ethiopia/AYAL   KEMAL  MUHAMMED.pdf",
+   "name": "Ayal Kemal Muhammed",
+   "ref": "E-249",
+   "pp": "21ff1d7e17ef3186"
+  },
+  "ab33afa98aab4f81b6d5f628a2643d09f9c234342b93cc3b9d685978ab20f37a": {
+   "file": "cvs/kenya/esther-nanjalabarasa-cv.pdf",
+   "name": "Esther Nanjala Barasa",
+   "ref": "K-105",
+   "pp": "720dceb12c9605b5"
+  },
+  "aecd195f6f6b896761650c5ab406218a411a0a8269e8905776b4419142c2c64b": {
+   "file": "cvs/bangladesh/NAZMA BEGUM- EM 0454499 (Skilled) CV.pdf",
+   "name": "NAZMA BEGUM",
+   "ref": "B-129"
+  },
+  "b21cf872f646aad1156d786c32e0fc5d912f724cc2763bef5248c52f0e7428f5": {
+   "file": "cvs/bangladesh/TANIA AKTER=A23259077.pdf",
+   "name": "TANIA AKTER",
+   "ref": "B-134",
+   "pp": "28123eed4bbd1849"
+  },
+  "b2782b0f175d502e6a316ed9306b42395f7ced3c905a27c2b716398e75942100": {
+   "file": "cvs/ethiopia/BELAY  ALI  SEID.pdf",
+   "name": "Belay Ali Seid",
+   "ref": "E-117",
+   "pp": "e7992f13dfa748a3"
+  },
+  "b2b43a4d3f87c73fb83ae10d8c7f8e91551dbf51dc8267b5853628f5f7ad690d": {
+   "file": "cvs/ethiopia/MEDINA CV.pdf",
+   "name": "Medina Awol Jemal",
+   "ref": "E-220",
+   "pp": "4bd488c223b9aecb"
+  },
+  "b2c3c85783324b8e194f230bbadb893f6a7bfa62b0276523e0c66927524a0520": {
+   "file": "cvs/ethiopia/SEADA  SINDEW  ASSEFA.pdf",
+   "name": "Seada Sindew Assefa",
+   "ref": "E-165",
+   "pp": "a8d5fcf526f7c7f3"
+  },
+  "b35220a9046a6a293b8254682e99182dfac9773a8db0d61cc1c76382deb2d9f2": {
+   "file": "cvs/ethiopia/HAYAT  AHMED  MOHAMMED.pdf",
+   "name": "Hayat Ahmed Mohammed",
+   "ref": "E-139",
+   "pp": "fc86b1491e5aa9c5"
+  },
+  "b40d566e44ed8e5eea94e9ffdeb583a5606ddbb6390ee4dadc2801979e9985b0": {
+   "file": "cvs/ethiopia/HAYAT  SINDEW  ALI.pdf",
+   "name": "Hayat Sindew Ali",
+   "ref": "E-320",
+   "pp": "f96af6e99b280714"
+  },
+  "b49217cff50ba5cb8ee5eefe5eccc594ffb7e8d5bc240483050ab791060a26bc": {
+   "file": "cvs/ethiopia/REHIMA  JEMAL  SEID.pdf",
+   "name": "Rehima Jemal Seid",
+   "ref": "E-226",
+   "pp": "b8f785112a816f7d"
+  },
+  "b7ca51b40dee19e4e281e8b519dcca9e347f24e0643a3e6d2e9df9e9d94a047c": {
+   "file": "cvs/bangladesh/en0190946-a-915.pdf",
+   "name": "Most Popi Begum",
+   "ref": "S-915"
+  },
+  "b863b79d483178dbef1f193fa3e758b157df518163ba85a320d17a4c5296bf30": {
+   "file": "cvs/bangladesh/laboni-aktar-a133371234.pdf",
+   "name": "Date",
+   "ref": "B-159",
+   "pp": "66e7a69f6b0cf1a6"
+  },
+  "b8aea7a7128330c797ca6aac1692825aecf45d1e61b578e9d2b836c0b0a208c8": {
+   "file": "cvs/ethiopia/ZEYNEBA NURU  MUHAMMED.pdf",
+   "name": "Zeyneba Nuru Muhammed",
+   "ref": "E-333",
+   "pp": "aab92f3aa2ba4f4a"
+  },
+  "b9b86cb543ff095c5e7fc9972945dfac3c6a8bea68f4ef054cf040bf81577313": {
+   "file": "cvs/ethiopia/SEADA  HUSSEN  ALI.pdf",
+   "name": "Seada Hussen Ali",
+   "ref": "E-229",
+   "pp": "948f41130dc4b308"
+  },
+  "ba99041ada7df6ec5ae6f55a9f898c20346f45f2b308c95d12b39ba952a7c6a0": {
+   "file": "cvs/bangladesh/a09401769-a-715.pdf",
+   "name": "Mst Lipi Khatun",
+   "ref": "A-715"
+  },
+  "bacf9a511a281734ec28cd60b833a34e9a6ae2c9f324489bcc8e2a949fb5c0a9": {
+   "file": "cvs/ethiopia/MESERET  GESESE  MISGANAW.pdf",
+   "name": "Meseret Gesese Misganaw",
+   "ref": "E-326",
+   "pp": "b732d52a123529b2"
+  },
+  "bacfeee156fb856e83c59a83c0cd3126043e6e8d6308e90e12b3c4d20446cf14": {
+   "file": "cvs/philippines/House Worker Filipino 3.pdf",
+   "name": "Noria Libas Dimaukom",
+   "ref": "P-126"
+  },
+  "bb80b949875744c760a500201ca9dfb3ba5614133c0684ca60ed1f4ea24d8546": {
+   "file": "cvs/ethiopia/SISAY  GIRMA  ERBA.pdf",
+   "name": "Sisay Girma Erba",
+   "ref": "E-303",
+   "pp": "55a7171d8f78fec3"
+  },
+  "bbf7c27ecb6b0f936ef39f23146017c9a014781f99d355870547d04f740729a7": {
+   "file": "cvs/ethiopia/LUBABA  MUHAMED  YESUF.pdf",
+   "name": "Lubaba Muhamed Yesuf",
+   "ref": "E-267",
+   "pp": "724b394cc188f2a0"
+  },
+  "bcca492a6c9bbc5c1e79c3ae4f2665af6d5fb007334b5f9e3adff646e3d25fc1": {
+   "file": "cvs/ethiopia/BEKELU  BIRHANU  GADISA.pdf",
+   "name": "Bekelu Birhanu Gadisa",
+   "ref": "E-282",
+   "pp": "ad6f103f15a773ab"
+  },
+  "bd75ed1c610f113384650543d3e66f0f7c7a9b3c08e1625c85b0cfd1a34b13f3": {
+   "file": "cvs/bangladesh/1196.pdf",
+   "name": "Liza Akter",
+   "ref": "B-103"
+  },
+  "bdb6ffcdb0116f721b034b8a58fbae8a1e58022443cb1bae51252b230160d7ce": {
+   "file": "cvs/bangladesh/1438.pdf",
+   "name": "Jamela Khatun",
+   "ref": "B-109"
+  },
+  "beb1fca226828009629d2015b8e8ddd6a2c67beaaa821e360cb0d413c8dd4dcd": {
+   "file": "cvs/ethiopia/KEWLET  HUSSEN  SEID.pdf",
+   "name": "Kewlet Hussen Seid",
+   "ref": "E-145",
+   "pp": "f5da3f441594e6ad"
+  },
+  "bebae4f08d3676e1af1a98800b92222e84884f66f779e722aabe03bd8fa73125": {
+   "file": "cvs/ethiopia/HAWI  WORKINA FIRMOSA.pdf",
+   "name": "Hawi Workina Firmosa",
+   "ref": "E-290",
+   "pp": "1176a174b3ef33db"
+  },
+  "bf0a18d19be28ec152fd47caf68f2ee645604ae178e4239a44d3bb98c31fa374": {
+   "file": "cvs/ethiopia/YENGUSIE  TESFAW  TADESE.pdf",
+   "name": "Yengusie Tesfaw Tadese",
+   "ref": "E-307",
+   "pp": "eb709d3dba47b4c4"
+  },
+  "c127e5d92a7980055148276ca210388f0752130e1a7cbdcb5772d89357000a88": {
+   "file": "cvs/bangladesh/MST KHADIJA =A21256341.pdf",
+   "name": "MST KHADIJA",
+   "ref": "B-127",
+   "pp": "963bd0d1bccce1a8"
+  },
+  "c2e00b3da19573c79aa655d68f84c2902d8bf64eea20a17fd651094f137748e9": {
+   "file": "cvs/bangladesh/a19081553-a.pdf",
+   "name": "Mst Zannati Begum",
+   "ref": "B-115"
+  },
+  "c386160011a7e1c27428c47aa681fe66416d424882d8bf8b4df3df7faafa41b5": {
+   "file": "cvs/ethiopia/TOYBA  MOHAMMED  AHMED.pdf",
+   "name": "Toyba Mohammed Ahmed",
+   "ref": "E-179",
+   "pp": "7a0c96c2bc857614"
+  },
+  "c3e3e9c2c5219bc5965e2250f9967aceb5daa041b24f0974d15fd973bcfc04ba": {
+   "file": "cvs/ethiopia/MEKIYA CV.pdf",
+   "name": "Mekiya Mengesha Mussa",
+   "ref": "E-149",
+   "pp": "0c43dc9ced4bfcdb"
+  },
+  "c51f377b5f2054acc81c5638f88a78a140dbfdc6bb16a0a75e33322630711bb5": {
+   "file": "cvs/ethiopia/HANA CV.pdf",
+   "name": "Hana Ayenew Tefera",
+   "ref": "E-135",
+   "pp": "43c977cfc310b789"
+  },
+  "c5acec334adf4642ae2de7216f9d7ea9c9b71fbec562e37ca0622e866ed18692": {
+   "file": "cvs/ethiopia/ASHIYA  HUSEN  TOLA.pdf",
+   "name": "Ashiya Husen Tola",
+   "ref": "E-109",
+   "pp": "a72b6767e351dfb6"
+  },
+  "c5aede88371c0db75a33f1bfe5b06924b86be79fffd743fc98b73de120d64f0a": {
+   "file": "cvs/ethiopia/ALEMNESH  CV.pdf",
+   "name": "Alemnesh Asefa Negese",
+   "ref": "E-103",
+   "pp": "8b6d71991f1a63ad"
+  },
+  "c5ff311842cf44ea161b1d398ab1741da4c1eda1d115a304b0a1fdfa7e4a220b": {
+   "file": "cvs/bangladesh/a12484894-a-995.pdf",
+   "name": "Parven Akter",
+   "ref": "S-995"
+  },
+  "c6a5ada364ca512d12a725b5fce7636f7c6a835d40bb338e1f52acb82b38b963": {
+   "file": "cvs/ethiopia/RUZIYA  MOHAMMED  BERISO.pdf",
+   "name": "Ruziya Mohammed Beriso",
+   "ref": "E-159",
+   "pp": "1d282365f3b55076"
+  },
+  "c727dda408be45bf62b92f1b6f19c20fd3d41ffd239ee91cee799aeee3349506": {
+   "file": "cvs/ethiopia/ASRESU  SISAY  MIHRET.pdf",
+   "name": "Asresu Sisay Mihret",
+   "ref": "E-278",
+   "pp": "cee3c090c89b458f"
+  },
+  "c7b72c38db22a494753f01da69e4a93ea4e8683cee376921115a9539a7384e7a": {
+   "file": "cvs/ethiopia/MEDINA EDRIS -1.pdf",
+   "name": "Medina Edris",
+   "ref": "E-309"
+  },
+  "c83f3e499d55a3d665a4420122c05459808d89a9bd43b79f751c274df387b802": {
+   "file": "cvs/ethiopia/AHLAM ABAY ABYE.pdf",
+   "name": "Ahlam Abay Abye",
+   "ref": "E-343",
+   "pp": "86c97b8b32d4f335"
+  },
+  "c8df5b66564aa93a97d13747421fadb51a5869d11b1a3cec0f9c2e6fbf37c72e": {
+   "file": "cvs/bangladesh/REHENA - A22784679 (Skilled) CV.pdf",
+   "name": "REHENA",
+   "ref": "B-132"
+  },
+  "ca1d71e6e30c374814968fde04a65324562f2fed85a845ac97d1115945bd5121": {
+   "file": "cvs/ethiopia/BONTU  KEMAL  AMANO.pdf",
+   "name": "Bontu Kemal Amano",
+   "ref": "E-121",
+   "pp": "1a484a1ecdda04f4"
+  },
+  "ca6d525250ae26085c65bf2a53705988f18026e079252188123a7eb961b8d74a": {
+   "file": "cvs/ethiopia/MISGANE GAREMU.pdf",
+   "name": "Misgane Garemu",
+   "ref": "E-311"
+  },
+  "cc58668772feb3184857ce1dac70528702453e689a20646b3365e5b399b8195f": {
+   "file": "cvs/philippines/MARY LETT BOBILES BALUYOT (1).pdf",
+   "name": "Mary Lett Bobiles Baluyot",
+   "ref": "P-117"
+  },
+  "cc90fff7841f34415e4e2b89716ce25797cb85040913a82846c6c778433f4e6a": {
+   "file": "cvs/ethiopia/FATUMA  ENDRIS  WUSSEN.pdf",
+   "name": "Fatuma Endris Wussen",
+   "ref": "E-265",
+   "pp": "617393f091d5fe61"
+  },
+  "cdc54c99d9e99f85c66c29d81dd361db106dae20945c526501661e45f0a0d4c6": {
+   "file": "cvs/bangladesh/a14988282-f-895.pdf",
+   "name": "Mst Zolakha Begum",
+   "ref": "A-895"
+  },
+  "ce81ed1afb309c60a56a31996b4ca5d259195f3fd5510136ba6cc5a7305bc28b": {
+   "file": "cvs/ethiopia/AMINAT  ENDRIS  ALI.pdf",
+   "name": "Aminat Endris Ali",
+   "ref": "E-344",
+   "pp": "0d66dd4d3b8042c9"
+  },
+  "cee4011cd8af81fc8a8158a71d0270dbcee9a922384feadcee6f3ffcafa4411f": {
+   "file": "cvs/ethiopia/RABIA  GETACHEW  HAILU.pdf",
+   "name": "Rabia Getachew Hailu",
+   "ref": "E-155",
+   "pp": "4a18c25d9397bacc"
+  },
+  "cffd28d79e3b1de0ab4e1e90f261e10cfc032ff1981fc4277661253aa06be81c": {
+   "file": "cvs/ethiopia/EKRAM  YIMER  YIMAM.pdf",
+   "name": "Ekram Yimer Yimam",
+   "ref": "E-316",
+   "pp": "01f9bbe3942d97d0"
+  },
+  "d12ca4acc66e21c879e7233189f4441cae719ae3b8fe6a173654b1fb9acf2219": {
+   "file": "cvs/bangladesh/A05375556 A-966.pdf",
+   "name": "Parvin Begum",
+   "ref": "S-966"
+  },
+  "d29fd5932f10740113dc4f2c9fb9ac3af8b9c118cc2ee62cba92468c75c41a3f": {
+   "file": "cvs/ethiopia/ASTER  SUSE  YIMAR.pdf",
+   "name": "Aster Suse Yimar",
+   "ref": "E-205",
+   "pp": "a96a7858e68983b4"
+  },
+  "d39335b28b976d702523da348cd88dc0b139cad94784f3bae239fbfc88a3e29c": {
+   "file": "cvs/ethiopia/ZEKIRA KEDIR.pdf",
+   "name": "Zekira Kedir",
+   "ref": "E-314"
+  },
+  "d3939611b576f7773434fe594ea274d10c903f18a08adae0e76d47fd431fc4e9": {
+   "file": "cvs/ethiopia/ALIMET  SIRAJ  MUHAMMED.pdf",
+   "name": "Alimet Siraj Muhammed",
+   "ref": "E-248",
+   "pp": "36a302967dffaf2a"
+  },
+  "d4218711a3b88138de446490a1334c8482544f7091a96ad578075a74a490d1be": {
+   "file": "cvs/ethiopia/HALIMA SEID ALI.pdf",
+   "name": "Halima Seid Ali",
+   "ref": "E-355",
+   "pp": "5e29977c1dda038e"
+  },
+  "d46707ab07518a8c88a349a96188e226b67ff3f65c010d01d2db3f08b496abbb": {
+   "file": "cvs/ethiopia/share-1794823174949-ZEBIBA-SEYID-ABERA.pdf",
+   "name": "Zebiba Seyid Abera",
+   "ref": "E-270",
+   "pp": "573f3dfd22ebdd6e"
+  },
+  "d52a70da496f7aa5e9fa6820b6224847dd2f40518625c95788aaa5528a4d76b7": {
+   "file": "cvs/ethiopia/SELAM HABTAMU BELAY CHRIS.pdf",
+   "name": "Selam Habtamu Belay",
+   "ref": "E-358",
+   "pp": "de10af12a134d16d"
+  },
+  "d54aeb0faf2a13de2e025f66872d984cf12fe9bf4c57eeed681c6adf97c0f96e": {
+   "file": "cvs/ethiopia/SEMIRA  KEBEDE  MOLA.pdf",
+   "name": "Semira Kebede Mola",
+   "ref": "E-260",
+   "pp": "b56445879ce62a22"
+  },
+  "d574670498b2f8e256486b3f4b403f72849065fc81763d6637e0d4df04dd7517": {
+   "file": "cvs/ethiopia/MEKYA  ABDU  MOHAMMED.pdf",
+   "name": "Mekya Abdu Mohammed",
+   "ref": "E-294",
+   "pp": "c90424f561cdd42d"
+  },
+  "d5a6fc48465fe4835d4a08760fa8dc091065806d55d4900813f30cd181114153": {
+   "file": "cvs/ethiopia/TOYBA MUSSA.pdf",
+   "name": "Toyiba Mussa Mekonen",
+   "ref": "E-236",
+   "pp": "815eba4ed89be950"
+  },
+  "d5f07b15cd493a7b8a86592e4967bf003d98227577528e82e905f6f34ec8f868": {
+   "file": "cvs/ethiopia/share-1794823371338-ZEHARA-ALI-MEKONEN.pdf",
+   "name": "Zehara Ali Mekonen",
+   "ref": "E-271",
+   "pp": "bb4c6cccaeddd5c3"
+  },
+  "d64971262e8351cd14ac8af4a2be9165b96cd2ba32db925115122de1460135b0": {
+   "file": "cvs/ethiopia/FATUMA  ENDRIS  KASSAW.pdf",
+   "name": "Fatuma Endris Kassaw",
+   "ref": "E-127",
+   "pp": "4ff6b73962e0140e"
+  },
+  "d66e3989002f299b0bc5240116b4531fdf19e60e901e21566720fe154d8974e8": {
+   "file": "cvs/ethiopia/FIRDOS  EDRIS  WAKO.pdf",
+   "name": "Firdos Edris Wako",
+   "ref": "E-131",
+   "pp": "7fe3880aa1ecb389"
+  },
+  "d6e3e8a684caeec9e387f2b7b15c50d51a8c6aa2895e8734dd5b64f6e7878b9c": {
+   "file": "cvs/ethiopia/HAWA  SEID  YIMER.pdf",
+   "name": "Hawa Seid Yimer",
+   "ref": "E-137",
+   "pp": "8e13ad3de3f7d25a"
+  },
+  "d80293366e144a0bf076aac2921c7b4c49b001c1eaafc53149b34b9269cd9720": {
+   "file": "cvs/bangladesh/1376.pdf",
+   "name": "Bobita Akter Shathi",
+   "ref": "B-105"
+  },
+  "daa8c3419f14fb031f6572a846261e990af28116fd04033447c0d7d77a236637": {
+   "file": "cvs/bangladesh/1457.pdf",
+   "name": "Sagori Khanam",
+   "ref": "B-102"
+  },
+  "dba21f44ec2cb016688616f247a72e3da27f80c0b45fee10653b7157f455bf54": {
+   "file": "cvs/ethiopia/MUNIRA CV-1.pdf",
+   "name": "Munira Mehamed Halo",
+   "ref": "E-224",
+   "pp": "db79ff853dfc9ba0"
+  },
+  "dccdeb52748a7b3e01b09cc12a6a996a6e6f5eed53bb4088eb1b1b78e6bdfb1f": {
+   "file": "cvs/ethiopia/MEYMUNA  SEID  ALI.pdf",
+   "name": "Meymuna Seid Ali",
+   "ref": "E-222",
+   "pp": "b1f7b34ac086ed40"
+  },
+  "deaf491fcc2c3e8390a729b2bb7600e8cdd850688a3571986d8572a3c5e416ad": {
+   "file": "cvs/ethiopia/YESHEWATAY BELAYHUN  GOREMSAW.pdf",
+   "name": "Yeshewatay Belayhun Goremsaw",
+   "ref": "E-239",
+   "pp": "0effabdc9acc1304"
+  },
+  "ded7acea78222279082ba61030540d062c6a2c2f0dd15ceb6852119d49f115f8": {
+   "file": "cvs/philippines/GLORIA SARMIENTO PALAPAL.pdf",
+   "name": "Gloria Sarmiento Palapal",
+   "ref": "P-120",
+   "pp": "0a87e10ca8049bb3"
+  },
+  "e0ec4b6b36e06b2488121f6f0dcaf68e9410e8145e375d05cf8799fb968598e9": {
+   "file": "cvs/philippines/House Worker Filipino.pdf",
+   "name": " LESLEY FUENTES LEGARTERA",
+   "ref": "P-128",
+   "pp": "cade9240968bc40f"
+  },
+  "e143c9749bdc9b37f4dcf61fbc6267387f66a318cd9f4280afdbf23033dd55c0": {
+   "file": "cvs/ethiopia/TOYIBA  MUHIYE  ALI.pdf",
+   "name": "Toyiba Muhiye Ali",
+   "ref": "E-181",
+   "pp": "8c9cbe53f5989fc8"
+  },
+  "e1730067baf3f732b48ea8f9cf40ee0ac98459678339d6ed26e0d2417748c0e5": {
+   "file": "cvs/ethiopia/share-1795991280522-TEMRE-AHMED-MUHAMMED-MUSLIM-.pdf",
+   "name": "Meseret Abate Yizezew",
+   "ref": "E-339",
+   "pp": "1a25343ec86c5634"
+  },
+  "e1905fce1e366ac9e9ec367e4a135f0169987c036412dd573330e5bf7a71fae0": {
+   "file": "cvs/bangladesh/CHALTU KEBEDE CV RABIA.pdf",
+   "name": "Chaltu Kebede Rabia",
+   "ref": "B-144"
+  },
+  "e1d5aea5bc8de62e35057cf9c607812e43349b12385fb0b3ce81a8401fb03dbf": {
+   "file": "cvs/ethiopia/KEDIJA  MEHDI  ABEBE.pdf",
+   "name": "Kedija Mehdi Abebe",
+   "ref": "E-252",
+   "pp": "d442ad042d09af8a"
+  },
+  "e1e655405227dd81371cf8497140849ea6bebf1d21a6c678fa70d4b0686daab3": {
+   "file": "cvs/bangladesh/A21913094.pdf",
+   "name": "Nurjahan Akter",
+   "ref": "B-157"
+  },
+  "e213750c8a8006496437db9dd2530829f8ca8c3e755cab82ff20126fcebacd38": {
+   "file": "cvs/bangladesh/a09368515-a-978.pdf",
+   "name": "Mst Rojina Begum",
+   "ref": "S-978"
+  },
+  "e2a556873f7d0eaebcf75741ec104182da92c3a183f78c8b0845fdac84ffe8c6": {
+   "file": "cvs/bangladesh/1360.pdf",
+   "name": "Mst Firoza Begum",
+   "ref": "B-119"
+  },
+  "e3832105906927d4843c35c4247a212e688e19f1f350d490a1b0d2dcb5730785": {
+   "file": "cvs/ethiopia/BEREKET  KASSA  TEGEGN.pdf",
+   "name": "Bereket Kassa Tegegn",
+   "ref": "E-243",
+   "pp": "fc65c5abb983bbd7"
+  },
+  "e3bb776d1e5eb4a417da24af67e856f6fa68cb1f5fd81c052c8bbea7b790a652": {
+   "file": "cvs/ethiopia/FATUMA  KASAW   ENDRIS.pdf",
+   "name": "Fatuma Kasaw Endris",
+   "ref": "E-212",
+   "pp": "0fbf8dd61f59b702"
+  },
+  "e4e4c04eee4e5b1b2052111fef77e5a3f82e00334ccb1e65e6d706e91b679718": {
+   "file": "cvs/kenya/janet-shidhan-kazungu-cv.pdf",
+   "name": "Janet Shidhan Kazungu",
+   "ref": "K-106",
+   "pp": "89bbbf24f6357018"
+  },
+  "e5446b812939e3c39c33e70c091dc78f2c33f570873020c70ede53421a179cb9": {
+   "file": "cvs/kenya/callen-bosibori-cv.pdf",
+   "name": "Callen Bosibori Nyabuto",
+   "ref": "K-102",
+   "pp": "48bf97d263f616d6"
+  },
+  "e5a95cab5d77b90304cae8dae61292d3c31ac54f8e1affcdd96cb96ccb9a7c51": {
+   "file": "cvs/bangladesh/A24334355 S-1102.pdf",
+   "name": "Shahida",
+   "ref": "A-1102"
+  },
+  "e5bc8d2c308f5e26783191247187b2c582e0f62e6e4ce3e53799b00cdce29f01": {
+   "file": "cvs/bangladesh/a21511640-a-1028.pdf",
+   "name": "Mst Marzina Akter",
+   "ref": "S-1028"
+  },
+  "e5f99e05b8d3f2cb1a0f483a23135a096e7f1a6d446a3d62d76c8609ff3576e2": {
+   "file": "cvs/ethiopia/mekides-wedaje-temechew-exper-chris.pdf",
+   "name": "Mekides Wedaje Temechew",
+   "ref": "E-352",
+   "pp": "9583fb9d9b7132b2"
+  },
+  "e6deca59751021fc0c71e986dc9d377d795d0eea248637fb833c2973e9952021": {
+   "file": "cvs/ethiopia/SAMRAWIT  HABTAMU  JEJAW.pdf",
+   "name": "Samrawit Habtamu Jejaw",
+   "ref": "E-336",
+   "pp": "857f21ec4a4a3bd9"
+  },
+  "e7f39a427bcea1d9cd69b9e842c4defbc5da4f1b8ae4f223714644143aed7886": {
+   "file": "cvs/ethiopia/ZEBIBA  CV.pdf",
+   "name": "Zebiba Mohammed Abdo",
+   "ref": "E-187",
+   "pp": "33cc78e6e3aa4724"
+  },
+  "e827cc540c6a28987f02644b844047937841ce24e7a7f35aa00d148f2988ec86": {
+   "file": "cvs/ethiopia/CHEKOLECH CV.pdf",
+   "name": "Chekole Gedamu Molalign",
+   "ref": "E-210",
+   "pp": "34a3ef85da5caf52"
+  },
+  "e829ade75fd09e56f93aa9f86ce53a97355ff139dbecf7d85370da898c82a995": {
+   "file": "cvs/ethiopia/ABERASH  AYELE  GIRMA.pdf",
+   "name": "Aberash Ayele Girma",
+   "ref": "E-101",
+   "pp": "8db2f66058a93b0f"
+  },
+  "e89842e84b6ef4f55ea449566c9908c5633b8b3c745ad767dbe0196efa848380": {
+   "file": "cvs/ethiopia/YADENI  ETEFA  OLJIRA.pdf",
+   "name": "Yadeni Etefa Oljira",
+   "ref": "E-238",
+   "pp": "83c997d0f3e26690"
+  },
+  "e89e266ec96b19013452b70e16ffbe1a473445b761c49c5ed0937e86e10c796b": {
+   "file": "cvs/kenya/elizabeth-kemunto-tirimba.pdf",
+   "name": "Elizabeth Kemunto Tirimba",
+   "ref": "K-104",
+   "pp": "4008aa6fb50b4d22"
+  },
+  "e954854ffa57230cf3ecac203e1f665a2006a3af3db9606f6dc847716adbba17": {
+   "file": "cvs/ethiopia/SABRIA  JEMAL  ERBO.pdf",
+   "name": "Sabria Jemal Erbo",
+   "ref": "E-160",
+   "pp": "4ed1dd06fafd956f"
+  },
+  "e9b160ab912ab1a38564ef08f0d33a185b8e1256782d38597d8d0d343be20abc": {
+   "file": "cvs/bangladesh/MADABY RANI MANDOL - A15291360 (Skilled) CV.pdf",
+   "name": "MADABY RANI MANDOL",
+   "ref": "B-125"
+  },
+  "ea560b6e104e672a64addcff9f17dbfe935a7c7e622c8c5337a278650b3299e7": {
+   "file": "cvs/bangladesh/1441.pdf",
+   "name": "Mosammad Himu Akter",
+   "ref": "B-110"
+  },
+  "eacdb9521960931f307a3a2e37a7a292a130deed7fb413f8315d9e579f9f72fb": {
+   "file": "cvs/bangladesh/A13933500 S-1100.pdf",
+   "name": "Mst Sarifa Akter",
+   "ref": "A-1100"
+  },
+  "eadec1440cb02a25d1686755afe519f25376d4264f696ff14e9538136216c618": {
+   "file": "cvs/ethiopia/FATUMA AHMED  FARIS 1.pdf",
+   "name": "Fatuma Ahmed Faris",
+   "ref": "E-317",
+   "pp": "15b744257e1f8f1b"
+  },
+  "eb6b8882be8934b2d7664ebf679c969aa091f161b4a1d157b9853c569689c3a2": {
+   "file": "cvs/ethiopia/NESIMA  JERMAL  ABAGISA.pdf",
+   "name": "Nesima Jermal Abagisa",
+   "ref": "E-154",
+   "pp": "8e4db9130a3d6580"
+  },
+  "ec4230c691b56c62115d937e1def77dcefe021b4264fa3ac9a56e9d500e87ce0": {
+   "file": "cvs/ethiopia/ANSHA  ABDU  SANI.pdf",
+   "name": "Ansha Abdu Sani",
+   "ref": "E-204",
+   "pp": "e0c7b048843a18ad"
+  },
+  "ecb3c0a4072b1d86c8c8064b4392b6ca24880a391b460e30fffa4eb482f82133": {
+   "file": "cvs/ethiopia/SHEWIT HAILESILASSIE GEBRETSADIK.pdf",
+   "name": "Shewit Hailesilassie Gebretsadik",
+   "ref": "E-261",
+   "pp": "d26465bc2ff26846"
+  },
+  "ed029f4d538db99773fc5c8a4b5b89b4711ab0d2e7f8a1d657dd240be0640e7a": {
+   "file": "cvs/ethiopia/SEADA  ASSEN  ENDRIS.pdf",
+   "name": "Seada Assen Endris",
+   "ref": "E-164",
+   "pp": "708f4991c1abbab9"
+  },
+  "ed62dcd3911bb9894fd66d58a88b409dbf77fc35d8e7c40ae724fd248052ad87": {
+   "file": "cvs/ethiopia/JEMILA  YIMAM  AHMED.pdf",
+   "name": "Jemila Yimam Ahmed",
+   "ref": "E-217",
+   "pp": "28abd31f9d732821"
+  },
+  "ee65474e581fe93396905829ff39189eca1c6e77717b3620c975d74296b3409d": {
+   "file": "cvs/ethiopia/MEKA  ALI  HUSSEN.pdf",
+   "name": "Meka Ali Hussen",
+   "ref": "E-221",
+   "pp": "39d56ea4e9bfdafa"
+  },
+  "ee686f4ef641e0b14d9aa5c0823eac5c080238ee561c17a69a45b1eab3445d93": {
+   "file": "cvs/ethiopia/MEREMA  HUSSEN  MUHYE.pdf",
+   "name": "Merema Hussen Muhye",
+   "ref": "E-324",
+   "pp": "1fca60c9a7a3a0ff"
+  },
+  "eef2ba2f8347c1e3543dcdbb3b4e23825f601abd26a5ccbd96fe70f5a3f7b0df": {
+   "file": "cvs/ethiopia/EKRAM  SEID  ALI.pdf",
+   "name": "Ekram Seid Ali",
+   "ref": "E-123",
+   "pp": "e7e2d23bb751b80f"
+  },
+  "f0dc9acd4ea820ebf2ecc162a116e44a6cdcc3c9408e96963fb45fd72c482508": {
+   "file": "cvs/bangladesh/A18457911 A-986.pdf",
+   "name": "Eyaran Nesa",
+   "ref": "S-986"
+  },
+  "f20c7c633838158b3d2e9565c0a373a506e1cb2ebcb328d0323eb19cca7b561f": {
+   "file": "cvs/ethiopia/ZEYNEBA  KEBEDE  ASSEN.pdf",
+   "name": "Zeyneba Kebede Assen",
+   "ref": "E-193",
+   "pp": "af5ad942b3b62e7c"
+  },
+  "f285f5b4df3946c1007b9a43229dcb94aed688604c16509cd268170b2a95e0bb": {
+   "file": "cvs/ethiopia/WORKNESH  YESHIWAS  ASRAT.pdf",
+   "name": "Worknesh Yeshiwas Asrat",
+   "ref": "E-183",
+   "pp": "b825cb262d3c98a8"
+  },
+  "f35d2ee36e29cf82c8f9a36129cbc9e6bb91c37004537f41eeae0ec2994bf9bd": {
+   "file": "cvs/ethiopia/BIRTUKAN ASEN YESUF.pdf",
+   "name": "Birtukan Asen Yesuf",
+   "ref": "E-354",
+   "pp": "a62e453f828301bd"
+  },
+  "f37551e8b092fb1be70300d7898f714089ff741e73e26fccd5b91b256614652a": {
+   "file": "cvs/bangladesh/1383.pdf",
+   "name": "Mstrokyeakharun",
+   "ref": "B-120"
+  },
+  "f39e081cf46e5579f09fa219720df527a29da82ad35955f7da4593b7345f8d92": {
+   "file": "cvs/ethiopia/HIKMA  SEID  EBRAHIM.pdf",
+   "name": "Hikma Seid Ebrahim",
+   "ref": "E-216",
+   "pp": "ad10162e212af646"
+  },
+  "f4ac3804413e980af56ba0e7e4b6b6b01e522d154c7d47612116a62959258be3": {
+   "file": "cvs/ethiopia/HALIMA ALI WUSEN.pdf",
+   "name": "Halima Ali Wusen",
+   "ref": "E-346",
+   "pp": "99f534e730b68693"
+  },
+  "f5a02d3e59fab2aca219d2078f40efa9d98f0b25cec1db9ecf5b2af25297cfb3": {
+   "file": "cvs/ethiopia/meka-muhammed-assen-exper.pdf",
+   "name": "Meka Muhammed Assen",
+   "ref": "E-351",
+   "pp": "9e9c4ae1e6196b27"
+  },
+  "f5ecceb503cef121399d8a6116011561f23c427ec7cbbca8a4dd7344ee0dd0b3": {
+   "file": "cvs/bangladesh/EKRAM SEID CV YUSUF.pdf",
+   "name": "Ekram Seid Yusuf",
+   "ref": "B-146"
+  },
+  "f646ade32bb99d05f9c8b494ed46e73a2c59e6f9b3c9608b0ce8a77574d425b9": {
+   "file": "cvs/bangladesh/A24123845 A.pdf",
+   "name": "Solima Aktar",
+   "ref": "B-158"
+  },
+  "f64bef7507249388abcfa8f810b094e5102d359b0c99c0d06c902da943b7bbff": {
+   "file": "cvs/ethiopia/KEMERU  ABDULKADIR  HEBO.pdf",
+   "name": "Kemeru Abdulkadir Hebo",
+   "ref": "E-143",
+   "pp": "ac6ab4b6f17b19ce"
+  },
+  "f64d571f30d0a37a656b656b4af1d2b73574f76723997769ddaaf7fe07fe2584": {
+   "file": "cvs/ethiopia/RUZIYA  KASIM  WABE.pdf",
+   "name": "Ruziya Kasim Wabe",
+   "ref": "E-227",
+   "pp": "14fe638b69e5f1b0"
+  },
+  "f6c319c4987071f11f8bfb029b812163173bbb9d27119eb541628d774a2d9697": {
+   "file": "cvs/ethiopia/TEGUADE SISAY FETENE CHRIS.pdf",
+   "name": "Teguade Sisay Fetene",
+   "ref": "E-359",
+   "pp": "47453393894953d3"
+  },
+  "f6cdf833f6f5ce86722cccff9956a497d0844cdab35846cd54d6f08cff582ae9": {
+   "file": "cvs/ethiopia/ZEYTU CV EX.pdf",
+   "name": "Zeytu Abdo Ahed",
+   "ref": "E-247",
+   "pp": "be15dc8f5c333b2a"
+  },
+  "f6e222b4900ea0f1e9785b532e3185c2e065389de7b9f46d74723a9b2dbbfb95": {
+   "file": "cvs/kenya/monyenye-lydiah.pdf",
+   "name": "Lydiah Monyenye Omari",
+   "ref": "K-110",
+   "pp": "30eff372d8400c23"
+  },
+  "f77b8bc0a784a25a4884b7a9c80addacea9d4cd17a67d7eb5dee09fdc67f4feb": {
+   "file": "cvs/ethiopia/FATUMA  YMER  AHMED.pdf",
+   "name": "Fatuma Ymer Ahmed",
+   "ref": "E-129",
+   "pp": "88cbf6aa85e870dc"
+  },
+  "f8e9ae97a02c67561e80c3801aa5ef2cbcf204558c0c55810aacb02c6b9b5bb8": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm-1.pdf",
+   "name": "MARILOU ADANO VERDADERO",
+   "ref": "P-106"
+  },
+  "fac17ca253bab7ea48b41b6248510670e24ceaf53632d502fd8ad6237316bce2": {
+   "file": "cvs/ethiopia/LUBABA  MEKONNEN  WUSSEN.pdf",
+   "name": "Lubaba Mekonnen Wussen",
+   "ref": "E-254",
+   "pp": "cd33cceac9ccea62"
+  },
+  "fac25e99479ee97e3b6acad0510b0b06b38b193bd74f6fedb4f94ac9e1141b29": {
+   "file": "cvs/bangladesh/1458.pdf",
+   "name": "Sharmin Akter",
+   "ref": "B-107"
+  },
+  "fb130f3c5fbf0f50df58a946a10a4a86703a4d803a51112aec1069b1ae54bbd8": {
+   "file": "cvs/bangladesh/a04179757-f-859.pdf",
+   "name": "Mst Ajama",
+   "ref": "A-859"
+  },
+  "fbf6a299c6216194f0ef806f3e9710f8cc35f818f140befab4d6a832d26a22c1": {
+   "file": "cvs/ethiopia/FIRDOS  AHMED  HUSSEN.pdf",
+   "name": "Firdos Ahmed Hussen",
+   "ref": "E-345",
+   "pp": "1095ed22ca6891a7"
+  },
+  "fc0b7bfa1bad1fe82333ebf16f057df96ab07c0b2e066c1d8552d2be103b00fb": {
+   "file": "cvs/bangladesh/MOSSA TASLIMA BEGUM - A19407781 (NEW).pdf",
+   "name": "MOSSA TASLIMA BEGUM",
+   "ref": "B-126"
+  },
+  "fd6779c503dd1034486712dfa4f6258bf3aad420d2a675da0807ed2c7783d820": {
+   "file": "cvs/bangladesh/a22847939-a-841.pdf",
+   "name": "Mst Lipy Khatun",
+   "ref": "A-841"
+  },
+  "fedfc22cb2c9313d30a1aeaada01b27e6dfb119a0f5e45849d1ae69f08c0a65d": {
+   "file": "cvs/bangladesh/a23392419-a-1038.pdf",
+   "name": "Manjo Begum",
+   "ref": "S-1038"
+  },
+  "ff29480030082253cbff32d5bb1d484689c5f7f3674833d66d1ff3f5a43795a0": {
+   "file": "cvs/ethiopia/RUKYA  MOHAMMED  HUSSEN.pdf",
+   "name": "Rukya Mohammed Hussen",
+   "ref": "E-157",
+   "pp": "428d7660f2aaa62f"
+  },
+  "ff6561e0ffded00670dc09d903e25a3d862366136e332eea2400f57707bff1fc": {
+   "file": "cvs/ethiopia/AMINAT  ASSEN  SHIBESHI.pdf",
+   "name": "Aminat Assen Shibeshi",
+   "ref": "E-276",
+   "pp": "de0edcb464a5e40a"
+  },
+  "ff9390104fa03643f582e90faebb2199ae09ffb435cd9aec0ac7252e3defa247": {
+   "file": "cvs/ethiopia/HAWA  ASEFA  AHMED.pdf",
+   "name": "Hawa Asefa Ahmed",
+   "ref": "E-214",
+   "pp": "319f3e0babadfda9"
+  }
+ },
+ "deleted": {}
+}
