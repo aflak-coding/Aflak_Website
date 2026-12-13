@@ -298,7 +298,9 @@
       "st": "m",
       "exp": "prev",
       "ref": "P-132",
-      "status": "available"
+      "status": "available",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }

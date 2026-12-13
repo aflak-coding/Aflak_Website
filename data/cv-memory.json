@@ -162,11 +162,6 @@
    "ref": "E-298",
    "pp": "809fce06b08c3167"
   },
-  "1385e777f78d46e63f1cf28f18dfc05034bdf9d73ec2fc7e133e8e9e79b8fcdd": {
-   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm.pdf",
-   "name": "CV P-118",
-   "ref": "P-118"
-  },
   "13c6b0098fe286347f8d85caeda66d52bdc3d4e22653a52b060223781201accf": {
    "file": "cvs/ethiopia/FATUMA CV.pdf",
    "name": "Fatuma Abate Seid",
@@ -230,11 +225,6 @@
    "name": "Semira Seid Kebede",
    "ref": "E-230",
    "pp": "388c4c3be6973ad7"
-  },
-  "1e722a7aa531b5c02a71c6bdf4b6475890a3e01e951adc85c2dfea608f8a2c0a": {
-   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm-1.pdf",
-   "name": "CARLON ORGA GAY",
-   "ref": "P-102"
   },
   "20d01ac90ddf6f292016feeb14d16e401fbe2ef7b465250c967438e63796c8d6": {
    "file": "cvs/ethiopia/SHIBASH  MUHAMMED  AHMED.pdf",
@@ -487,6 +477,11 @@
    "ref": "E-296",
    "pp": "9f2b03f16aa2b818"
   },
+  "3adfc991c0c164d726510f6a9521814bc0f8eb2b57b398744067b899ac07ab59": {
+   "file": "cvs/bangladesh/1462.pdf",
+   "name": "Shema Begum",
+   "ref": "B-160"
+  },
   "3c15f02d142405bf5b15b24eb96b4b3956bff206ddaf183ecbee64034a214fa7": {
    "file": "cvs/bangladesh/A11745906 S-1037.pdf",
    "name": "Shahdia",
@@ -555,11 +550,6 @@
    "ref": "E-215",
    "pp": "09677fca9328e2c2"
   },
-  "4214754c4b78628babbcd7eafe34a8509cb2649d399f0856acafd0ed2e174828": {
-   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm.pdf",
-   "name": "CV P-119",
-   "ref": "P-119"
-  },
   "422f3ee06c389554577c683c0ffd57fe3f37ccf90ddd3eac3983f49f93b4cfdc": {
    "file": "cvs/ethiopia/zewde-akele.pdf",
    "name": "Zewde Akele",
@@ -588,11 +578,6 @@
    "name": "Neima Yesuf Beshr",
    "ref": "E-269",
    "pp": "cf8347c289c8f52b"
-  },
-  "45311d5e8bdd8fe78a147cefc646691bec0bc853680d6d53d776f294d3c119d5": {
-   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm.pdf",
-   "name": "EMELY MALLARI MENDI",
-   "ref": "P-107"
   },
   "466460f44f33a24260c75fb006dd630799cb0ba571d544d312c8798c9f45f625": {
    "file": "cvs/bangladesh/a20911459-a-1036.pdf",
@@ -1846,12 +1831,6 @@
    "ref": "E-239",
    "pp": "0effabdc9acc1304"
   },
-  "ded7acea78222279082ba61030540d062c6a2c2f0dd15ceb6852119d49f115f8": {
-   "file": "cvs/philippines/GLORIA SARMIENTO PALAPAL.pdf",
-   "name": "Gloria Sarmiento Palapal",
-   "ref": "P-120",
-   "pp": "0a87e10ca8049bb3"
-  },
   "e0ec4b6b36e06b2488121f6f0dcaf68e9410e8145e375d05cf8799fb968598e9": {
    "file": "cvs/philippines/House Worker Filipino.pdf",
    "name": " LESLEY FUENTES LEGARTERA",
@@ -2139,11 +2118,6 @@
    "ref": "E-129",
    "pp": "88cbf6aa85e870dc"
   },
-  "f8e9ae97a02c67561e80c3801aa5ef2cbcf204558c0c55810aacb02c6b9b5bb8": {
-   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm-1.pdf",
-   "name": "MARILOU ADANO VERDADERO",
-   "ref": "P-106"
-  },
   "fac17ca253bab7ea48b41b6248510670e24ceaf53632d502fd8ad6237316bce2": {
    "file": "cvs/ethiopia/LUBABA  MEKONNEN  WUSSEN.pdf",
    "name": "Lubaba Mekonnen Wussen",
@@ -2200,5 +2174,43 @@
    "pp": "319f3e0babadfda9"
   }
  },
- "deleted": {}
+ "deleted": {
+  "1385e777f78d46e63f1cf28f18dfc05034bdf9d73ec2fc7e133e8e9e79b8fcdd": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm.pdf",
+   "name": "CV P-118",
+   "ref": "P-118",
+   "deleted": "2026-12-13"
+  },
+  "1e722a7aa531b5c02a71c6bdf4b6475890a3e01e951adc85c2dfea608f8a2c0a": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm-1.pdf",
+   "name": "CARLON ORGA GAY",
+   "ref": "P-102",
+   "deleted": "2026-12-13"
+  },
+  "4214754c4b78628babbcd7eafe34a8509cb2649d399f0856acafd0ed2e174828": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41328-pm.pdf",
+   "name": "CV P-119",
+   "ref": "P-119",
+   "deleted": "2026-12-13"
+  },
+  "45311d5e8bdd8fe78a147cefc646691bec0bc853680d6d53d776f294d3c119d5": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm.pdf",
+   "name": "EMELY MALLARI MENDI",
+   "ref": "P-107",
+   "deleted": "2026-12-13"
+  },
+  "ded7acea78222279082ba61030540d062c6a2c2f0dd15ceb6852119d49f115f8": {
+   "file": "cvs/philippines/GLORIA SARMIENTO PALAPAL.pdf",
+   "name": "Gloria Sarmiento Palapal",
+   "ref": "P-120",
+   "pp": "0a87e10ca8049bb3",
+   "deleted": "2026-12-13"
+  },
+  "f8e9ae97a02c67561e80c3801aa5ef2cbcf204558c0c55810aacb02c6b9b5bb8": {
+   "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm-1.pdf",
+   "name": "MARILOU ADANO VERDADERO",
+   "ref": "P-106",
+   "deleted": "2026-12-13"
+  }
+ }
 }
