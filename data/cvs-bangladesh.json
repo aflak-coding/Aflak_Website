@@ -1127,7 +1127,8 @@
       "exp": "new",
       "status": "available",
       "file": "cvs/bangladesh/1462.pdf",
-      "photo": "cvs/photos/bangladesh-1462-b.jpg"
+      "photo": "cvs/photos/bangladesh-1462-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n2",
@@ -1140,7 +1141,8 @@
       "exp": "new",
       "status": "available",
       "file": "cvs/bangladesh/1463.pdf",
-      "photo": "cvs/photos/bangladesh-1463-b.jpg"
+      "photo": "cvs/photos/bangladesh-1463-b.jpg",
+      "xd": 1
     }
   ]
 }
