@@ -88,8 +88,8 @@ def _from_embedded(pdf, tmp):
             if min(w, h) < 120:
                 continue
             ratio = w / float(h)
-            if ratio > 1.7 or ratio < 0.45:
-                continue  # لافتة/شعار/شريط
+            if ratio > 1.7 or ratio < 0.35:
+                continue  # لافتة/شعار/شريط (0.35: صورة الجسم الضيقة في نموذج Skilled Management الفلبيني)
             cover = (w / max(r["xppi"], 1) * 72) / pw
             if cover > 0.8:
                 continue  # صورة بعرض الصفحة = صفحة مصوّرة أو خلفية، مش صورة شخص

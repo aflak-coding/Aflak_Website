@@ -425,6 +425,9 @@ def parse_text(raw):
         out["nat"] = NAT_MAP[nat.strip()]
 
     rel = _first(r"RELIGION[\s:]+([A-Z]+)", t)
+    if rel in ("HEIGHT", "WEIGHT", "AGE", "SEX", "GENDER"):
+        # نموذج فيه العناوين في صف والقيم في الصف اللي تحته (Religion  Height  Weight)
+        rel = _first(r"RELIGION[^\n]*\n(?:[ \t]*\n)*[ \t]*([A-Z][A-Z\-]*)", t)
     if rel:
         out["rel"] = "m" if rel in ("ISLAM", "MUSLIM", "ISLAMIC") else "o"
 
