@@ -4420,6 +4420,76 @@
       "file": "cvs/ethiopia/share-1795738858898-DOC-20261127-WA0026.pdf",
       "photo": "cvs/photos/ethiopia-share-1795738858898-doc-20261127-wa0026-b.jpg",
       "xd": 1
+    },
+    {
+      "nat": "n4",
+      "name": "Aberu Feyera Nedasa",
+      "ref": "E-394",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 27,
+      "exp": "new",
+      "status": "available",
+      "pp": "2536f60b4925e882",
+      "file": "cvs/ethiopia/ABERU FEYERA NEDASA CHRIS.pdf",
+      "photo": "cvs/photos/ethiopia-aberu-feyera-nedasa-chris-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Adanu Ayele Chimdi",
+      "ref": "E-395",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 26,
+      "exp": "new",
+      "status": "available",
+      "pp": "3b98140b90ea2c73",
+      "file": "cvs/ethiopia/ADANU AYELE CHIMDI  CHRIS.pdf",
+      "photo": "cvs/photos/ethiopia-adanu-ayele-chimdi-chris-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Burte Terefa Chimdi",
+      "ref": "E-396",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 23,
+      "exp": "new",
+      "status": "available",
+      "pp": "a29cbd215b79380b",
+      "file": "cvs/ethiopia/BURTE TEREFA CHIMDI CHRIS.pdf",
+      "photo": "cvs/photos/ethiopia-burte-terefa-chimdi-chris-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Derartu Adamu Teshome",
+      "ref": "E-397",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 26,
+      "exp": "new",
+      "status": "available",
+      "pp": "3e991bc00652cc2a",
+      "file": "cvs/ethiopia/DERARTU ADAMU TESHOME CHRIS.pdf",
+      "photo": "cvs/photos/ethiopia-derartu-adamu-teshome-chris-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Tigist Adamu Teshoma",
+      "ref": "E-398",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 25,
+      "exp": "new",
+      "status": "available",
+      "pp": "9e39939a4bbd5952",
+      "file": "cvs/ethiopia/TIGIST ADAMU TESHOMA CHRIS.pdf",
+      "photo": "cvs/photos/ethiopia-tigist-adamu-teshoma-chris-b.jpg"
     }
   ]
 }

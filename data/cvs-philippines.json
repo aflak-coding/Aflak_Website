@@ -440,7 +440,9 @@
       "status": "available",
       "pp": "c6b03d44450f9427",
       "file": "cvs/philippines/AFLAAK CV- ONGIE, MARIA EVA.pdf",
-      "photo": "cvs/photos/philippines-aflaak-cv-ongie-maria-eva-b.jpg"
+      "photo": "cvs/photos/philippines-aflaak-cv-ongie-maria-eva-b.jpg",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
