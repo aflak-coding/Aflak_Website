@@ -4495,6 +4495,48 @@
       "file": "cvs/ethiopia/TIGIST ADAMU TESHOMA CHRIS.pdf",
       "photo": "cvs/photos/ethiopia-tigist-adamu-teshoma-chris-b.jpg",
       "xd": 1
+    },
+    {
+      "nat": "n4",
+      "name": "Haymanot Gizat Desta",
+      "ref": "E-399",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 25,
+      "exp": "prev",
+      "status": "available",
+      "pp": "be7e1cce85100d72",
+      "file": "cvs/ethiopia/HAYMANOT  GIZAT  DESTA.pdf",
+      "photo": "cvs/photos/ethiopia-haymanot-gizat-desta-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Kalkidan Awoke Chekole",
+      "ref": "E-400",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 22,
+      "exp": "prev",
+      "status": "available",
+      "pp": "7186401f5d96dbd4",
+      "file": "cvs/ethiopia/KALKIDAN  AWOKE  CHEKOLE.pdf",
+      "photo": "cvs/photos/ethiopia-kalkidan-awoke-chekole-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Zinet Ebrahim Asen",
+      "ref": "E-401",
+      "job": "svc1",
+      "rel": "m",
+      "st": "s",
+      "age": 30,
+      "exp": "prev",
+      "status": "available",
+      "pp": "b68bcd35be9a851c",
+      "file": "cvs/ethiopia/ZINET  EBRAHIM  ASEN.pdf",
+      "photo": "cvs/photos/ethiopia-zinet-ebrahim-asen-b.jpg"
     }
   ]
 }
