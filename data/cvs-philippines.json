@@ -443,6 +443,34 @@
       "photo": "cvs/photos/philippines-aflaak-cv-ongie-maria-eva-b.jpg",
       "xc": 1,
       "xe": 1
+    },
+    {
+      "nat": "n3",
+      "name": "Narciso, Angelita",
+      "ref": "P-142",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 46,
+      "exp": "new",
+      "status": "available",
+      "pp": "b9ee4bce80a7974a",
+      "file": "cvs/philippines/AFLAAK CV- NARCISO, ANGELITA.pdf",
+      "photo": "cvs/photos/philippines-aflaak-cv-narciso-angelita-b.jpg"
+    },
+    {
+      "nat": "n3",
+      "name": "Tuazon, Joselyn",
+      "ref": "P-143",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 48,
+      "exp": "prev",
+      "status": "available",
+      "pp": "761e9a70e0aab95c",
+      "file": "cvs/philippines/AFLAAK CV- TUAZON, JOSELYN.pdf",
+      "photo": "cvs/photos/philippines-aflaak-cv-tuazon-joselyn-b.jpg"
     }
   ]
 }
