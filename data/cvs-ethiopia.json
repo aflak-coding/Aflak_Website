@@ -4508,7 +4508,9 @@
       "status": "available",
       "pp": "be7e1cce85100d72",
       "file": "cvs/ethiopia/HAYMANOT  GIZAT  DESTA.pdf",
-      "photo": "cvs/photos/ethiopia-haymanot-gizat-desta-b.jpg"
+      "photo": "cvs/photos/ethiopia-haymanot-gizat-desta-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n4",
@@ -4522,7 +4524,9 @@
       "status": "available",
       "pp": "7186401f5d96dbd4",
       "file": "cvs/ethiopia/KALKIDAN  AWOKE  CHEKOLE.pdf",
-      "photo": "cvs/photos/ethiopia-kalkidan-awoke-chekole-b.jpg"
+      "photo": "cvs/photos/ethiopia-kalkidan-awoke-chekole-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n4",
@@ -4536,7 +4540,23 @@
       "status": "available",
       "pp": "b68bcd35be9a851c",
       "file": "cvs/ethiopia/ZINET  EBRAHIM  ASEN.pdf",
-      "photo": "cvs/photos/ethiopia-zinet-ebrahim-asen-b.jpg"
+      "photo": "cvs/photos/ethiopia-zinet-ebrahim-asen-b.jpg",
+      "xc": 1,
+      "xe": 1
+    },
+    {
+      "nat": "n4",
+      "name": "Mekdes Abate Semaw",
+      "ref": "E-402",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 26,
+      "exp": "new",
+      "status": "available",
+      "pp": "094d672156757c78",
+      "file": "cvs/ethiopia/MEKDES  ABATE  SEMAW.pdf",
+      "photo": "cvs/photos/ethiopia-mekdes-abate-semaw-b.jpg"
     }
   ]
 }
