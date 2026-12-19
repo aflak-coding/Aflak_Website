@@ -25,6 +25,29 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0E5C63">
 <script>document.documentElement.classList.add("js");</script>
+<!-- Intro على الموبايل: اسم الشركة الأول، بعدين الصورة، بعدين الكلام. مرة واحدة في كل زيارة، وتتخطى بلمسة. -->
+<script>(function(){try{var h=document.documentElement,q=location.search+location.hash;
+if(matchMedia("(max-width:700px)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches&&!sessionStorage.getItem("aflakIntro")&&!/[?&](nat|svc)=|#./.test(q)){
+sessionStorage.setItem("aflakIntro","1");h.classList.add("intro");}}catch(e){}})();</script>
+<style>
+.intro-splash{display:none}
+html.intro .intro-splash{display:grid;place-items:center;position:fixed;inset:0;z-index:9999;background:#F9F6F1;animation:isOut .55s ease 1.75s forwards;cursor:pointer}
+.intro-splash .is-in{display:grid;justify-items:center;gap:18px;width:min(78vw,340px)}
+.intro-splash img{width:100%;height:auto;opacity:0;animation:isLogo 1s cubic-bezier(.2,.8,.2,1) .1s forwards}
+.intro-splash .is-bar{width:0;height:3px;border-radius:3px;background:linear-gradient(90deg,#0E5C63,#1E9E8F);animation:isBar 1.1s ease .55s forwards}
+html.intro .hero::before{animation:isBg 1.3s ease 1.85s both}
+html.intro .logo-card{animation:logoIn 1s cubic-bezier(.2,.8,.2,1) 2.35s both}
+html.intro .logo-card::after{animation:shine 1.3s ease-in-out 3.1s both}
+html.intro .hero .txt > h1{animation:rise .9s cubic-bezier(.2,.8,.2,1) 2.6s both}
+html.intro .hero .txt > .lead{animation:rise .9s cubic-bezier(.2,.8,.2,1) 2.8s both}
+html.intro .hero .txt > .cta-row{animation:rise .9s cubic-bezier(.2,.8,.2,1) 3s both}
+@keyframes isLogo{from{opacity:0;transform:scale(.82) translateY(10px)}to{opacity:1;transform:none}}
+@keyframes isBar{to{width:62%}}
+@keyframes isOut{to{opacity:0;visibility:hidden}}
+@keyframes isBg{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+html[dir="ltr"].intro .hero::before{animation-name:isBgL}
+@keyframes isBgL{from{opacity:0;transform:scaleX(-1) scale(1.08)}to{opacity:1;transform:scaleX(-1)}}
+</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="assets/style.css?v=37">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "EmploymentAgency", "name": "أفلاك للاستقدام", "alternateName": "Aflaak Recruitment", "description": "شركة استقدام مرخّصة في الرياض: استقدام عاملة منزلية، سائق شخصي، طباخ أو طباخة، ممرضة منزلية، ومساعدة شخصية.", "url": "https://aflakrecruitment.com/", "logo": "https://aflakrecruitment.com/assets/img/icon-512.png", "image": "https://aflakrecruitment.com/assets/img/logo-2.png", "geo": {"@type": "GeoCoordinates", "latitude": 24.8010346, "longitude": 46.7400534}, "telephone": "+966554084322", "email": "aflak8785@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "شارع خالد بن الوليد، حي قرطبة، الدور الأول فوق صيدلية كنوز، مكتب 34", "addressLocality": "الرياض", "addressCountry": "SA"}, "areaServed": {"@type": "Country", "name": "Saudi Arabia"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "09:00", "closes": "17:00"}, "hasMap": "https://maps.app.goo.gl/FqrdWcX3rQWEivPd6", "sameAs": ["https://www.snapchat.com/add/aflakoffice", "https://www.instagram.com/AFLAAKE1"]}</script>
@@ -32,6 +55,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "أفلاك للاستقدام", "alternateName": ["شركة أفلاك للاستقدام", "Aflaak Recruitment Company", "Aflaak Recruitment"], "url": "https://aflakrecruitment.com/", "inLanguage": "ar"}</script>
 </head>
 <body>
+<div class="intro-splash" aria-hidden="true" onclick="document.documentElement.classList.remove('intro')"><div class="is-in"><img src="assets/img/logo-2.png" alt="" width="720" height="345"><span class="is-bar"></span></div></div>
 
 <header class="top">
   <div class="wrap">
