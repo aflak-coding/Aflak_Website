@@ -54,6 +54,12 @@
    "ref": "E-297",
    "pp": "a1f9815c8e6e1c96"
   },
+  "075ad6e27d290bd8c69e3389bbaae927be9b6eb74475a4705a2f5f32c436d2b3": {
+   "file": "cvs/ethiopia/KALKIDAN  GORAW  KASE.pdf",
+   "name": "Kalkidan Goraw Kase",
+   "ref": "E-406",
+   "pp": "23ac67117ed9a22b"
+  },
   "085a8d04208dec0c3c4db488482956c08cec01ebb6da122425c11ce887dddc69": {
    "file": "cvs/bangladesh/A05964141 A-1036.pdf",
    "name": "Aklima",
@@ -87,6 +93,12 @@
    "name": "Misra Hasan Guracha",
    "ref": "E-152",
    "pp": "a8b031678a34bc39"
+  },
+  "0ac2d20ec3829bff55b1a455adf4d944b3f93242515df850eabfe7c155cf7e86": {
+   "file": "cvs/ethiopia/ETAGEGN MULUGETA DESTA CHRIS.pdf",
+   "name": "Etagegn Mulugeta Desta",
+   "ref": "E-404",
+   "pp": "e2235736b4442020"
   },
   "0b4e7b50262f3fb57c83a731a9e74c9de12e02e3d946d1891852b303e8a3c57c": {
    "file": "cvs/philippines/MOLING ALABAT DALIDIGAN (1).pdf",
@@ -955,6 +967,12 @@
    "name": "Mst Amena Begum",
    "ref": "B-113"
   },
+  "628752f86c3b587b281931b4e4baa82aa2760b7f62cd525e672d7ef8ea4beb39": {
+   "file": "cvs/ethiopia/HAYAT  BEKELE  IBRAHIM.pdf",
+   "name": "Hayat Bekele Ibrahim",
+   "ref": "E-405",
+   "pp": "21204dfb60840fb4"
+  },
   "62881b5a7dfaae94356efc183eac67801c5846c1f74b2815bdfbd900bafc73c3": {
    "file": "cvs/ethiopia/ZEHAB  SEID  MOHAMMED.pdf",
    "name": "Zehab Seid Mohammed",
@@ -1741,6 +1759,12 @@
    "ref": "E-267",
    "pp": "724b394cc188f2a0"
   },
+  "bc3d00c641aa995e302ff4a64119a72f7d502d2b8edf177a2a595ff770f35859": {
+   "file": "cvs/ethiopia/BIRTUKAN  TIZAZU  ALEMU.pdf",
+   "name": "Birtukan Tizazu Alemu",
+   "ref": "E-403",
+   "pp": "b177e54cec453c27"
+  },
   "bcca492a6c9bbc5c1e79c3ae4f2665af6d5fb007334b5f9e3adff646e3d25fc1": {
    "file": "cvs/ethiopia/BEKELU  BIRHANU  GADISA.pdf",
    "name": "Bekelu Birhanu Gadisa",
@@ -2372,12 +2396,6 @@
    "name": "MOSSA TASLIMA BEGUM",
    "ref": "B-126"
   },
-  "fd20f0779eca577c9161fc638f5c790ae03ee99015c2c2bf9301b1532ab92756": {
-   "file": "cvs/philippines/CV_ MARIVIC CAÑARES.pdf",
-   "name": "Marivic Cañares",
-   "ref": "P-139",
-   "pp": "37a58389367d1caf"
-  },
   "fd6779c503dd1034486712dfa4f6258bf3aad420d2a675da0807ed2c7783d820": {
    "file": "cvs/bangladesh/a22847939-a-841.pdf",
    "name": "Mst Lipy Khatun",
@@ -2444,6 +2462,13 @@
    "name": "MARILOU ADANO VERDADERO",
    "ref": "P-106",
    "deleted": "2026-12-13"
+  },
+  "fd20f0779eca577c9161fc638f5c790ae03ee99015c2c2bf9301b1532ab92756": {
+   "file": "cvs/philippines/CV_ MARIVIC CAÑARES.pdf",
+   "name": "Marivic Cañares",
+   "ref": "P-139",
+   "pp": "37a58389367d1caf",
+   "deleted": "2026-12-19"
   }
  }
 }

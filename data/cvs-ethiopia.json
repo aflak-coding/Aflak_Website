@@ -4556,7 +4556,64 @@
       "status": "available",
       "pp": "094d672156757c78",
       "file": "cvs/ethiopia/MEKDES  ABATE  SEMAW.pdf",
-      "photo": "cvs/photos/ethiopia-mekdes-abate-semaw-b.jpg"
+      "photo": "cvs/photos/ethiopia-mekdes-abate-semaw-b.jpg",
+      "xd": 1
+    },
+    {
+      "nat": "n4",
+      "name": "Birtukan Tizazu Alemu",
+      "ref": "E-403",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 27,
+      "exp": "new",
+      "status": "available",
+      "pp": "b177e54cec453c27",
+      "file": "cvs/ethiopia/BIRTUKAN  TIZAZU  ALEMU.pdf",
+      "photo": "cvs/photos/ethiopia-birtukan-tizazu-alemu-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Etagegn Mulugeta Desta",
+      "ref": "E-404",
+      "job": "svc1",
+      "rel": "o",
+      "st": "m",
+      "age": 32,
+      "exp": "new",
+      "status": "available",
+      "pp": "e2235736b4442020",
+      "file": "cvs/ethiopia/ETAGEGN MULUGETA DESTA CHRIS.pdf",
+      "photo": "cvs/photos/ethiopia-etagegn-mulugeta-desta-chris-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Hayat Bekele Ibrahim",
+      "ref": "E-405",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 33,
+      "exp": "prev",
+      "status": "available",
+      "pp": "21204dfb60840fb4",
+      "file": "cvs/ethiopia/HAYAT  BEKELE  IBRAHIM.pdf",
+      "photo": "cvs/photos/ethiopia-hayat-bekele-ibrahim-b.jpg"
+    },
+    {
+      "nat": "n4",
+      "name": "Kalkidan Goraw Kase",
+      "ref": "E-406",
+      "job": "svc1",
+      "rel": "o",
+      "st": "s",
+      "age": 26,
+      "exp": "new",
+      "status": "available",
+      "pp": "23ac67117ed9a22b",
+      "file": "cvs/ethiopia/KALKIDAN  GORAW  KASE.pdf",
+      "photo": "cvs/photos/ethiopia-kalkidan-goraw-kase-b.jpg"
     }
   ]
 }
