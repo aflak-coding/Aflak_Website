@@ -27,7 +27,6 @@ Read this first. The owner (Medo / ميدو) is not a developer and is worried a
 | File | Purpose |
 |---|---|
 | `index.html` | Main page. Asset links carry cache-busting `?v=N` (currently 37). **Bump N whenever `assets/app.js` or `assets/style.css` change**, otherwise visitors see old files. |
-| Mobile intro | Inline `<script>`/`<style>` in `index.html` `<head>` + `.intro-splash` right after `<body>`. Phones only (≤700px), once per browser session (`sessionStorage.aflakIntro`), skipped for reduced motion and deep links (`?nat=`, `?svc=`, `#...`), tap to skip. Order: logo → hero image → text (~3.9s). |
 | `assets/app.js` | All behaviour + i18n dictionary `D{ar,en}`, CV list/filters/pagination (10 per page, also after a search; filters apply only when the Search button is pressed), share bar, CV viewer dialog, order form. |
 | `assets/style.css` | All styling. |
 | `.pages.yml` | CMS config. Job/nationality select options exist in **six collections** — a new option must be added to all six. |
@@ -59,6 +58,9 @@ Test the page at desktop width AND phone width (390px): hero fills the screen, n
 
 ## Don't touch without asking
 `CNAME`, `robots.txt`, `sitemap.xml` (generated), Google Search Console / Analytics tags, `.github/workflows/*`, the domain settings.
+
+## Mobile intro
+Inline `<script>`/`<style>` in `index.html` `<head>` + `.intro-splash` right after `<body>`. Phones only (≤700px), once per browser session (`sessionStorage.aflakIntro`), skipped for reduced motion and deep links (`?nat=`, `?svc=`, `#...`), tap to skip. Order: logo → hero image → text (~3.9s).
 
 ## Open items
 Uganda still hidden · "كيف تتم الخدمة؟" content not written · service sub-pages' own WhatsApp buttons unchanged · optional: hide the share bar.
