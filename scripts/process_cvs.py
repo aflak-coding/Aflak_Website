@@ -23,6 +23,8 @@ DATA_DIR = os.path.join(ROOT, "data")
 # ذاكرة البوت: كل سيرة شافها (بصمة الملف) + السير اللي اتمسحت من الموقع، علشان لو نفس الملف
 # اترفع تاني ما يرجعش لوحده. لإرجاع سيرة ممسوحة: امسح سطرها من "deleted" في الملف ده.
 MEMORY = os.path.join(DATA_DIR, "cv-memory.json")
+# تاريخ إضافة كل سيرة (الموقع بيعرض الأحدث الأول): {"cvs/<الدولة>/<الملف>.pdf": "2026-12-19T10:30:00Z"}
+DATES = os.path.join(DATA_DIR, "cv-dates.json")
 
 FOLDERS = {"kenya": ("n1", "K"), "bangladesh": ("n2", "B"), "philippines": ("n3", "P"),
            "ethiopia": ("n4", "E"), "srilanka": ("n5", "S"), "uganda": ("n6", "U")}
@@ -85,6 +87,27 @@ def save_memory(mem):
     old = open(MEMORY, encoding="utf-8").read() if os.path.exists(MEMORY) else None
     if old != text:
         with open(MEMORY, "w", encoding="utf-8") as f:
+            f.write(text)
+
+
+def load_dates():
+    if not os.path.exists(DATES):
+        return {}
+    try:
+        with open(DATES, encoding="utf-8") as f:
+            obj = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    return obj if isinstance(obj, dict) else {}
+
+
+def save_dates(dates, data):
+    files = {norm(w.get("file")) for w in data if w.get("file")}
+    keep = {k: v for k, v in dates.items() if k in files}  # نشيل تواريخ السير اللي اتمسحت
+    text = json.dumps(dict(sorted(keep.items())), ensure_ascii=False, indent=1) + "\n"
+    old = open(DATES, encoding="utf-8").read() if os.path.exists(DATES) else None
+    if old != text:
+        with open(DATES, "w", encoding="utf-8") as f:
             f.write(text)
 
 
@@ -749,6 +772,8 @@ def main():
         if w.get("pp"):
             deleted_pp.pop(w["pp"], None)
 
+    dates = load_dates()
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     added = 0
     removed = 0
     defaulted = set()  # سير اتحطت لها مهنة افتراضية (ما اتعرفتش)
@@ -837,11 +862,13 @@ def main():
             known.add(rel)
             seen[digest] = entry
             mem["known"][digest] = mem_info(entry)
+            dates[rel] = now
             added += 1
             print("   ->", {k: v for k, v in entry.items() if k != "file"})
 
     save_all(data)
     save_memory(mem)
+    save_dates(dates, data)
     print("تمت إضافة %d سيرة، واستكمال %d سيرة، وحذف %d ملف مكرر" % (added, filled, removed))
     write_review(data, defaulted, added, removed, dups)
 
