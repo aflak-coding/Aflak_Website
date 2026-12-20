@@ -26,13 +26,14 @@ Read this first. The owner (Medo / ميدو) is not a developer and is worried a
 ## Key files
 | File | Purpose |
 |---|---|
-| `index.html` | Main page. Asset links carry cache-busting `?v=N` (currently 37). **Bump N whenever `assets/app.js` or `assets/style.css` change**, otherwise visitors see old files. |
-| `assets/app.js` | All behaviour + i18n dictionary `D{ar,en}`, CV list/filters/pagination (10 per page, also after a search; filters apply only when the Search button is pressed), share bar, CV viewer dialog, order form. |
+| `index.html` | Main page. Asset links carry cache-busting `?v=N` (currently 38). **Bump N whenever `assets/app.js` or `assets/style.css` change**, otherwise visitors see old files. |
+| `assets/app.js` | All behaviour + i18n dictionary `D{ar,en}`, CV list/filters/pagination (10 per page, also after a search; filters apply only when the Search button is pressed; newest first; pager always shows first and last page), share bar, CV viewer dialog, order form. |
 | `assets/style.css` | All styling. |
 | `.pages.yml` | CMS config. Job/nationality select options exist in **six collections** — a new option must be added to all six. |
 | `scripts/process_cvs.py` | CV parser (job, age, religion, status, experience, passport-hash dedupe). |
 | `scripts/cvphoto.py` | Photo cropper (embedded images, scans, and the "Tawasul" template). |
 | `data/cvs-<country>.json` | `{"cvs":[...]}` one file per nationality. |
+| `data/cv-dates.json` | `{file: ISO UTC time}` when each CV was added (backfilled from git history, then written by `process_cvs.py` for new CVs). The site sorts available CVs newest first, then reserved ones. |
 | `data/cv-memory.json` | Bot memory, written by `process_cvs.py`: `known` (sha256 of every CV PDF → file/name/ref/pp) and `deleted` (CVs that disappeared from the data). A re-uploaded PDF whose hash or passport hash is in `deleted` is removed instead of re-added; deleted refs are never reused. To restore a CV, remove its entry from `deleted`. Safety: if many CVs vanish at once nothing is marked deleted. |
 
 ## Data model (each CV in `data/cvs-*.json`)

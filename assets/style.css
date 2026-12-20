@@ -567,13 +567,14 @@ html[lang="en"] .flag .nm::after{content:"View CVs \2192"}
 .cv-pager .pg:hover:not(:disabled){border-color:var(--hero);transform:translateY(-2px)}
 .cv-pager .pg.on{background:var(--hero);border-color:var(--hero);color:#fff;cursor:default}
 .cv-pager .pg:disabled:not(.on){opacity:.35;cursor:not-allowed}
+.cv-pager .pg-gap{min-width:14px;text-align:center;color:var(--muted);font-weight:700;user-select:none}
 @keyframes pgInL{from{opacity:0;transform:translateX(-56px)}to{opacity:1;transform:none}}
 @keyframes pgInR{from{opacity:0;transform:translateX(56px)}to{opacity:1;transform:none}}
 .cv-grid.pg-l{animation:pgInL .45s cubic-bezier(.2,.8,.2,1) both}
 .cv-grid.pg-r{animation:pgInR .45s cubic-bezier(.2,.8,.2,1) both}
 @media (prefers-reduced-motion:reduce){.cv-grid.pg-l,.cv-grid.pg-r{animation:none}}
 @media (max-width:700px){.cv-pager{gap:6px}.cv-pager .pg{min-width:40px;height:40px;padding:0 8px}}
-@media (max-width:380px){.cv-pager{gap:4px}.cv-pager .pg{min-width:34px;height:38px;padding:0 4px}}
+@media (max-width:380px){.cv-pager{gap:3px}.cv-pager .pg{min-width:31px;height:38px;padding:0 3px}.cv-pager .pg-gap{min-width:10px}}
 
 /* ===== v29: نافذة بيانات التواصل ===== */
 .pickdlg{width:min(420px,100% - 24px);padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--ink)}
