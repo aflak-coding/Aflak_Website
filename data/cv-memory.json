@@ -54,12 +54,6 @@
    "ref": "E-297",
    "pp": "a1f9815c8e6e1c96"
   },
-  "075ad6e27d290bd8c69e3389bbaae927be9b6eb74475a4705a2f5f32c436d2b3": {
-   "file": "cvs/ethiopia/KALKIDAN  GORAW  KASE.pdf",
-   "name": "Kalkidan Goraw Kase",
-   "ref": "E-406",
-   "pp": "23ac67117ed9a22b"
-  },
   "085a8d04208dec0c3c4db488482956c08cec01ebb6da122425c11ce887dddc69": {
    "file": "cvs/bangladesh/A05964141 A-1036.pdf",
    "name": "Aklima",
@@ -291,6 +285,12 @@
    "name": "Leyila Kedir Hussen",
    "ref": "E-146",
    "pp": "4aa74e41c91d8c49"
+  },
+  "22fa6254cdcfa4ee745954f92bed081ba68b7c534cbc2a35aa316bf4c33d0b57": {
+   "file": "cvs/ethiopia/MERIYEMA ABDULSELAM AHMED.pdf",
+   "name": "Meriyema Abdulselam Ahmed",
+   "ref": "E-411",
+   "pp": "ae306aeb279796b6"
   },
   "2370d7090e5ed0f53692d30d83e2cabad79ddcae04d0a06d0bb0f4ca5f0436de": {
    "file": "cvs/bangladesh/A04082441 S-1036.pdf",
@@ -1116,6 +1116,12 @@
    "ref": "E-158",
    "pp": "b7d367ef150f5a23"
   },
+  "7425b6e95c90651c8d9cae284d6dd2f55a9d8b5bb328ee9d60953b258cf1b1c1": {
+   "file": "cvs/ethiopia/JEMILA  GELATO  FATE.pdf",
+   "name": "Jemila Gelato Fate",
+   "ref": "E-409",
+   "pp": "ee95f3ce74045a1b"
+  },
   "7551890964036d34f93b4a8dca5164ec6ed8e9b280d03d053fed6e5023a2bc61": {
    "file": "cvs/ethiopia/SEMIRA  YIMAM  AHMED.pdf",
    "name": "Semira Yimam Ahmed",
@@ -1191,6 +1197,12 @@
    "name": "Suada Abadura Abamalka",
    "ref": "E-246",
    "pp": "6931bd9ff927a703"
+  },
+  "7c67741904c13bb2d6aa6b1474686ab5a45a5c9f14d725fed48578f69c66aeeb": {
+   "file": "cvs/ethiopia/TOYBA  SEID  ADEM.pdf",
+   "name": "Toyba Seid Adem",
+   "ref": "E-414",
+   "pp": "bf8372cb1ce5d62a"
   },
   "7c72518c05b1a45573b7dee9f8944fbe0e17af7a0a3c3b223f360263a4272421": {
    "file": "cvs/ethiopia/AYNALEM  TEGEGNE  ADEM.pdf",
@@ -1314,6 +1326,12 @@
    "ref": "E-289",
    "pp": "e283c1b70f433483"
   },
+  "88f9d14a57ddb503574f1124ae250ade8e9a572d15abe0046d26e58c2de6b9cb": {
+   "file": "cvs/ethiopia/RUKIYA YIBRE SIRAJ.pdf",
+   "name": "Rukiya Yibre Siraj",
+   "ref": "E-412",
+   "pp": "e1ddb0ce69fd5784"
+  },
   "8982bc99badc8d1e583b0e301a4949ae90b32df2197b0dcb7cd290dc53f1947b": {
    "file": "cvs/ethiopia/ALAYECH   SILESHI   ATIRSAW.pdf",
    "name": "Alayech Sileshi Atirsaw",
@@ -1377,6 +1395,12 @@
    "file": "cvs/bangladesh/A17940519 A-1034.pdf",
    "name": "Mst Josna",
    "ref": "B-140"
+  },
+  "8ed6b6fe7dfa93ba4c938bc8933970f4833a96e3c6474b8df2fb8d2d39c92cf2": {
+   "file": "cvs/ethiopia/HALFU ABDO AHMED.pdf",
+   "name": "Halfu Abdo Ahmed",
+   "ref": "E-407",
+   "pp": "ffb6f92c0a8a253d"
   },
   "8f1da2904d5d87dc745e7e8813654ae60dfea6353e99be69e62d047b6d651626": {
    "file": "cvs/ethiopia/MEDINA  WORKU  HAILE.pdf",
@@ -1702,6 +1726,12 @@
    "ref": "E-226",
    "pp": "b8f785112a816f7d"
   },
+  "b537515d064eafa89a3bac219ad11ba7daf6fbc1df894b478f0edc8a84d92ee5": {
+   "file": "cvs/ethiopia/KEMILA YIMER FARIS .pdf",
+   "name": "Kemila Yimer Faris",
+   "ref": "E-410",
+   "pp": "2575742c30de376d"
+  },
   "b7ca51b40dee19e4e281e8b519dcca9e347f24e0643a3e6d2e9df9e9d94a047c": {
    "file": "cvs/bangladesh/en0190946-a-915.pdf",
    "name": "Most Popi Begum",
@@ -1947,6 +1977,12 @@
    "ref": "E-205",
    "pp": "a96a7858e68983b4"
   },
+  "d2f738269bc12c598f5a453825108e49d8aac6b8ef682500d7841a50fb714154": {
+   "file": "cvs/ethiopia/HALIMA ASSEN MOHAMMED .pdf",
+   "name": "Halima Assen Mohammed",
+   "ref": "E-408",
+   "pp": "3993d555ff98f259"
+  },
   "d39335b28b976d702523da348cd88dc0b139cad94784f3bae239fbfc88a3e29c": {
    "file": "cvs/ethiopia/ZEKIRA KEDIR.pdf",
    "name": "Zekira Kedir",
@@ -2051,6 +2087,12 @@
    "name": "Yeshewatay Belayhun Goremsaw",
    "ref": "E-239",
    "pp": "0effabdc9acc1304"
+  },
+  "e00bef3e67e190e318f2e081e0c60a60d2cd22fffb8896edddcedc0105bd1818": {
+   "file": "cvs/ethiopia/SINDENESH ARAGIE TIZAZU CHRIS.pdf",
+   "name": "Sindenesh Aragie Tizazu",
+   "ref": "E-413",
+   "pp": "ba6a92d4c2b00a40"
   },
   "e0ec4b6b36e06b2488121f6f0dcaf68e9410e8145e375d05cf8799fb968598e9": {
    "file": "cvs/philippines/House Worker Filipino.pdf",
@@ -2426,6 +2468,13 @@
   }
  },
  "deleted": {
+  "075ad6e27d290bd8c69e3389bbaae927be9b6eb74475a4705a2f5f32c436d2b3": {
+   "file": "cvs/ethiopia/KALKIDAN  GORAW  KASE.pdf",
+   "name": "Kalkidan Goraw Kase",
+   "ref": "E-406",
+   "pp": "23ac67117ed9a22b",
+   "deleted": "2026-12-21"
+  },
   "1385e777f78d46e63f1cf28f18dfc05034bdf9d73ec2fc7e133e8e9e79b8fcdd": {
    "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm.pdf",
    "name": "CV P-118",
