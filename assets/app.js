@@ -173,8 +173,10 @@
   var flt=newFlt(), draft=newFlt(); // flt = المطبّق، draft = اختيارات العميل قبل ما يدوس "بحث"
   var AGE_R={r1:[18,25],r2:[26,30],r3:[31,35],r4:[36,40],r5:[41,45],r6:[46,99]};
   var JOBS=["svc1","svc2","svc3","svc4","svc5","svc7"];
+  // جنسية علمها مخفي في index.html (زي كينيا وأوغندا) = مقفولة: سيرها ما تظهرش حتى في "كل الجنسيات"
+  function natOff(k){var f=document.querySelector('.flag[data-nat="'+k+'"]'); return !!(f&&f.hidden);}
   function visibleList(){
-    var out=[]; (curNat==="all"?Object.keys(CVS):[curNat]).forEach(function(k){(CVS[k]||[]).forEach(function(w){if(w.status!=="hidden"){if(!w.nat) w.nat=k; out.push(w);}});});
+    var out=[]; (curNat==="all"?Object.keys(CVS).filter(function(k){return !natOff(k);}):[curNat]).forEach(function(k){(CVS[k]||[]).forEach(function(w){if(w.status!=="hidden"){if(!w.nat) w.nat=k; out.push(w);}});});
     return out;
   }
   function renderCVs(){
@@ -190,7 +192,7 @@
     draft=Object.assign(newFlt(),flt);
     if(!visibleList().length){box.hidden=true; return;}
     var defs=[];
-    if(curNat==="all") defs.push(["nat",d.f_nat,["n1","n2","n3","n4","n5","n6"].filter(function(k){return (CVS[k]||[]).some(function(w){return w.status!=="hidden";});}).map(function(k){return [k,d[k]];})]);
+    if(curNat==="all") defs.push(["nat",d.f_nat,["n1","n2","n3","n4","n5","n6"].filter(function(k){return !natOff(k)&&(CVS[k]||[]).some(function(w){return w.status!=="hidden";});}).map(function(k){return [k,d[k]];})]);
     defs=defs.concat([
       ["job",d.flt_job,JOBS.map(function(v){return [v,d["job_"+v]];})],
       ["rel",d.f_rel,[["m",d.rel_m],["o",d.rel_o]]],
