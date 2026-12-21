@@ -3200,7 +3200,7 @@
       "st": "m",
       "exp": "new",
       "ref": "E-311",
-      "status": "available",
+      "status": "hidden",
       "xd": 1
     },
     {
@@ -4018,7 +4018,7 @@
       "st": "m",
       "exp": "new",
       "ref": "E-366",
-      "status": "available",
+      "status": "hidden",
       "xd": 1
     },
     {
@@ -4338,7 +4338,7 @@
       "st": "s",
       "exp": "new",
       "ref": "E-388",
-      "status": "available",
+      "status": "hidden",
       "pp": "e25357ffc4883eb6",
       "xd": 1
     },
