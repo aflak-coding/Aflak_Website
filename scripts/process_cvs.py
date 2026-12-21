@@ -694,7 +694,8 @@ def main():
         if pdf and os.path.isfile(pdf) and (nm == title_name(stem) or re.match(r"^(CV\b|\d+$)", nm)):
             lay = read_text_layer(pdf)
             real = parse_text(lay).get("name") if lay else None
-            if real and real != nm:
+            # ما نستبدلش اسم كامل باسم أقصر (مثلًا سطر اسم مكسور على سطرين في الـ PDF يطلع منه كلمة واحدة)
+            if real and real != nm and len(real.split()) >= len(nm.split()):
                 w["name"] = real
                 changed = True
         cur = str(w.get("photo") or "")
