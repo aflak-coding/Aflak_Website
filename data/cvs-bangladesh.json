@@ -373,7 +373,8 @@
       "st": "m",
       "ref": "S-1035",
       "status": "available",
-      "exp": "new"
+      "exp": "new",
+      "xd": 1
     },
     {
       "name": "Mst Asma Begum",
@@ -444,7 +445,8 @@
       "ref": "B-120",
       "status": "available",
       "st": "m",
-      "exp": "new"
+      "exp": "new",
+      "xd": 1
     },
     {
       "name": "AKLIMA BEGUM",
@@ -536,7 +538,8 @@
       "ref": "B-126",
       "status": "available",
       "xc": 1,
-      "xe": 1
+      "xe": 1,
+      "xd": 1
     },
     {
       "name": "MST KHADIJA",
@@ -658,7 +661,8 @@
       "status": "available",
       "pp": "28123eed4bbd1849",
       "xc": 1,
-      "xe": 1
+      "xe": 1,
+      "xd": 1
     },
     {
       "name": "Sahinur Begum",
@@ -851,7 +855,8 @@
       "ref": "B-159",
       "status": "available",
       "pp": "66e7a69f6b0cf1a6",
-      "exp": "new"
+      "exp": "new",
+      "xd": 1
     },
     {
       "name": "Dilufa Akter",

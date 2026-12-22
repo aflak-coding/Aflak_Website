@@ -260,6 +260,22 @@
       "xe": 1
     },
     {
+      "name": "Chanco, Amelia",
+      "nat": "n3",
+      "file": "cvs/philippines/AFLAAK CV- CHANCO, AMELIA.pdf",
+      "photo": "/cvs/photos/philippines-aflaak-cv-chanco-amelia-b.jpg",
+      "job": "svc1",
+      "age": 49,
+      "rel": "o",
+      "st": "m",
+      "exp": "prev",
+      "ref": "P-134",
+      "status": "available",
+      "pp": "8dee3cb7a5fa0b52",
+      "xc": 1,
+      "xe": 1
+    },
+    {
       "name": "Ganado, Rowena",
       "nat": "n3",
       "file": "cvs/philippines/AFLAAK CV- GANADO, ROWENA.pdf",
@@ -353,6 +369,89 @@
       "pp": "761e9a70e0aab95c",
       "xc": 1,
       "xe": 1
+    },
+    {
+      "name": "Vtr Gruy, Evelyn",
+      "nat": "n3",
+      "file": "cvs/philippines/AFLAAK CV- VTR- GRUY, EVELYN.pdf",
+      "photo": "/cvs/photos/philippines-aflaak-cv-vtr-gruy-evelyn-b.jpg",
+      "job": "svc1",
+      "age": 46,
+      "rel": "o",
+      "st": "m",
+      "exp": "new",
+      "ref": "P-144",
+      "status": "available",
+      "pp": "d7b4ed219f8cb3e6"
+    },
+    {
+      "name": "Arlene Sacal Empron",
+      "nat": "n3",
+      "file": "cvs/philippines/ARLENE SACAL EMPRON.pdf",
+      "photo": "/cvs/photos/2026-12-22-121243.png",
+      "job": "svc1",
+      "age": 50,
+      "rel": "o",
+      "st": "s",
+      "exp": "prev",
+      "ref": "P-145",
+      "status": "available",
+      "pp": "9b6c8d4c7312392d"
+    },
+    {
+      "name": "Maricris Partoriza Seludo",
+      "nat": "n3",
+      "file": "cvs/philippines/CV FOR MARICRIS PARTORIZA SELUDO.pdf",
+      "photo": "/cvs/photos/philippines-cv-for-maricris-partoriza-seludo-b.jpg",
+      "job": "svc1",
+      "age": 53,
+      "rel": "o",
+      "st": "m",
+      "exp": "prev",
+      "ref": "P-146",
+      "status": "available",
+      "pp": "8c7b7a1cfc55d9e5"
+    },
+    {
+      "name": "Margie Magangcong Martirez",
+      "nat": "n3",
+      "file": "cvs/philippines/MARGIE MAGANGCONG MARTIREZ.pdf",
+      "photo": "/cvs/photos/2026-12-22-121209.png",
+      "job": "svc1",
+      "age": 43,
+      "rel": "m",
+      "st": "s",
+      "exp": "new",
+      "ref": "P-147",
+      "status": "available",
+      "pp": "4a2bf4c3b856c983"
+    },
+    {
+      "name": "Marilyn Grate Layugan",
+      "nat": "n3",
+      "file": "cvs/philippines/MARILYN GRATE LAYUGAN.pdf",
+      "photo": "/cvs/photos/2026-12-22-121130.png",
+      "job": "svc1",
+      "age": 50,
+      "rel": "o",
+      "st": "m",
+      "exp": "prev",
+      "ref": "P-148",
+      "status": "available"
+    },
+    {
+      "name": "Ruina Halim Sali",
+      "nat": "n3",
+      "file": "cvs/philippines/RUINA HALIM SALI.pdf",
+      "photo": "/cvs/photos/2026-12-22-121057.png",
+      "job": "svc1",
+      "age": 51,
+      "rel": "m",
+      "st": "s",
+      "exp": "prev",
+      "ref": "P-149",
+      "status": "available",
+      "pp": "522c073afd6ddc0c"
     }
   ]
 }

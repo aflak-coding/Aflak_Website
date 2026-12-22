@@ -3917,7 +3917,8 @@
       "exp": "new",
       "ref": "E-407",
       "status": "available",
-      "pp": "ffb6f92c0a8a253d"
+      "pp": "ffb6f92c0a8a253d",
+      "xd": 1
     },
     {
       "name": "Halima Assen Mohammed",
@@ -3931,7 +3932,8 @@
       "exp": "new",
       "ref": "E-408",
       "status": "available",
-      "pp": "3993d555ff98f259"
+      "pp": "3993d555ff98f259",
+      "xd": 1
     },
     {
       "name": "Jemila Gelato Fate",
@@ -3945,7 +3947,8 @@
       "exp": "new",
       "ref": "E-409",
       "status": "available",
-      "pp": "ee95f3ce74045a1b"
+      "pp": "ee95f3ce74045a1b",
+      "xd": 1
     },
     {
       "name": "Kemila Yimer Faris",
@@ -3959,7 +3962,8 @@
       "exp": "new",
       "ref": "E-410",
       "status": "available",
-      "pp": "2575742c30de376d"
+      "pp": "2575742c30de376d",
+      "xd": 1
     },
     {
       "name": "Meriyema Abdulselam Ahmed",
@@ -3973,7 +3977,8 @@
       "exp": "new",
       "ref": "E-411",
       "status": "available",
-      "pp": "ae306aeb279796b6"
+      "pp": "ae306aeb279796b6",
+      "xd": 1
     },
     {
       "name": "Rukiya Yibre Siraj",
@@ -3987,7 +3992,8 @@
       "exp": "new",
       "ref": "E-412",
       "status": "available",
-      "pp": "e1ddb0ce69fd5784"
+      "pp": "e1ddb0ce69fd5784",
+      "xd": 1
     },
     {
       "name": "Sindenesh Aragie Tizazu",
@@ -4001,7 +4007,8 @@
       "exp": "new",
       "ref": "E-413",
       "status": "available",
-      "pp": "ba6a92d4c2b00a40"
+      "pp": "ba6a92d4c2b00a40",
+      "xd": 1
     },
     {
       "name": "Toyba Seid Adem",
@@ -4015,7 +4022,9 @@
       "exp": "prev",
       "ref": "E-414",
       "status": "available",
-      "pp": "bf8372cb1ce5d62a"
+      "pp": "bf8372cb1ce5d62a",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
