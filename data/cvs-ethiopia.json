@@ -1281,23 +1281,6 @@
       "xd": 1
     },
     {
-      "name": "Zinet Mohammed Ali",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ZINET  MOHAMMED  ALI.pdf",
-      "photo": "/cvs/photos/ethiopia-zinet-mohammed-ali-b.jpg",
-      "job": "svc1",
-      "age": 28,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-197",
-      "status": "hidden",
-      "pp": "a9629c4f76a54c96",
-      "xc": 1,
-      "xd": 1,
-      "xe": 1
-    },
-    {
       "name": "Zinet Awol Seid",
       "nat": "n4",
       "file": "cvs/ethiopia/ZINET AWOL  SEID.pdf",
@@ -3181,22 +3164,6 @@
       "xe": 1
     },
     {
-      "name": "Mekides Wedaje Temechew",
-      "nat": "n4",
-      "file": "cvs/ethiopia/mekides-wedaje-temechew-exper-chris.pdf",
-      "photo": "/cvs/photos/ethiopia-mekides-wedaje-temechew-exper-chris-b.jpg",
-      "job": "svc1",
-      "age": 27,
-      "rel": "o",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-352",
-      "status": "hidden",
-      "pp": "9583fb9d9b7132b2",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Aster Tesfaye Asfaw",
       "nat": "n4",
       "file": "cvs/ethiopia/ASTER TESFAYE ASFAW  CHRIS.pdf",
@@ -3692,22 +3659,6 @@
       "xd": 1
     },
     {
-      "name": "Toyba Mohammed Seid",
-      "nat": "n4",
-      "file": "cvs/ethiopia/TOYBA  MOHAMMED  SEID (EX CV).pdf",
-      "photo": "/cvs/photos/ethiopia-toyba-mohammed-seid-ex-cv-b.jpg",
-      "job": "svc1",
-      "age": 27,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-390",
-      "status": "hidden",
-      "pp": "31c48bc7c16f3613",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Yeshiwork Tafete Getachew",
       "nat": "n4",
       "file": "cvs/ethiopia/YESHIWORK  TAFETE  GETACHEW (CHRSTIAN CV).pdf",
@@ -3811,22 +3762,6 @@
       "status": "available",
       "pp": "9e39939a4bbd5952",
       "xd": 1
-    },
-    {
-      "name": "Kalkidan Awoke Chekole",
-      "nat": "n4",
-      "file": "cvs/ethiopia/KALKIDAN  AWOKE  CHEKOLE.pdf",
-      "photo": "/cvs/photos/ethiopia-kalkidan-awoke-chekole-b.jpg",
-      "job": "svc1",
-      "age": 22,
-      "rel": "o",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-400",
-      "status": "hidden",
-      "pp": "7186401f5d96dbd4",
-      "xc": 1,
-      "xe": 1
     },
     {
       "name": "Zinet Ebrahim Asen",
@@ -4011,22 +3946,6 @@
       "xd": 1
     },
     {
-      "name": "Toyba Seid Adem",
-      "nat": "n4",
-      "file": "cvs/ethiopia/TOYBA  SEID  ADEM.pdf",
-      "photo": "/cvs/photos/ethiopia-toyba-seid-adem-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-414",
-      "status": "hidden",
-      "pp": "bf8372cb1ce5d62a",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Banki Kemal Amano",
       "nat": "n4",
       "file": "cvs/ethiopia/BANKI  KEMAL  AMANO.pdf",
@@ -4038,7 +3957,8 @@
       "exp": "new",
       "ref": "E-415",
       "status": "available",
-      "pp": "c9ea5f02a834abee"
+      "pp": "c9ea5f02a834abee",
+      "xd": 1
     },
     {
       "name": "Lubaba Tetera Mohammed",
@@ -4052,7 +3972,8 @@
       "exp": "new",
       "ref": "E-416",
       "status": "available",
-      "pp": "e74664c551d1a341"
+      "pp": "e74664c551d1a341",
+      "xd": 1
     },
     {
       "name": "Meklit Wosen Kebede",
@@ -4066,7 +3987,8 @@
       "exp": "new",
       "ref": "E-417",
       "status": "available",
-      "pp": "4038cdc06b3f42a4"
+      "pp": "4038cdc06b3f42a4",
+      "xd": 1
     },
     {
       "name": "Rediet Beshada Demise",
@@ -4080,7 +4002,8 @@
       "exp": "new",
       "ref": "E-418",
       "status": "available",
-      "pp": "fa7860b6bc638b49"
+      "pp": "fa7860b6bc638b49",
+      "xd": 1
     },
     {
       "name": "Ruziya Kasim Wabe",
@@ -4094,7 +4017,8 @@
       "exp": "new",
       "ref": "E-419",
       "status": "available",
-      "pp": "f59af879fccf9c9e"
+      "pp": "f59af879fccf9c9e",
+      "xd": 1
     },
     {
       "name": "Yewbdar Getaneh Asfe",
@@ -4108,7 +4032,8 @@
       "exp": "new",
       "ref": "E-420",
       "status": "available",
-      "pp": "5e3c0ab9dec7fd9c"
+      "pp": "5e3c0ab9dec7fd9c",
+      "xd": 1
     }
   ]
 }
