@@ -133,38 +133,6 @@
       "xe": 1
     },
     {
-      "name": "Mesalimu Mwinyi Mwakileo",
-      "nat": "n1",
-      "file": "cvs/kenya/mesalimu-mwinyi.pdf",
-      "photo": "/cvs/photos/kenya-mesalimu-mwinyi-b.jpg",
-      "job": "svc1",
-      "age": 29,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "K-109",
-      "status": "hidden",
-      "pp": "a766611e93d2831b",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Lydiah Monyenye Omari",
-      "nat": "n1",
-      "file": "cvs/kenya/monyenye-lydiah.pdf",
-      "photo": "/cvs/photos/kenya-monyenye-lydiah-b.jpg",
-      "job": "svc1",
-      "age": 34,
-      "rel": "o",
-      "st": "m",
-      "exp": "prev",
-      "ref": "K-110",
-      "status": "hidden",
-      "pp": "30eff372d8400c23",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Mwanakombo Juma Kidato",
       "nat": "n1",
       "file": "cvs/kenya/mwanakombo-juma-kidato-cv.pdf",

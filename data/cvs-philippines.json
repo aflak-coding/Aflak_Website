@@ -1,36 +1,6 @@
 {
   "cvs": [
     {
-      "name": "Raihana Aldiamla Al-maugan",
-      "nat": "n3",
-      "file": "cvs/philippines/raihanaal-mauganapplicationclear.pdf",
-      "photo": "/cvs/photos/philippines-raihanaal-mauganapplicationclear-b.jpg",
-      "job": "svc1",
-      "age": 33,
-      "rel": "m",
-      "st": "m",
-      "exp": "new",
-      "ref": "P-101",
-      "status": "hidden",
-      "pp": "6da1354f1a303f52",
-      "xd": 1
-    },
-    {
-      "name": "MAY RUFO BOFILL",
-      "nat": "n3",
-      "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41329-pm.pdf",
-      "photo": "/cvs/photos/lqth-shashh-2026-11-03-145323.png",
-      "job": "svc1",
-      "age": 54,
-      "rel": "o",
-      "st": "m",
-      "exp": "prev",
-      "ref": "P-105",
-      "status": "hidden",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "SHERWIN RIVERA NAVALES",
       "nat": "n3",
       "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm-2.pdf",
@@ -86,35 +56,6 @@
       "exp": "new",
       "ref": "P-114",
       "status": "available",
-      "xd": 1
-    },
-    {
-      "name": "JEANNETTE BARDEL MALAPIT",
-      "nat": "n3",
-      "file": "cvs/philippines/whatsapp-image-2026-11-02-at-44809-pm.pdf",
-      "photo": "/cvs/photos/lqth-shashh-2026-11-03-145854.png",
-      "job": "svc1",
-      "age": 52,
-      "rel": "o",
-      "st": "m",
-      "exp": "prev",
-      "ref": "P-115",
-      "status": "hidden",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Mary Lett Bobiles Baluyot",
-      "nat": "n3",
-      "file": "cvs/philippines/MARY LETT BOBILES BALUYOT (1).pdf",
-      "photo": "/cvs/photos/lqth-shashh-2026-11-14-140323.png",
-      "job": "svc1",
-      "age": 45,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "P-117",
-      "status": "hidden",
       "xd": 1
     },
     {
@@ -351,22 +292,6 @@
       "xe": 1
     },
     {
-      "name": "Asnaira Makabudtos",
-      "nat": "n3",
-      "file": "cvs/philippines/CV_ ASNAIRA MAKABUDTOS.pdf",
-      "photo": "/cvs/photos/philippines-cv-asnaira-makabudtos-b.jpg",
-      "job": "svc1",
-      "age": 40,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "P-136",
-      "status": "hidden",
-      "pp": "8ba4fc4eaa2d1017",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Cherryl Lladone",
       "nat": "n3",
       "file": "cvs/philippines/CV_ CHERRYL LLADONE.pdf",
@@ -397,21 +322,6 @@
       "pp": "73ce185cdea3c8d3",
       "xc": 1,
       "xe": 1
-    },
-    {
-      "name": "Raquel Custodio",
-      "nat": "n3",
-      "file": "cvs/philippines/CV_ RAQUEL CUSTODIO.pdf",
-      "photo": "/cvs/photos/philippines-cv-raquel-custodio-b.jpg",
-      "job": "svc1",
-      "age": 35,
-      "rel": "o",
-      "st": "m",
-      "exp": "new",
-      "ref": "P-140",
-      "status": "hidden",
-      "pp": "92adac95818ceb7b",
-      "xd": 1
     },
     {
       "name": "Ongie, Maria Eva",

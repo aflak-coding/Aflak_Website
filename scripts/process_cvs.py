@@ -30,6 +30,11 @@ FOLDERS = {"kenya": ("n1", "K"), "bangladesh": ("n2", "B"), "philippines": ("n3"
            "ethiopia": ("n4", "E"), "srilanka": ("n5", "S"), "uganda": ("n6", "U")}
 NAT_LETTER = {v[0]: v[1] for v in FOLDERS.values()}
 NAT_FILE = {v[0]: os.path.join(DATA_DIR, "cvs-%s.json" % k) for k, v in FOLDERS.items()}  # ملف لكل جنسية
+# أصحاب العقود (الحالة "تم التعاقد" = hidden) ليهم ملف منفصل لكل جنسية: data/contracts-<الدولة>.json
+# البوت بينقل أي سيرة حالتها "تم التعاقد" للملف ده، ولو حالتها اتغيرت لـ "متاحة" أو "محجوزة" بيرجّعها.
+# الموقع مش بيقرا ملفات العقود، فأصحاب العقود مش بيظهروا للزباين.
+CONTRACT_FILE = {v[0]: os.path.join(DATA_DIR, "contracts-%s.json" % k) for k, v in FOLDERS.items()}
+CONTRACT_STATUS = "hidden"
 
 
 def _read_list(path):
@@ -50,21 +55,40 @@ def load_all():
     data = _read_list(DATA)  # القديم أولًا (لو موجود)
     for nat, path in NAT_FILE.items():
         data.extend(_read_list(path))
-    return data
+    for nat, path in CONTRACT_FILE.items():
+        data.extend(_read_list(path))
+    # نفس السيرة لو موجودة في ملف السير وملف العقود مع بعض (تعديلين في نفس الوقت): نسيب نسخة واحدة
+    out, files = [], set()
+    for w in data:
+        f = norm(w.get("file"))
+        if f and f in files:
+            print("سيرة مكررة في ملفين (اتشالت النسخة التانية): %s - %s" % (w.get("ref"), w.get("name")))
+            continue
+        files.add(f)
+        out.append(w)
+    return out
+
+
+def _write_list(path, items):
+    text = json.dumps({"cvs": items}, ensure_ascii=False, indent=2) + "\n"
+    old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+    if old != text:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
 
 
 def save_all(data):
-    """يحفظ كل جنسية في ملفها (data/cvs-<الدولة>.json)، ويحذف الملف القديم الموحّد."""
+    """يحفظ كل جنسية في ملفها (data/cvs-<الدولة>.json) وأصحاب العقود في data/contracts-<الدولة>.json،
+    ويحذف الملف القديم الموحّد."""
     groups = {n: [] for n in NAT_FILE}
+    contracts = {n: [] for n in CONTRACT_FILE}
     for w in data:
-        groups.setdefault(w.get("nat"), []).append(w)
+        (contracts if w.get("status") == CONTRACT_STATUS else groups).setdefault(w.get("nat"), []).append(w)
     os.makedirs(DATA_DIR, exist_ok=True)
     for nat, path in NAT_FILE.items():
-        text = json.dumps({"cvs": groups.get(nat, [])}, ensure_ascii=False, indent=2) + "\n"
-        old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
-        if old != text:
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(text)
+        _write_list(path, groups.get(nat, []))
+    for nat, path in CONTRACT_FILE.items():
+        _write_list(path, contracts.get(nat, []))
     if os.path.exists(DATA):
         os.remove(DATA)
 
