@@ -2508,14 +2508,14 @@
       "file": "cvs/ethiopia/FATUMA  ENDRIS  WUSSEN.pdf",
       "photo": "/cvs/photos/ethiopia-fatuma-endris-wussen-b.jpg",
       "job": "svc1",
+      "age": 24,
       "rel": "m",
       "st": "s",
       "exp": "new",
       "ref": "E-265",
       "status": "available",
       "pp": "617393f091d5fe61",
-      "xd": 1,
-      "age": 24
+      "xd": 1
     },
     {
       "name": "Hawa Abebe Hussen",
@@ -2782,7 +2782,7 @@
       "st": "s",
       "exp": "new",
       "ref": "E-283",
-      "status": "available",
+      "status": "hidden",
       "pp": "be2bf5675a8d23fc",
       "xd": 1
     },
@@ -3958,6 +3958,7 @@
       "name": "Buzuayo Abi",
       "nat": "n4",
       "file": "cvs/ethiopia/BUZUAYO ABI CV YUSUF.pdf",
+      "photo": "/cvs/photos/ethiopia-buzuayo-abi-cv-yusuf-b.jpg",
       "job": "svc1",
       "age": 33,
       "rel": "o",
@@ -3965,8 +3966,7 @@
       "exp": "new",
       "ref": "E-362",
       "status": "available",
-      "xd": 1,
-      "photo": "/cvs/photos/ethiopia-buzuayo-abi-cv-yusuf-b.jpg"
+      "xd": 1
     },
     {
       "name": "Chaltu Kebede",
@@ -3986,6 +3986,7 @@
       "name": "Ebise Beyene",
       "nat": "n4",
       "file": "cvs/ethiopia/EBISE BEYENE CV RABIA.pdf",
+      "photo": "/cvs/photos/ethiopia-ebise-beyene-cv-rabia-b.jpg",
       "job": "svc1",
       "age": 25,
       "rel": "o",
@@ -3993,8 +3994,7 @@
       "exp": "new",
       "ref": "E-364",
       "status": "available",
-      "xd": 1,
-      "photo": "/cvs/photos/ethiopia-ebise-beyene-cv-rabia-b.jpg"
+      "xd": 1
     },
     {
       "name": "Ekram Seid",
@@ -4507,7 +4507,7 @@
       "st": "s",
       "exp": "prev",
       "ref": "E-399",
-      "status": "available",
+      "status": "hidden",
       "pp": "be7e1cce85100d72",
       "xc": 1,
       "xe": 1
