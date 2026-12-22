@@ -1,37 +1,6 @@
 {
   "cvs": [
     {
-      "name": "Aberash Ayele Girma",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ABERASH  AYELE  GIRMA.pdf",
-      "photo": "/cvs/photos/ethiopia-aberash-ayele-girma-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-101",
-      "status": "hidden",
-      "pp": "8db2f66058a93b0f",
-      "xd": 1
-    },
-    {
-      "name": "Ageritu Dadi Arido",
-      "nat": "n4",
-      "file": "cvs/ethiopia/AGERIT CV.pdf",
-      "photo": "/cvs/photos/ethiopia-agerit-cv-b.jpg",
-      "job": "svc1",
-      "age": 34,
-      "rel": "o",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-102",
-      "status": "hidden",
-      "pp": "9125ad4ae45a3441",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Alemnesh Asefa Negese",
       "nat": "n4",
       "file": "cvs/ethiopia/ALEMNESH  CV.pdf",
@@ -75,22 +44,6 @@
       "ref": "E-105",
       "status": "available",
       "pp": "059fc67964c8ae7a",
-      "xc": 1,
-      "xd": 1
-    },
-    {
-      "name": "Alfiya Jemal Hebo",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ALFIYA  JEMAL  HEBO.pdf",
-      "photo": "/cvs/photos/ethiopia-alfiya-jemal-hebo-b.jpg",
-      "job": "svc1",
-      "age": 24,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-106",
-      "status": "hidden",
-      "pp": "4b606f5269419020",
       "xc": 1,
       "xd": 1
     },
@@ -152,21 +105,6 @@
       "ref": "E-110",
       "status": "available",
       "pp": "76c21e01dba5be14",
-      "xd": 1
-    },
-    {
-      "name": "Asiya Sultan Abdo",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ASIYA  SULTAN  ABDO.pdf",
-      "photo": "/cvs/photos/ethiopia-asiya-sultan-abdo-b.jpg",
-      "job": "svc1",
-      "age": 26,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-111",
-      "status": "hidden",
-      "pp": "c0dd43e4c6872414",
       "xd": 1
     },
     {
@@ -445,22 +383,6 @@
       "xd": 1
     },
     {
-      "name": "Fatuma Abate Seid",
-      "nat": "n4",
-      "file": "cvs/ethiopia/FATUMA CV.pdf",
-      "photo": "/cvs/photos/ethiopia-fatuma-cv-b.jpg",
-      "job": "svc1",
-      "age": 26,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-130",
-      "status": "hidden",
-      "pp": "e69775fa95d5722c",
-      "xc": 1,
-      "xd": 1
-    },
-    {
       "name": "Firdos Edris Wako",
       "nat": "n4",
       "file": "cvs/ethiopia/FIRDOS  EDRIS  WAKO.pdf",
@@ -565,21 +487,6 @@
       "ref": "E-137",
       "status": "available",
       "pp": "8e13ad3de3f7d25a",
-      "xd": 1
-    },
-    {
-      "name": "Hawi Wendimu Bekele",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HAWI  WENDIMU  BEKELE.pdf",
-      "photo": "/cvs/photos/ethiopia-hawi-wendimu-bekele-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-138",
-      "status": "hidden",
-      "pp": "3c584c238641d70f",
       "xd": 1
     },
     {
@@ -889,21 +796,6 @@
       "xd": 1
     },
     {
-      "name": "Ruziya Mohammed Beriso",
-      "nat": "n4",
-      "file": "cvs/ethiopia/RUZIYA  MOHAMMED  BERISO.pdf",
-      "photo": "/cvs/photos/ethiopia-ruziya-mohammed-beriso-b.jpg",
-      "job": "svc1",
-      "age": 23,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-159",
-      "status": "hidden",
-      "pp": "1d282365f3b55076",
-      "xd": 1
-    },
-    {
       "name": "Sabria Jemal Erbo",
       "nat": "n4",
       "file": "cvs/ethiopia/SABRIA  JEMAL  ERBO.pdf",
@@ -1057,22 +949,6 @@
       "xd": 1
     },
     {
-      "name": "Semira Hamdela Shafi",
-      "nat": "n4",
-      "file": "cvs/ethiopia/SEMIRA CV.pdf",
-      "photo": "/cvs/photos/ethiopia-semira-cv-b.jpg",
-      "job": "svc1",
-      "age": 24,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-170",
-      "status": "hidden",
-      "pp": "8c3314da86d1de73",
-      "xc": 1,
-      "xd": 1
-    },
-    {
       "name": "Shibash Muhammed Ahmed",
       "nat": "n4",
       "file": "cvs/ethiopia/SHIBASH  MUHAMMED  AHMED.pdf",
@@ -1130,22 +1006,6 @@
       "ref": "E-174",
       "status": "available",
       "pp": "25fceee1e7beb601",
-      "xd": 1
-    },
-    {
-      "name": "Tadelech Getnet Geremew",
-      "nat": "n4",
-      "file": "cvs/ethiopia/TADELECH  GETNET  GEREMEW.pdf",
-      "photo": "/cvs/photos/ethiopia-tadelech-getnet-geremew-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-175",
-      "status": "hidden",
-      "pp": "8c16e893d7b47277",
-      "xc": 1,
       "xd": 1
     },
     {
@@ -1285,22 +1145,6 @@
       "xd": 1
     },
     {
-      "name": "Yerosan Abebe Assefa",
-      "nat": "n4",
-      "file": "cvs/ethiopia/YEROSANE CV.pdf",
-      "photo": "/cvs/photos/ethiopia-yerosane-cv-b.jpg",
-      "job": "svc1",
-      "age": 21,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-185",
-      "status": "hidden",
-      "pp": "2cc5762fe80160a1",
-      "xc": 1,
-      "xd": 1
-    },
-    {
       "name": "Yetemegn Yeshu Mekonen",
       "nat": "n4",
       "file": "cvs/ethiopia/YETEMEGN  YESHU  MEKONEN.pdf",
@@ -1392,21 +1236,6 @@
       "xd": 1
     },
     {
-      "name": "Zeyineba Endris Yimer",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ZEYINEBA  ENDRIS  YIMER.pdf",
-      "photo": "/cvs/photos/ethiopia-zeyineba-endris-yimer-b.jpg",
-      "job": "svc1",
-      "age": 24,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-192",
-      "status": "hidden",
-      "pp": "9d2c166a6c56950a",
-      "xd": 1
-    },
-    {
       "name": "Zeyneba Kebede Assen",
       "nat": "n4",
       "file": "cvs/ethiopia/ZEYNEBA  KEBEDE  ASSEN.pdf",
@@ -1434,22 +1263,6 @@
       "ref": "E-194",
       "status": "available",
       "pp": "1e28193b458110b4",
-      "xd": 1
-    },
-    {
-      "name": "Zeyneba Sebseb Amede",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ZEYNEBA CV.pdf",
-      "photo": "/cvs/photos/ethiopia-zeyneba-cv-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "m",
-      "st": "m",
-      "exp": "new",
-      "ref": "E-195",
-      "status": "hidden",
-      "pp": "4c249faa231b7b10",
-      "xc": 1,
       "xd": 1
     },
     {
@@ -1513,22 +1326,6 @@
       "status": "available",
       "pp": "786bb65f04347ddd",
       "xd": 1
-    },
-    {
-      "name": "Halimet Muhammed Adem",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HALIMET  MUHAMMED  ADEM.pdf",
-      "photo": "/cvs/photos/ethiopia-halimet-muhammed-adem-b.jpg",
-      "job": "svc1",
-      "age": 28,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-200",
-      "status": "hidden",
-      "pp": "3e64bc14539d5aee",
-      "xc": 1,
-      "xe": 1
     },
     {
       "name": "Kubra Mohammed Ahmed",
@@ -1728,39 +1525,6 @@
       "xd": 1
     },
     {
-      "name": "Hawa Asefa Ahmed",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HAWA  ASEFA  AHMED.pdf",
-      "photo": "/cvs/photos/ethiopia-hawa-asefa-ahmed-b.jpg",
-      "job": "svc1",
-      "age": 40,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "E-214",
-      "status": "hidden",
-      "pp": "319f3e0babadfda9",
-      "xc": 1,
-      "xd": 1,
-      "xe": 1
-    },
-    {
-      "name": "Hawa Yimam Abdela",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HAWA CV.pdf",
-      "photo": "/cvs/photos/ethiopia-hawa-cv-b.jpg",
-      "job": "svc1",
-      "age": 26,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "E-215",
-      "status": "hidden",
-      "pp": "09677fca9328e2c2",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Hikma Seid Ebrahim",
       "nat": "n4",
       "file": "cvs/ethiopia/HIKMA  SEID  EBRAHIM.pdf",
@@ -1821,23 +1585,6 @@
       "xd": 1
     },
     {
-      "name": "Medina Awol Jemal",
-      "nat": "n4",
-      "file": "cvs/ethiopia/MEDINA CV.pdf",
-      "photo": "/cvs/photos/ethiopia-medina-cv-b.jpg",
-      "job": "svc1",
-      "age": 40,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-220",
-      "status": "hidden",
-      "pp": "4bd488c223b9aecb",
-      "xc": 1,
-      "xd": 1,
-      "xe": 1
-    },
-    {
       "name": "Meka Ali Hussen",
       "nat": "n4",
       "file": "cvs/ethiopia/MEKA  ALI  HUSSEN.pdf",
@@ -1851,21 +1598,6 @@
       "status": "available",
       "pp": "39d56ea4e9bfdafa",
       "xc": 1,
-      "xd": 1
-    },
-    {
-      "name": "Meymuna Seid Ali",
-      "nat": "n4",
-      "file": "cvs/ethiopia/MEYMUNA  SEID  ALI.pdf",
-      "photo": "/cvs/photos/ethiopia-meymuna-seid-ali-b.jpg",
-      "job": "svc1",
-      "age": 23,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-222",
-      "status": "hidden",
-      "pp": "b1f7b34ac086ed40",
       "xd": 1
     },
     {
@@ -1883,23 +1615,6 @@
       "pp": "ca4468107c989e05",
       "xc": 1,
       "xd": 1
-    },
-    {
-      "name": "Munira Mehamed Halo",
-      "nat": "n4",
-      "file": "cvs/ethiopia/MUNIRA CV-1.pdf",
-      "photo": "/cvs/photos/ethiopia-munira-cv-1-b.jpg",
-      "job": "svc1",
-      "age": 27,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "E-224",
-      "status": "hidden",
-      "pp": "db79ff853dfc9ba0",
-      "xc": 1,
-      "xd": 1,
-      "xe": 1
     },
     {
       "name": "Rahmet Trshome Kebede",
@@ -2053,39 +1768,6 @@
       "xd": 1
     },
     {
-      "name": "Toyiba Mussa Mekonen",
-      "nat": "n4",
-      "file": "cvs/ethiopia/TOYBA MUSSA.pdf",
-      "photo": "/cvs/photos/ethiopia-toyba-mussa-b.jpg",
-      "job": "svc1",
-      "age": 40,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "E-236",
-      "status": "hidden",
-      "pp": "815eba4ed89be950",
-      "xc": 1,
-      "xd": 1,
-      "xe": 1
-    },
-    {
-      "name": "Wdiye Assenu Ali",
-      "nat": "n4",
-      "file": "cvs/ethiopia/WDIYE  ASSENU  ALI.pdf",
-      "photo": "/cvs/photos/ethiopia-wdiye-assenu-ali-b.jpg",
-      "job": "svc1",
-      "age": 37,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-237",
-      "status": "hidden",
-      "pp": "56e8eb974075724c",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Yadeni Etefa Oljira",
       "nat": "n4",
       "file": "cvs/ethiopia/YADENI  ETEFA  OLJIRA.pdf",
@@ -2144,119 +1826,6 @@
       "status": "available",
       "pp": "e4f7f7b447319445",
       "xd": 1
-    },
-    {
-      "name": "Belay Seyid Musa",
-      "nat": "n4",
-      "file": "cvs/ethiopia/BELAY CV.pdf",
-      "photo": "/cvs/photos/ethiopia-belay-cv-b.jpg",
-      "job": "svc1",
-      "age": 26,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-242",
-      "status": "hidden",
-      "pp": "f195b6d01ff8781e",
-      "xc": 1,
-      "xd": 1,
-      "xe": 1
-    },
-    {
-      "name": "Bereket Kassa Tegegn",
-      "nat": "n4",
-      "file": "cvs/ethiopia/BEREKET  KASSA  TEGEGN.pdf",
-      "photo": "/cvs/photos/ethiopia-bereket-kassa-tegegn-b.jpg",
-      "job": "svc1",
-      "age": 23,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-243",
-      "status": "hidden",
-      "pp": "fc65c5abb983bbd7",
-      "xd": 1
-    },
-    {
-      "name": "Hawa Yoyb Yimam",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HAWA CV EX.pdf",
-      "photo": "/cvs/photos/ethiopia-hawa-cv-ex-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-244",
-      "status": "hidden",
-      "pp": "f6d223854f64adda",
-      "xc": 1,
-      "xd": 1,
-      "xe": 1
-    },
-    {
-      "name": "Seada Seid Aragaw",
-      "nat": "n4",
-      "file": "cvs/ethiopia/SEADA CV EX.pdf",
-      "photo": "/cvs/photos/ethiopia-seada-cv-ex-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-245",
-      "status": "hidden",
-      "pp": "8499777e79f083e0",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Suada Abadura Abamalka",
-      "nat": "n4",
-      "file": "cvs/ethiopia/SUADA ABADURA ABAMILKI CV.pdf",
-      "photo": "/cvs/photos/lqth-shashh-2026-11-11-125811.png",
-      "job": "svc1",
-      "age": 27,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-246",
-      "status": "hidden",
-      "pp": "6931bd9ff927a703",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Zeytu Abdo Ahed",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ZEYTU CV EX.pdf",
-      "photo": "/cvs/photos/ethiopia-zeytu-cv-ex-b.jpg",
-      "job": "svc1",
-      "age": 30,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "E-247",
-      "status": "hidden",
-      "pp": "be15dc8f5c333b2a",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Alimet Siraj Muhammed",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ALIMET  SIRAJ  MUHAMMED.pdf",
-      "photo": "/cvs/photos/ethiopia-alimet-siraj-muhammed-b.jpg",
-      "job": "svc1",
-      "age": 28,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-248",
-      "status": "hidden",
-      "pp": "36a302967dffaf2a",
-      "xc": 1,
-      "xe": 1
     },
     {
       "name": "Ayal Kemal Muhammed",
@@ -2335,21 +1904,6 @@
       "xd": 1
     },
     {
-      "name": "Lubaba Mekonnen Wussen",
-      "nat": "n4",
-      "file": "cvs/ethiopia/LUBABA  MEKONNEN  WUSSEN.pdf",
-      "photo": "/cvs/photos/ethiopia-lubaba-mekonnen-wussen-b.jpg",
-      "job": "svc1",
-      "age": 27,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-254",
-      "status": "hidden",
-      "pp": "cd33cceac9ccea62",
-      "xd": 1
-    },
-    {
       "name": "Medina Mohammed Damte",
       "nat": "n4",
       "file": "cvs/ethiopia/MEDINA  MOHAMMED  DAMTE.pdf",
@@ -2412,21 +1966,6 @@
       "xd": 1
     },
     {
-      "name": "Seada Mohammed Seid",
-      "nat": "n4",
-      "file": "cvs/ethiopia/SEADA   MOHAMMED  SEID.pdf",
-      "photo": "/cvs/photos/ethiopia-seada-mohammed-seid-b.jpg",
-      "job": "svc1",
-      "age": 28,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-259",
-      "status": "hidden",
-      "pp": "f11f450453b73b40",
-      "xd": 1
-    },
-    {
       "name": "Semira Kebede Mola",
       "nat": "n4",
       "file": "cvs/ethiopia/SEMIRA  KEBEDE  MOLA.pdf",
@@ -2439,22 +1978,6 @@
       "ref": "E-260",
       "status": "available",
       "pp": "b56445879ce62a22",
-      "xd": 1
-    },
-    {
-      "name": "Shewit Hailesilassie Gebretsadik",
-      "nat": "n4",
-      "file": "cvs/ethiopia/SHEWIT HAILESILASSIE GEBRETSADIK.pdf",
-      "photo": "/cvs/photos/ethiopia-shewit-hailesilassie-gebretsadik-b.jpg",
-      "job": "svc1",
-      "age": 24,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-261",
-      "status": "hidden",
-      "pp": "d26465bc2ff26846",
-      "xc": 1,
       "xd": 1
     },
     {
@@ -2623,21 +2146,6 @@
       "xe": 1
     },
     {
-      "name": "Rahma Shiro",
-      "nat": "n4",
-      "file": "cvs/ethiopia/rahma-shiro.pdf",
-      "photo": "/cvs/photos/lqth-shashh-2026-11-21-161336.png",
-      "job": "svc1",
-      "age": 38,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-273",
-      "status": "hidden",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Zewde Akele",
       "nat": "n4",
       "file": "cvs/ethiopia/zewde-akele.pdf",
@@ -2772,21 +2280,6 @@
       "xd": 1
     },
     {
-      "name": "Beza Awraris Kelilew",
-      "nat": "n4",
-      "file": "cvs/ethiopia/BEZA  AWRARIS  KELILEW.pdf",
-      "photo": "/cvs/photos/ethiopia-beza-awraris-kelilew-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-283",
-      "status": "hidden",
-      "pp": "be2bf5675a8d23fc",
-      "xd": 1
-    },
-    {
       "name": "Birtukan Seid Ali",
       "nat": "n4",
       "file": "cvs/ethiopia/BIRTUKAN  SEID  ALI.pdf",
@@ -2814,21 +2307,6 @@
       "ref": "E-285",
       "status": "available",
       "pp": "c1bc72a914d34ed2",
-      "xd": 1
-    },
-    {
-      "name": "Fiker Dessie Alene",
-      "nat": "n4",
-      "file": "cvs/ethiopia/FIKER DESSIE  ALENE.pdf",
-      "photo": "/cvs/photos/ethiopia-fiker-dessie-alene-b.jpg",
-      "job": "svc1",
-      "age": 23,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-286",
-      "status": "hidden",
-      "pp": "22265de4ad9874df",
       "xd": 1
     },
     {
@@ -2874,21 +2352,6 @@
       "ref": "E-289",
       "status": "available",
       "pp": "e283c1b70f433483",
-      "xd": 1
-    },
-    {
-      "name": "Hawi Workina Firmosa",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HAWI  WORKINA FIRMOSA.pdf",
-      "photo": "/cvs/photos/ethiopia-hawi-workina-firmosa-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-290",
-      "status": "hidden",
-      "pp": "1176a174b3ef33db",
       "xd": 1
     },
     {
@@ -3176,49 +2639,6 @@
       "xd": 1
     },
     {
-      "name": "Mehefuza Seid",
-      "nat": "n4",
-      "file": "cvs/ethiopia/MEHEFUZA SEID.pdf",
-      "photo": "/cvs/photos/lqth-shashh-2026-11-26-121721.png",
-      "job": "svc1",
-      "age": 24,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "E-310",
-      "status": "hidden",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Misgane Garemu",
-      "nat": "n4",
-      "file": "cvs/ethiopia/MISGANE GAREMU.pdf",
-      "photo": "/cvs/photos/ethiopia-misgane-garemu-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "o",
-      "st": "m",
-      "exp": "new",
-      "ref": "E-311",
-      "status": "hidden",
-      "xd": 1
-    },
-    {
-      "name": "Temir Yimer",
-      "nat": "n4",
-      "file": "cvs/ethiopia/TEMIR YIMER.pdf",
-      "job": "svc1",
-      "age": 39,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "E-312",
-      "status": "hidden",
-      "xc": 1,
-      "xe": 1
-    },
-    {
       "name": "Yegle Tadesse",
       "nat": "n4",
       "file": "cvs/ethiopia/YEGLE TADESSE.pdf",
@@ -3230,21 +2650,6 @@
       "exp": "prev",
       "ref": "E-313",
       "status": "available",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Zekira Kedir",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ZEKIRA KEDIR.pdf",
-      "photo": "/cvs/photos/ethiopia-zekira-kedir-b.jpg",
-      "job": "svc1",
-      "age": 40,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-314",
-      "status": "hidden",
       "xc": 1,
       "xe": 1
     },
@@ -3489,21 +2894,6 @@
       "xd": 1
     },
     {
-      "name": "Workabeba Kindu Altaseb",
-      "nat": "n4",
-      "file": "cvs/ethiopia/WORKABEBA  KINDU  ALTASEB.pdf",
-      "photo": "/cvs/photos/ethiopia-workabeba-kindu-altaseb-b.jpg",
-      "job": "svc1",
-      "age": 36,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-331",
-      "status": "hidden",
-      "pp": "f7ebeb650e91d9dd",
-      "xd": 1
-    },
-    {
       "name": "Zeyneba Ali Mohammed",
       "nat": "n4",
       "file": "cvs/ethiopia/ZEYNEBA  ALI  MOHAMMED.pdf",
@@ -3697,21 +3087,6 @@
       "ref": "E-344",
       "status": "available",
       "pp": "0d66dd4d3b8042c9",
-      "xd": 1
-    },
-    {
-      "name": "Firdos Ahmed Hussen",
-      "nat": "n4",
-      "file": "cvs/ethiopia/FIRDOS  AHMED  HUSSEN.pdf",
-      "photo": "/cvs/photos/ethiopia-firdos-ahmed-hussen-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-345",
-      "status": "hidden",
-      "pp": "1095ed22ca6891a7",
       "xd": 1
     },
     {
@@ -4011,20 +3386,6 @@
       "xd": 1
     },
     {
-      "name": "Erahmet Eshetu",
-      "nat": "n4",
-      "file": "cvs/ethiopia/ERAHMET ESHETU CV MOHAMMED.pdf",
-      "photo": "/cvs/photos/ethiopia-erahmet-eshetu-cv-mohammed-b.jpg",
-      "job": "svc1",
-      "age": 29,
-      "rel": "m",
-      "st": "m",
-      "exp": "new",
-      "ref": "E-366",
-      "status": "hidden",
-      "xd": 1
-    },
-    {
       "name": "Fetehya Hussein",
       "nat": "n4",
       "file": "cvs/ethiopia/FETEHYA HUSSEIN CV MOHAMMED.pdf",
@@ -4181,21 +3542,6 @@
       "xd": 1
     },
     {
-      "name": "Amberiya Mensur Sheycho",
-      "nat": "n4",
-      "file": "cvs/ethiopia/AMBERIYA  MENSUR  SHEYCHO.pdf",
-      "photo": "/cvs/photos/ethiopia-amberiya-mensur-sheycho-b.jpg",
-      "job": "svc1",
-      "age": 29,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-378",
-      "status": "hidden",
-      "pp": "f8345ca4d2210ad2",
-      "xd": 1
-    },
-    {
       "name": "Bizunesh Tadesse Biru",
       "nat": "n4",
       "file": "cvs/ethiopia/BIZUNESH  TADESSE  BIRU.pdf",
@@ -4331,21 +3677,6 @@
       "xd": 1
     },
     {
-      "name": "Seada Ahmed Abi",
-      "nat": "n4",
-      "file": "cvs/ethiopia/SEADA  AHMED  ABI.pdf",
-      "photo": "/cvs/photos/ethiopia-seada-ahmed-abi-b.jpg",
-      "job": "svc1",
-      "age": 22,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-388",
-      "status": "hidden",
-      "pp": "e25357ffc4883eb6",
-      "xd": 1
-    },
-    {
       "name": "Tiruwerk Jeberu Sete",
       "nat": "n4",
       "file": "cvs/ethiopia/TIRUWERK  JEBERU  SETE.pdf",
@@ -4467,21 +3798,6 @@
       "xd": 1
     },
     {
-      "name": "Derartu Adamu Teshome",
-      "nat": "n4",
-      "file": "cvs/ethiopia/DERARTU ADAMU TESHOME CHRIS.pdf",
-      "photo": "/cvs/photos/ethiopia-derartu-adamu-teshome-chris-b.jpg",
-      "job": "svc1",
-      "age": 26,
-      "rel": "o",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-397",
-      "status": "hidden",
-      "pp": "3e991bc00652cc2a",
-      "xd": 1
-    },
-    {
       "name": "Tigist Adamu Teshoma",
       "nat": "n4",
       "file": "cvs/ethiopia/TIGIST ADAMU TESHOMA CHRIS.pdf",
@@ -4495,22 +3811,6 @@
       "status": "available",
       "pp": "9e39939a4bbd5952",
       "xd": 1
-    },
-    {
-      "name": "Haymanot Gizat Desta",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HAYMANOT  GIZAT  DESTA.pdf",
-      "photo": "/cvs/photos/ethiopia-haymanot-gizat-desta-b.jpg",
-      "job": "svc1",
-      "age": 25,
-      "rel": "o",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-399",
-      "status": "hidden",
-      "pp": "be7e1cce85100d72",
-      "xc": 1,
-      "xe": 1
     },
     {
       "name": "Kalkidan Awoke Chekole",

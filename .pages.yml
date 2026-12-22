@@ -2,6 +2,7 @@
 #
 # الطريقة الأساسية: ارفع ملف الـ PDF من قسم "رفع سيرة ذاتية - <الدولة>" في القائمة الجانبية.
 # بعد دقيقة أو اثنتين تُضاف السيرة تلقائيًا إلى الموقع (الاسم من اسم الملف، والجنسية من القسم).
+# قسم "أصحاب العقود" (آخر القائمة): السير اللي حالتها "تم التعاقد"، البوت بينقلها هناك لوحده.
 # قسم "السير الذاتية" اختياري: لتعديل بيانات سيرة (العمر، الخبرة، ...) أو تغيير صورتها.
 media:
   - name: pdf_kenya
@@ -684,3 +685,646 @@ content:
             label: "فحص الخبرة (3) (تلقائي)"
             type: number
             hidden: true
+
+  # أصحاب العقود: البوت بينقل هنا تلقائيًا أي سيرة حالتها "تم التعاقد" (مخفية من الموقع).
+  # لإرجاع سيرة للموقع: افتحها هنا وغيّر الحالة لـ "متاحة" ثم Save، والبوت يرجّعها في دقيقة أو اتنين.
+  - name: contracts
+    label: "أصحاب العقود"
+    type: group
+    items:
+      - name: contracts_kenya
+        label: "أصحاب العقود - كينيا"
+        type: file
+        path: data/contracts-kenya.json
+        format: json
+        operations:
+          delete: false
+        fields:
+          - name: cvs
+            label: "أصحاب العقود - كينيا"
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{ref} - {name} · {status}"
+            fields:
+              - name: name
+                label: "الاسم (بالإنجليزي)"
+                type: string
+                required: true
+              - name: nat
+                label: "الجنسية"
+                type: select
+                required: true
+                options:
+                  values:
+                    - { name: n1, label: "كينيا" }
+                    - { name: n2, label: "بنغلاديش" }
+                    - { name: n3, label: "الفلبين" }
+                    - { name: n4, label: "إثيوبيا" }
+                    - { name: n5, label: "سريلانكا" }
+                    - { name: n6, label: "أوغندا" }
+              - name: file
+                label: "مسار ملف الـ PDF (لا تغيّره)"
+                type: string
+                required: true
+              - name: photo
+                label: "صورة العاملة (يمكن استبدالها)"
+                type: image
+                options:
+                  media: photos
+              - name: job
+                label: "المهنة"
+                type: select
+                options:
+                  values:
+                    - { name: svc1, label: "عاملة منزلية" }
+                    - { name: svc2, label: "سائق شخصي" }
+                    - { name: svc3, label: "طباخ / طباخة" }
+                    - { name: svc4, label: "ممرضة منزلية" }
+                    - { name: svc5, label: "مساعدة شخصية" }
+                    - { name: svc7, label: "خياطة" }
+              - name: age
+                label: "العمر"
+                type: number
+                options:
+                  min: 18
+                  max: 60
+              - name: rel
+                label: "الديانة"
+                type: select
+                options:
+                  values:
+                    - { name: m, label: "مسلم" }
+                    - { name: o, label: "غير مسلم" }
+              - name: st
+                label: "الحالة الاجتماعية"
+                type: select
+                options:
+                  values:
+                    - { name: s, label: "غير متزوج" }
+                    - { name: m, label: "متزوج" }
+              - name: exp
+                label: "الخبرة"
+                type: select
+                options:
+                  values:
+                    - { name: new, label: "قادم جديد" }
+                    - { name: prev, label: "خبرة سابقة" }
+              - name: ref
+                label: "الرقم المرجعي"
+                type: string
+              - name: status
+                label: "الحالة (اختار متاحة عشان ترجع للموقع)"
+                type: select
+                options:
+                  values:
+                    - { name: available, label: "متاحة" }
+                    - { name: reserved, label: "محجوزة" }
+                    - { name: hidden, label: "تم التعاقد (مخفية من الموقع)" }
+              - name: pp
+                label: "بصمة الجواز (تلقائي، لا تعدّل)"
+                type: string
+                hidden: true
+              - name: xc
+                label: "فحص الخبرة (تلقائي)"
+                type: number
+                hidden: true
+              - name: xd
+                label: "فحص الخبرة (2) (تلقائي)"
+                type: number
+                hidden: true
+              - name: xe
+                label: "فحص الخبرة (3) (تلقائي)"
+                type: number
+                hidden: true
+      - name: contracts_bangladesh
+        label: "أصحاب العقود - بنغلاديش"
+        type: file
+        path: data/contracts-bangladesh.json
+        format: json
+        operations:
+          delete: false
+        fields:
+          - name: cvs
+            label: "أصحاب العقود - بنغلاديش"
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{ref} - {name} · {status}"
+            fields:
+              - name: name
+                label: "الاسم (بالإنجليزي)"
+                type: string
+                required: true
+              - name: nat
+                label: "الجنسية"
+                type: select
+                required: true
+                options:
+                  values:
+                    - { name: n1, label: "كينيا" }
+                    - { name: n2, label: "بنغلاديش" }
+                    - { name: n3, label: "الفلبين" }
+                    - { name: n4, label: "إثيوبيا" }
+                    - { name: n5, label: "سريلانكا" }
+                    - { name: n6, label: "أوغندا" }
+              - name: file
+                label: "مسار ملف الـ PDF (لا تغيّره)"
+                type: string
+                required: true
+              - name: photo
+                label: "صورة العاملة (يمكن استبدالها)"
+                type: image
+                options:
+                  media: photos
+              - name: job
+                label: "المهنة"
+                type: select
+                options:
+                  values:
+                    - { name: svc1, label: "عاملة منزلية" }
+                    - { name: svc2, label: "سائق شخصي" }
+                    - { name: svc3, label: "طباخ / طباخة" }
+                    - { name: svc4, label: "ممرضة منزلية" }
+                    - { name: svc5, label: "مساعدة شخصية" }
+                    - { name: svc7, label: "خياطة" }
+              - name: age
+                label: "العمر"
+                type: number
+                options:
+                  min: 18
+                  max: 60
+              - name: rel
+                label: "الديانة"
+                type: select
+                options:
+                  values:
+                    - { name: m, label: "مسلم" }
+                    - { name: o, label: "غير مسلم" }
+              - name: st
+                label: "الحالة الاجتماعية"
+                type: select
+                options:
+                  values:
+                    - { name: s, label: "غير متزوج" }
+                    - { name: m, label: "متزوج" }
+              - name: exp
+                label: "الخبرة"
+                type: select
+                options:
+                  values:
+                    - { name: new, label: "قادم جديد" }
+                    - { name: prev, label: "خبرة سابقة" }
+              - name: ref
+                label: "الرقم المرجعي"
+                type: string
+              - name: status
+                label: "الحالة (اختار متاحة عشان ترجع للموقع)"
+                type: select
+                options:
+                  values:
+                    - { name: available, label: "متاحة" }
+                    - { name: reserved, label: "محجوزة" }
+                    - { name: hidden, label: "تم التعاقد (مخفية من الموقع)" }
+              - name: pp
+                label: "بصمة الجواز (تلقائي، لا تعدّل)"
+                type: string
+                hidden: true
+              - name: xc
+                label: "فحص الخبرة (تلقائي)"
+                type: number
+                hidden: true
+              - name: xd
+                label: "فحص الخبرة (2) (تلقائي)"
+                type: number
+                hidden: true
+              - name: xe
+                label: "فحص الخبرة (3) (تلقائي)"
+                type: number
+                hidden: true
+      - name: contracts_philippines
+        label: "أصحاب العقود - الفلبين"
+        type: file
+        path: data/contracts-philippines.json
+        format: json
+        operations:
+          delete: false
+        fields:
+          - name: cvs
+            label: "أصحاب العقود - الفلبين"
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{ref} - {name} · {status}"
+            fields:
+              - name: name
+                label: "الاسم (بالإنجليزي)"
+                type: string
+                required: true
+              - name: nat
+                label: "الجنسية"
+                type: select
+                required: true
+                options:
+                  values:
+                    - { name: n1, label: "كينيا" }
+                    - { name: n2, label: "بنغلاديش" }
+                    - { name: n3, label: "الفلبين" }
+                    - { name: n4, label: "إثيوبيا" }
+                    - { name: n5, label: "سريلانكا" }
+                    - { name: n6, label: "أوغندا" }
+              - name: file
+                label: "مسار ملف الـ PDF (لا تغيّره)"
+                type: string
+                required: true
+              - name: photo
+                label: "صورة العاملة (يمكن استبدالها)"
+                type: image
+                options:
+                  media: photos
+              - name: job
+                label: "المهنة"
+                type: select
+                options:
+                  values:
+                    - { name: svc1, label: "عاملة منزلية" }
+                    - { name: svc2, label: "سائق شخصي" }
+                    - { name: svc3, label: "طباخ / طباخة" }
+                    - { name: svc4, label: "ممرضة منزلية" }
+                    - { name: svc5, label: "مساعدة شخصية" }
+                    - { name: svc7, label: "خياطة" }
+              - name: age
+                label: "العمر"
+                type: number
+                options:
+                  min: 18
+                  max: 60
+              - name: rel
+                label: "الديانة"
+                type: select
+                options:
+                  values:
+                    - { name: m, label: "مسلم" }
+                    - { name: o, label: "غير مسلم" }
+              - name: st
+                label: "الحالة الاجتماعية"
+                type: select
+                options:
+                  values:
+                    - { name: s, label: "غير متزوج" }
+                    - { name: m, label: "متزوج" }
+              - name: exp
+                label: "الخبرة"
+                type: select
+                options:
+                  values:
+                    - { name: new, label: "قادم جديد" }
+                    - { name: prev, label: "خبرة سابقة" }
+              - name: ref
+                label: "الرقم المرجعي"
+                type: string
+              - name: status
+                label: "الحالة (اختار متاحة عشان ترجع للموقع)"
+                type: select
+                options:
+                  values:
+                    - { name: available, label: "متاحة" }
+                    - { name: reserved, label: "محجوزة" }
+                    - { name: hidden, label: "تم التعاقد (مخفية من الموقع)" }
+              - name: pp
+                label: "بصمة الجواز (تلقائي، لا تعدّل)"
+                type: string
+                hidden: true
+              - name: xc
+                label: "فحص الخبرة (تلقائي)"
+                type: number
+                hidden: true
+              - name: xd
+                label: "فحص الخبرة (2) (تلقائي)"
+                type: number
+                hidden: true
+              - name: xe
+                label: "فحص الخبرة (3) (تلقائي)"
+                type: number
+                hidden: true
+      - name: contracts_ethiopia
+        label: "أصحاب العقود - إثيوبيا"
+        type: file
+        path: data/contracts-ethiopia.json
+        format: json
+        operations:
+          delete: false
+        fields:
+          - name: cvs
+            label: "أصحاب العقود - إثيوبيا"
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{ref} - {name} · {status}"
+            fields:
+              - name: name
+                label: "الاسم (بالإنجليزي)"
+                type: string
+                required: true
+              - name: nat
+                label: "الجنسية"
+                type: select
+                required: true
+                options:
+                  values:
+                    - { name: n1, label: "كينيا" }
+                    - { name: n2, label: "بنغلاديش" }
+                    - { name: n3, label: "الفلبين" }
+                    - { name: n4, label: "إثيوبيا" }
+                    - { name: n5, label: "سريلانكا" }
+                    - { name: n6, label: "أوغندا" }
+              - name: file
+                label: "مسار ملف الـ PDF (لا تغيّره)"
+                type: string
+                required: true
+              - name: photo
+                label: "صورة العاملة (يمكن استبدالها)"
+                type: image
+                options:
+                  media: photos
+              - name: job
+                label: "المهنة"
+                type: select
+                options:
+                  values:
+                    - { name: svc1, label: "عاملة منزلية" }
+                    - { name: svc2, label: "سائق شخصي" }
+                    - { name: svc3, label: "طباخ / طباخة" }
+                    - { name: svc4, label: "ممرضة منزلية" }
+                    - { name: svc5, label: "مساعدة شخصية" }
+                    - { name: svc7, label: "خياطة" }
+              - name: age
+                label: "العمر"
+                type: number
+                options:
+                  min: 18
+                  max: 60
+              - name: rel
+                label: "الديانة"
+                type: select
+                options:
+                  values:
+                    - { name: m, label: "مسلم" }
+                    - { name: o, label: "غير مسلم" }
+              - name: st
+                label: "الحالة الاجتماعية"
+                type: select
+                options:
+                  values:
+                    - { name: s, label: "غير متزوج" }
+                    - { name: m, label: "متزوج" }
+              - name: exp
+                label: "الخبرة"
+                type: select
+                options:
+                  values:
+                    - { name: new, label: "قادم جديد" }
+                    - { name: prev, label: "خبرة سابقة" }
+              - name: ref
+                label: "الرقم المرجعي"
+                type: string
+              - name: status
+                label: "الحالة (اختار متاحة عشان ترجع للموقع)"
+                type: select
+                options:
+                  values:
+                    - { name: available, label: "متاحة" }
+                    - { name: reserved, label: "محجوزة" }
+                    - { name: hidden, label: "تم التعاقد (مخفية من الموقع)" }
+              - name: pp
+                label: "بصمة الجواز (تلقائي، لا تعدّل)"
+                type: string
+                hidden: true
+              - name: xc
+                label: "فحص الخبرة (تلقائي)"
+                type: number
+                hidden: true
+              - name: xd
+                label: "فحص الخبرة (2) (تلقائي)"
+                type: number
+                hidden: true
+              - name: xe
+                label: "فحص الخبرة (3) (تلقائي)"
+                type: number
+                hidden: true
+      - name: contracts_srilanka
+        label: "أصحاب العقود - سريلانكا"
+        type: file
+        path: data/contracts-srilanka.json
+        format: json
+        operations:
+          delete: false
+        fields:
+          - name: cvs
+            label: "أصحاب العقود - سريلانكا"
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{ref} - {name} · {status}"
+            fields:
+              - name: name
+                label: "الاسم (بالإنجليزي)"
+                type: string
+                required: true
+              - name: nat
+                label: "الجنسية"
+                type: select
+                required: true
+                options:
+                  values:
+                    - { name: n1, label: "كينيا" }
+                    - { name: n2, label: "بنغلاديش" }
+                    - { name: n3, label: "الفلبين" }
+                    - { name: n4, label: "إثيوبيا" }
+                    - { name: n5, label: "سريلانكا" }
+                    - { name: n6, label: "أوغندا" }
+              - name: file
+                label: "مسار ملف الـ PDF (لا تغيّره)"
+                type: string
+                required: true
+              - name: photo
+                label: "صورة العاملة (يمكن استبدالها)"
+                type: image
+                options:
+                  media: photos
+              - name: job
+                label: "المهنة"
+                type: select
+                options:
+                  values:
+                    - { name: svc1, label: "عاملة منزلية" }
+                    - { name: svc2, label: "سائق شخصي" }
+                    - { name: svc3, label: "طباخ / طباخة" }
+                    - { name: svc4, label: "ممرضة منزلية" }
+                    - { name: svc5, label: "مساعدة شخصية" }
+                    - { name: svc7, label: "خياطة" }
+              - name: age
+                label: "العمر"
+                type: number
+                options:
+                  min: 18
+                  max: 60
+              - name: rel
+                label: "الديانة"
+                type: select
+                options:
+                  values:
+                    - { name: m, label: "مسلم" }
+                    - { name: o, label: "غير مسلم" }
+              - name: st
+                label: "الحالة الاجتماعية"
+                type: select
+                options:
+                  values:
+                    - { name: s, label: "غير متزوج" }
+                    - { name: m, label: "متزوج" }
+              - name: exp
+                label: "الخبرة"
+                type: select
+                options:
+                  values:
+                    - { name: new, label: "قادم جديد" }
+                    - { name: prev, label: "خبرة سابقة" }
+              - name: ref
+                label: "الرقم المرجعي"
+                type: string
+              - name: status
+                label: "الحالة (اختار متاحة عشان ترجع للموقع)"
+                type: select
+                options:
+                  values:
+                    - { name: available, label: "متاحة" }
+                    - { name: reserved, label: "محجوزة" }
+                    - { name: hidden, label: "تم التعاقد (مخفية من الموقع)" }
+              - name: pp
+                label: "بصمة الجواز (تلقائي، لا تعدّل)"
+                type: string
+                hidden: true
+              - name: xc
+                label: "فحص الخبرة (تلقائي)"
+                type: number
+                hidden: true
+              - name: xd
+                label: "فحص الخبرة (2) (تلقائي)"
+                type: number
+                hidden: true
+              - name: xe
+                label: "فحص الخبرة (3) (تلقائي)"
+                type: number
+                hidden: true
+      - name: contracts_uganda
+        label: "أصحاب العقود - أوغندا"
+        type: file
+        path: data/contracts-uganda.json
+        format: json
+        operations:
+          delete: false
+        fields:
+          - name: cvs
+            label: "أصحاب العقود - أوغندا"
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{ref} - {name} · {status}"
+            fields:
+              - name: name
+                label: "الاسم (بالإنجليزي)"
+                type: string
+                required: true
+              - name: nat
+                label: "الجنسية"
+                type: select
+                required: true
+                options:
+                  values:
+                    - { name: n1, label: "كينيا" }
+                    - { name: n2, label: "بنغلاديش" }
+                    - { name: n3, label: "الفلبين" }
+                    - { name: n4, label: "إثيوبيا" }
+                    - { name: n5, label: "سريلانكا" }
+                    - { name: n6, label: "أوغندا" }
+              - name: file
+                label: "مسار ملف الـ PDF (لا تغيّره)"
+                type: string
+                required: true
+              - name: photo
+                label: "صورة العاملة (يمكن استبدالها)"
+                type: image
+                options:
+                  media: photos
+              - name: job
+                label: "المهنة"
+                type: select
+                options:
+                  values:
+                    - { name: svc1, label: "عاملة منزلية" }
+                    - { name: svc2, label: "سائق شخصي" }
+                    - { name: svc3, label: "طباخ / طباخة" }
+                    - { name: svc4, label: "ممرضة منزلية" }
+                    - { name: svc5, label: "مساعدة شخصية" }
+                    - { name: svc7, label: "خياطة" }
+              - name: age
+                label: "العمر"
+                type: number
+                options:
+                  min: 18
+                  max: 60
+              - name: rel
+                label: "الديانة"
+                type: select
+                options:
+                  values:
+                    - { name: m, label: "مسلم" }
+                    - { name: o, label: "غير مسلم" }
+              - name: st
+                label: "الحالة الاجتماعية"
+                type: select
+                options:
+                  values:
+                    - { name: s, label: "غير متزوج" }
+                    - { name: m, label: "متزوج" }
+              - name: exp
+                label: "الخبرة"
+                type: select
+                options:
+                  values:
+                    - { name: new, label: "قادم جديد" }
+                    - { name: prev, label: "خبرة سابقة" }
+              - name: ref
+                label: "الرقم المرجعي"
+                type: string
+              - name: status
+                label: "الحالة (اختار متاحة عشان ترجع للموقع)"
+                type: select
+                options:
+                  values:
+                    - { name: available, label: "متاحة" }
+                    - { name: reserved, label: "محجوزة" }
+                    - { name: hidden, label: "تم التعاقد (مخفية من الموقع)" }
+              - name: pp
+                label: "بصمة الجواز (تلقائي، لا تعدّل)"
+                type: string
+                hidden: true
+              - name: xc
+                label: "فحص الخبرة (تلقائي)"
+                type: number
+                hidden: true
+              - name: xd
+                label: "فحص الخبرة (2) (تلقائي)"
+                type: number
+                hidden: true
+              - name: xe
+                label: "فحص الخبرة (3) (تلقائي)"
+                type: number
+                hidden: true
