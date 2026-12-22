@@ -382,7 +382,8 @@
       "exp": "new",
       "ref": "P-144",
       "status": "available",
-      "pp": "d7b4ed219f8cb3e6"
+      "pp": "d7b4ed219f8cb3e6",
+      "xd": 1
     },
     {
       "name": "Arlene Sacal Empron",
@@ -396,7 +397,9 @@
       "exp": "prev",
       "ref": "P-145",
       "status": "available",
-      "pp": "9b6c8d4c7312392d"
+      "pp": "9b6c8d4c7312392d",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Maricris Partoriza Seludo",
@@ -410,7 +413,9 @@
       "exp": "prev",
       "ref": "P-146",
       "status": "available",
-      "pp": "8c7b7a1cfc55d9e5"
+      "pp": "8c7b7a1cfc55d9e5",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Margie Magangcong Martirez",
@@ -424,7 +429,8 @@
       "exp": "new",
       "ref": "P-147",
       "status": "available",
-      "pp": "4a2bf4c3b856c983"
+      "pp": "4a2bf4c3b856c983",
+      "xd": 1
     },
     {
       "name": "Marilyn Grate Layugan",
@@ -437,7 +443,9 @@
       "st": "m",
       "exp": "prev",
       "ref": "P-148",
-      "status": "available"
+      "status": "available",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Ruina Halim Sali",
@@ -451,7 +459,9 @@
       "exp": "prev",
       "ref": "P-149",
       "status": "available",
-      "pp": "522c073afd6ddc0c"
+      "pp": "522c073afd6ddc0c",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
