@@ -62,7 +62,7 @@ Test the page at desktop width AND phone width (390px): hero fills the screen, n
 `CNAME`, `robots.txt`, `sitemap.xml` (generated), Google Search Console / Analytics tags, `.github/workflows/*`, the domain settings.
 
 ## Mobile intro
-Inline `<script>`/`<style>` in `index.html` `<head>` + `.intro-splash` right after `<body>`. Phones only (≤700px), once per browser session (`sessionStorage.aflakIntro`), skipped for reduced motion and deep links (`?nat=`, `?svc=`, `#...`), tap to skip. Order: logo → hero image → text (~3.9s).
+Inline `<script>`/`<style>` in `index.html` `<head>` + `.intro-splash` right after `<body>`. Phones only (≤700px), once per browser session (`sessionStorage.aflakIntro`), skipped for reduced motion and deep links (`?nat=`, `?svc=`, `#...`), tap to skip. Order: logo appears centered → at ~1.3s it glides (Web Animations, FLIP) to the hero `.logo-card` spot while the splash fades and the hero image comes in → `intro-go` class shows the real logo + shine → text (~3.2s). CSS fallback hides the splash at 4s if JS fails.
 
 ## Open items
 Uganda still hidden · "كيف تتم الخدمة؟" content not written · service sub-pages' own WhatsApp buttons unchanged · optional: hide the share bar.
