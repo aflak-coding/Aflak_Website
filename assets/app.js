@@ -150,7 +150,7 @@
     }).catch(function(){return [];});
   }
   function loadCVJson(){
-    var urls=CV_FILES.map(function(k){return "data/cvs-"+k+".json";}); urls.push("data/cvs.json");
+    var urls=CV_FILES.map(function(k){return "data/cvs-"+k+".json";});
     // تاريخ إضافة كل سيرة، علشان الأحدث يظهر الأول
     var dates=fetch("data/cv-dates.json?v="+Date.now()).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});
     return Promise.all(urls.map(fetchList).concat([dates])).then(function(parts){
