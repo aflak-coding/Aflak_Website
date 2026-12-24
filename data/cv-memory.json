@@ -54,11 +54,6 @@
    "ref": "E-297",
    "pp": "a1f9815c8e6e1c96"
   },
-  "085a8d04208dec0c3c4db488482956c08cec01ebb6da122425c11ce887dddc69": {
-   "file": "cvs/bangladesh/A05964141 A-1036.pdf",
-   "name": "Aklima",
-   "ref": "B-137"
-  },
   "08d544e719c7921e6125b3d1400b6888706bc48eadc57cc59b9175185b1b1685": {
    "file": "cvs/ethiopia/ERUKIYA AHMED  SEID.pdf",
    "name": "Erukiya Ahmed Seid",
@@ -2630,6 +2625,12 @@
    "ref": "E-406",
    "pp": "23ac67117ed9a22b",
    "deleted": "2026-12-21"
+  },
+  "085a8d04208dec0c3c4db488482956c08cec01ebb6da122425c11ce887dddc69": {
+   "file": "cvs/bangladesh/A05964141 A-1036.pdf",
+   "name": "Aklima",
+   "ref": "B-137",
+   "deleted": "2026-12-24"
   },
   "1385e777f78d46e63f1cf28f18dfc05034bdf9d73ec2fc7e133e8e9e79b8fcdd": {
    "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm.pdf",
