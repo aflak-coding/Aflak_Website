@@ -1673,11 +1673,6 @@
    "ref": "E-280",
    "pp": "d01da39fe5b6a3aa"
   },
-  "a255e241e08ff964c7e64ba2aaad99651960d791143a85e885c735db7f30315e": {
-   "file": "cvs/bangladesh/1445.pdf",
-   "name": "Lipy Akter",
-   "ref": "B-111"
-  },
   "a2665526f31814eeba9a28282a595f19535c62dfaea5e8672b849ea6167b4490": {
    "file": "cvs/ethiopia/MEBRIHIT GEBREHIWET         GEBREMESKEL.pdf",
    "name": "Mebrihit Gebrehiwet Gebremeskel",
@@ -2659,6 +2654,12 @@
    "name": "EMELY MALLARI MENDI",
    "ref": "P-107",
    "deleted": "2026-12-13"
+  },
+  "a255e241e08ff964c7e64ba2aaad99651960d791143a85e885c735db7f30315e": {
+   "file": "cvs/bangladesh/1445.pdf",
+   "name": "Lipy Akter",
+   "ref": "B-111",
+   "deleted": "2026-12-24"
   },
   "ded7acea78222279082ba61030540d062c6a2c2f0dd15ceb6852119d49f115f8": {
    "file": "cvs/philippines/GLORIA SARMIENTO PALAPAL.pdf",
