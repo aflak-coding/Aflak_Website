@@ -377,6 +377,21 @@
       "xe": 1
     },
     {
+      "name": "Shima Akter",
+      "nat": "n2",
+      "file": "cvs/bangladesh/1368.pdf",
+      "photo": "/cvs/photos/bangladesh-1368-b.jpg",
+      "job": "svc1",
+      "age": 38,
+      "rel": "m",
+      "st": "m",
+      "exp": "prev",
+      "ref": "B-117",
+      "status": "hidden",
+      "xc": 1,
+      "xe": 1
+    },
+    {
       "name": "Mst Bith Akter",
       "nat": "n2",
       "file": "cvs/bangladesh/1287.pdf",
@@ -674,21 +689,6 @@
       "st": "m",
       "exp": "prev",
       "ref": "S-966",
-      "status": "available",
-      "xc": 1,
-      "xe": 1
-    },
-    {
-      "name": "Aklima",
-      "nat": "n2",
-      "file": "cvs/bangladesh/A05964141 A-1036.pdf",
-      "photo": "/cvs/photos/bangladesh-a05964141-a-1036-b.jpg",
-      "job": "svc1",
-      "age": 41,
-      "rel": "m",
-      "st": "m",
-      "exp": "prev",
-      "ref": "B-137",
       "status": "available",
       "xc": 1,
       "xe": 1
