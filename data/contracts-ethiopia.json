@@ -1,6 +1,21 @@
 {
   "cvs": [
     {
+      "name": "Birtukan Asalf Tsegawu",
+      "nat": "n4",
+      "file": "cvs/ethiopia/BIRTUKAN ASALF TSEGAWU.pdf",
+      "photo": "/cvs/photos/ethiopia-birtukan-asalf-tsegawu-b.jpg",
+      "job": "svc1",
+      "age": 24,
+      "rel": "m",
+      "st": "s",
+      "exp": "new",
+      "ref": "E-423",
+      "status": "hidden",
+      "pp": "552fadd0026d2359",
+      "xd": 1
+    },
+    {
       "name": "Zinet Mohammed Ali",
       "nat": "n4",
       "file": "cvs/ethiopia/ZINET  MOHAMMED  ALI.pdf",
