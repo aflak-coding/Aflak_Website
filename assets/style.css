@@ -630,3 +630,130 @@ html[lang="en"] .flag .nm::after{content:"View CVs \2192"}
 [dir=ltr] .btn-flags:hover .bf-go{transform:translateX(3px)}
 .btn-flags .bf-t{display:block;font-size:1.1rem;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 @media (max-width:600px){.btn-flags{width:100%}.btn-flags .bf-in{padding:16px 14px}}
+
+/* ===== v43: لمسات الشكل والحركة ===== */
+/* 1) خلفية الصفحة الأولى: تكبير بطيء + تتحرك أبطأ من الكلام مع السكرول */
+.hero::before,.hero::after{translate:0 var(--hp,0px)}
+@keyframes kb{from{scale:1}to{scale:1.08}}
+@media (prefers-reduced-motion:no-preference){
+  .hero::before{animation:bgIn 1.6s ease both,kb 26s ease-in-out 1.6s infinite alternate}
+  html.intro .hero::before{animation:isBg 1.3s ease 1.35s both,kb 26s ease-in-out 2.7s infinite alternate}
+  html[dir="ltr"].intro .hero::before{animation-name:isBgL,kb}
+}
+@media (max-width:980px){.hero::before{transform-origin:50% 100%}}
+
+/* 2) العنوان يظهر كلمة كلمة */
+.hero h1 .w{display:inline-block}
+@keyframes wIn{from{opacity:0;transform:translateY(.45em) scale(.96);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@media (prefers-reduced-motion:no-preference){
+  .hero .txt > h1.split,html.intro .hero .txt > h1.split{animation:none}
+  .hero h1.split .w{animation:wIn .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--wd,.45s) + var(--i,0) * .14s)}
+  html.intro .hero h1.split{--wd:2s}
+}
+
+/* 3) شريط الأرقام */
+.stats{position:relative;z-index:3;margin-top:-56px}
+.st-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.st{background:color-mix(in srgb,var(--surface) 86%,transparent);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);border:1px solid var(--line);border-radius:18px;padding:16px 10px 14px;text-align:center;box-shadow:0 12px 30px rgba(14,92,99,.12);display:grid;gap:2px;align-content:center}
+.st-n{font-family:var(--font-head);font-size:clamp(26px,3.4vw,36px);font-weight:700;color:var(--teal);line-height:1.25;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.st-l{color:var(--muted);font-size:14.5px;font-weight:500;line-height:1.5}
+html.js .stats .st{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+html.js .stats .st:nth-child(2){transition-delay:.1s}
+html.js .stats .st:nth-child(3){transition-delay:.2s}
+html.js .stats .st:nth-child(4){transition-delay:.3s}
+html.js .stats.in .st{opacity:1;transform:none}
+@media (max-width:980px){.stats{margin-top:0}}
+@media (max-width:600px){.st-grid{grid-template-columns:1fr 1fr;gap:10px}.st{padding:12px 8px 10px;border-radius:16px}.st-l{font-size:13.5px}}
+@media (prefers-reduced-motion:reduce){html.js .stats .st{opacity:1;transform:none;transition:none}}
+
+/* 4) الهيدر زجاجي مع السكرول + شريط التقدّم */
+.top{transition:box-shadow .35s,background-color .35s,border-color .35s}
+.top.scrolled{background:color-mix(in srgb,var(--bg) 76%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px);box-shadow:0 6px 24px rgba(11,42,46,.10);border-bottom-color:transparent}
+.top .brand img{transition:transform .35s}
+.top.scrolled .brand img{transform:scale(.9)}
+.top::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:3px;background:linear-gradient(90deg,var(--teal-2),var(--gold));transform:scaleX(var(--sp,0));transform-origin:left center;pointer-events:none}
+html[dir="rtl"] .top::after{background:linear-gradient(270deg,var(--teal-2),var(--gold));transform-origin:right center}
+
+/* 5) الأعلام: ميلة ثلاثية الأبعاد على الكمبيوتر، ورفرفة على الموبايل */
+.fl-wave{display:none}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  .flags{perspective:900px}
+  .flag[data-nat]:hover{transform:translateY(-6px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out,box-shadow .3s}
+}
+@media (hover:none) and (prefers-reduced-motion:no-preference){
+  .flag svg,.flag-img{transform-origin:0 50%;animation:flagWave 3.6s ease-in-out infinite}
+  html[dir="rtl"] .flag svg,html[dir="rtl"] .flag-img{transform-origin:0 50%}
+  .flag:nth-child(2) svg,.flag:nth-child(2) .flag-img{animation-delay:-.9s}
+  .flag:nth-child(3) svg,.flag:nth-child(3) .flag-img{animation-delay:-1.8s}
+  .flag:nth-child(4) svg,.flag:nth-child(4) .flag-img{animation-delay:-2.7s}
+  .flag:nth-child(5) svg,.flag:nth-child(5) .flag-img{animation-delay:-1.3s}
+  .fl-wave{display:block;position:absolute;top:0;bottom:0;left:0;width:200%;z-index:2;pointer-events:none;mix-blend-mode:soft-light;
+    background:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.55) 6%,rgba(0,0,0,.32) 15%,rgba(255,255,255,0) 25%);
+    animation:waveShade 3.6s linear infinite}
+  .flag:nth-child(2) .fl-wave{animation-delay:-.9s}
+  .flag:nth-child(3) .fl-wave{animation-delay:-1.8s}
+  .flag:nth-child(4) .fl-wave{animation-delay:-2.7s}
+  .flag:nth-child(5) .fl-wave{animation-delay:-1.3s}
+}
+@keyframes flagWave{0%,100%{transform:scale(1.07) skewY(0)}25%{transform:scale(1.07) skewY(1.3deg)}75%{transform:scale(1.07) skewY(-1.3deg)}}
+@keyframes waveShade{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* 6) كروت السير وهي بتحمّل + دخول الكروت ورا بعض */
+.cv-skel{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:18px;display:grid;gap:12px;align-content:start;min-height:300px}
+.sk{display:block;border-radius:8px;height:14px;background:linear-gradient(90deg,var(--tint) 25%,color-mix(in srgb,var(--tint) 30%,var(--surface)) 50%,var(--tint) 75%);background-size:200% 100%;animation:skel 1.3s linear infinite}
+.sk-top{display:flex;gap:14px;align-items:center}
+.sk-top > div{flex:1;display:grid;gap:9px}
+.sk.ic{width:46px;height:46px;border-radius:12px;flex:none}
+.sk.w40{width:40%}.sk.w60{width:60%}.sk.w80{width:80%}
+.sk.btn1{height:56px;border-radius:12px;margin-top:auto}
+.sk-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:12px;border-top:1px solid var(--line)}
+@keyframes skel{from{background-position:200% 0}to{background-position:-200% 0}}
+@keyframes cardIn{from{opacity:0;transform:translateY(22px) scale(.97)}}
+@media (prefers-reduced-motion:no-preference){
+  .cv-grid > .cv-card{animation:cardIn .55s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 60ms)}
+}
+@media (prefers-reduced-motion:reduce){.sk{animation:none}}
+
+/* 7) فواصل على شكل موجة بين الأقسام */
+:root{--wv:34px;
+  --wv-top:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 48' preserveAspectRatio='none'%3E%3Cpath d='M0 30C180 8 360 4 540 18S900 46 1080 34 1320 6 1440 14V48H0Z'/%3E%3C/svg%3E");
+  --wv-bot:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 48' preserveAspectRatio='none'%3E%3Cpath d='M0 0H1440V18C1260 40 1080 44 900 30S540 2 360 14 120 42 0 34Z'/%3E%3C/svg%3E")}
+@media (max-width:700px){:root{--wv:20px}}
+section.s.alt{border-block:0;
+  -webkit-mask:var(--wv-top) top/100% var(--wv) no-repeat,linear-gradient(#000 0 0) 0 calc(var(--wv) - 1px)/100% calc(100% - 2 * var(--wv) + 2px) no-repeat,var(--wv-bot) bottom/100% var(--wv) no-repeat;
+  mask:var(--wv-top) top/100% var(--wv) no-repeat,linear-gradient(#000 0 0) 0 calc(var(--wv) - 1px)/100% calc(100% - 2 * var(--wv) + 2px) no-repeat,var(--wv-bot) bottom/100% var(--wv) no-repeat}
+footer.ft{padding-top:calc(48px + var(--wv));
+  -webkit-mask:var(--wv-top) top/100% var(--wv) no-repeat,linear-gradient(#000 0 0) 0 calc(var(--wv) - 1px)/100% 100% no-repeat;
+  mask:var(--wv-top) top/100% var(--wv) no-repeat,linear-gradient(#000 0 0) 0 calc(var(--wv) - 1px)/100% 100% no-repeat}
+@media (max-width:860px){footer.ft{padding-top:calc(38px + var(--wv))}}
+
+/* 8) زرار واتساب العايم: نبضة + "كلمنا" */
+.fab{isolation:isolate}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);z-index:-1;pointer-events:none}
+@media (prefers-reduced-motion:no-preference){.fab::before{animation:fabPulse 3.2s ease-out 2s infinite}}
+@keyframes fabPulse{0%{transform:scale(1);opacity:.55}55%,100%{transform:scale(1.8);opacity:0}}
+.fab-tip{position:absolute;inset-inline-start:calc(100% + 10px);top:50%;transform:translateY(-50%) translateX(calc(var(--d) * 10px));white-space:nowrap;background:var(--surface);color:var(--ink);font:600 14.5px/1.4 var(--font-body);padding:8px 14px;border-radius:999px;border:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.18);opacity:0;visibility:hidden;transition:opacity .4s,transform .4s,visibility 0s .4s}
+.fab.tip-on .fab-tip{opacity:1;visibility:visible;transform:translateY(-50%);transition:opacity .4s,transform .4s,visibility 0s}
+
+/* 9) الأزرار: لمعة + موجة مكان الضغطة */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn-wa::after{content:"";position:absolute;top:-10%;bottom:-10%;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);pointer-events:none}
+@media (hover:hover){.btn-wa:hover::after{left:130%;transition:left .7s ease}}
+@media (prefers-reduced-motion:no-preference){.hero .btn-wa::after,.hdr-cta::after{animation:btnShine 6s ease-in-out 3.5s infinite}}
+@keyframes btnShine{0%{left:-60%}16%,100%{left:130%}}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.28;transform:scale(0);pointer-events:none;z-index:-1;animation:rip .6s ease-out forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+
+/* 10) الأسئلة الشائعة: علامة + تلف وتبقى × */
+summary::after,details[open] summary::after{content:"+";transition:transform .35s cubic-bezier(.2,.8,.2,1),color .35s}
+details[open] summary::after{transform:rotate(45deg);color:var(--gold)}
+details.closing summary::after{transform:none;color:var(--teal)}
+@media (prefers-reduced-motion:reduce){summary::after{transition:none}}
+
+/* 11) آراء العملاء: النجوم تتملي واحدة واحدة + دايرة بأول حرف */
+.rev-stars span{display:inline-block;transition:color .3s,transform .5s cubic-bezier(.3,1.6,.5,1);transition-delay:calc(var(--s,0) * .13s)}
+html.js .rev-card:not(.lit) .rev-stars .on{color:var(--line);transform:scale(.55)}
+.rev-meta{align-items:center}
+.rev-who{display:flex;align-items:center;gap:10px;min-width:0}
+.rev-av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--av,#0E5C63);color:#fff;font-weight:700;font-size:15px;line-height:1;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+@media (prefers-reduced-motion:reduce){.rev-stars span{transition:none}}

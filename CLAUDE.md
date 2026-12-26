@@ -26,7 +26,7 @@ Read this first. The owner (Medo / ميدو) is not a developer and is worried a
 ## Key files
 | File | Purpose |
 |---|---|
-| `index.html` | Main page. Asset links carry cache-busting `?v=N` (currently 38). **Bump N whenever `assets/app.js` or `assets/style.css` change**, otherwise visitors see old files. |
+| `index.html` | Main page. Asset links carry cache-busting `?v=N` (currently 43). **Bump N whenever `assets/app.js` or `assets/style.css` change**, otherwise visitors see old files. |
 | `assets/app.js` | All behaviour + i18n dictionary `D{ar,en}`, CV list/filters/pagination (10 per page, also after a search; filters apply only when the Search button is pressed; newest first; pager always shows first and last page), share bar, CV viewer dialog, order form. |
 | `assets/style.css` | All styling. |
 | `.pages.yml` | CMS config. Job/nationality select options exist in **twelve collections** (six "السير الذاتية" + six inside the "أصحاب العقود" group) — a new option must be added to all twelve. |
@@ -60,6 +60,9 @@ Test the page at desktop width AND phone width (390px): hero fills the screen, n
 
 ## Don't touch without asking
 `CNAME`, `robots.txt`, `sitemap.xml` (generated), Google Search Console / Analytics tags, `.github/workflows/*`, the domain settings.
+
+## Motion polish (v43, end of `assets/app.js` + "v43" block in `style.css`)
+Hero background slow zoom + parallax, headline word by word, stats band under the hero (`#stats`: CV count, visible flags, order-form services, 30–45 days), glass header + scroll progress bar, flag tilt (desktop) / wave (phones), CV skeleton cards while data loads, wave edges on `.s.alt` sections and footer (CSS mask), WhatsApp button pulse + one-time "كلمنا" tip, button shine + tap ripple, smooth FAQ open/close, review stars fill + initial avatar. All of it is off for `prefers-reduced-motion`.
 
 ## Mobile intro
 Inline `<script>`/`<style>` in `index.html` `<head>` + `.intro-splash` right after `<body>`. Phones only (≤700px), once per browser session (`sessionStorage.aflakIntro`), skipped for reduced motion and deep links (`?nat=`, `?svc=`, `#...`), tap to skip. Order: logo appears centered → at ~1.3s it glides (Web Animations, FLIP) to the hero `.logo-card` spot while the splash fades and the hero image comes in → `intro-go` class shows the real logo + shine → text (~3.2s). CSS fallback hides the splash at 4s if JS fails.
