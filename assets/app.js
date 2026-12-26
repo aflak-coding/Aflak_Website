@@ -85,6 +85,7 @@
     renderCVs();
     renderTeam();
     setMail();
+    polishApply();
   }
   function setMail(){
     var d=D[lang], to="aflak8785@gmail.com";
@@ -164,10 +165,10 @@
         w._t=dt[w.file]||""; w._i=i;
         (merged[w.nat]=merged[w.nat]||[]).push(w);
       });
-      CVS=merged; renderCVs();
+      CVS=merged; cvLoaded=true; renderCVs(); updateStats();
     });
   }
-  var curNat=null, page=0;
+  var curNat=null, page=0, cvLoaded=false;
   function mk(t,c,x){var e=document.createElement(t); if(c) e.className=c; if(x!==undefined) e.textContent=x; return e;}
   function newFlt(){return {job:"",rel:"",st:"",exp:"",nat:"",amin:"",amax:""};}
   var flt=newFlt(), draft=newFlt(); // flt = المطبّق، draft = اختيارات العميل قبل ما يدوس "بحث"
@@ -394,6 +395,12 @@
   }
   function renderList(dir){
     if(!curNat) return;
+    if(!cvLoaded){ // السير لسه بتحمّل: كروت رمادي بلمعة بدل المكان الفاضي
+      var g0=$("cvGrid"); g0.textContent=""; $("cvEmpty").hidden=true; $("cvCount").textContent="";
+      $("cvPager").hidden=true; $("cvShare").hidden=true;
+      for(var s0=0;s0<6;s0++) g0.appendChild(skelCard());
+      return;
+    }
     var d=D[lang], all=visibleList(), grid=$("cvGrid");
     // الترتيب: المتاحة الأول، وجوه كل مجموعة الأحدث إضافةً يظهر الأول
     var list=all.filter(matches).sort(function(x,y){
@@ -409,13 +416,13 @@
     $("cvEmpty").hidden=all.length>0;
     grid.textContent="";
     if(all.length&&!list.length) grid.appendChild(mk("p","cv-none",d.flt_none));
-    shown.forEach(function(w){
+    shown.forEach(function(w,wi){
       var url=new URL(w.file,location.href).href;
       var reserved=w.status==="reserved";
       var jobName=(w.job&&d["job_"+w.job])||"";
       var hasPhoto=!!w.photo;
       var card=mk("div","cv-card"+(reserved?" reserved":"")+(hasPhoto?" has-photo":""));
-      card.tabIndex=0;
+      card.tabIndex=0; card.style.setProperty("--i",wi);
       var inner=mk("div","cv-inner");
       var dash="—";
       var pickFn=function(){
@@ -586,10 +593,12 @@
       var c=mk("div","rev-card");
       var st=mk("div","rev-stars"), n=Math.min(5,Math.round(Number(r.stars)));
       st.setAttribute("role","img"); st.setAttribute("aria-label",n+"/5");
-      for(var i=0;i<5;i++) st.appendChild(mk("span",i<n?"on":"off","\u2605"));
+      for(var i=0;i<5;i++){var sp=mk("span",i<n?"on":"off","\u2605"); sp.style.setProperty("--s",i); st.appendChild(sp);}
       c.appendChild(st);
       var tx=mk("p","rev-text",String(r.text).trim()); tx.setAttribute("dir","auto"); c.appendChild(tx);
-      var meta=mk("div","rev-meta"); meta.appendChild(mk("b","",r.name||""));
+      var meta=mk("div","rev-meta"), who=mk("span","rev-who"), av=mk("span","rev-av",firstLetter(r.name));
+      av.setAttribute("aria-hidden","true"); av.style.setProperty("--av",avColor(r.name));
+      who.appendChild(av); who.appendChild(mk("b","",r.name||"")); meta.appendChild(who);
       var src=mk("span",""); src.setAttribute("data-i18n","rev_src"); meta.appendChild(src);
       c.appendChild(meta);
       return c;
@@ -600,6 +609,11 @@
     var s1=buildSet(), s2=buildSet(); s2.setAttribute("aria-hidden","true");
     track.appendChild(s1); track.appendChild(s2);
     track.style.setProperty("--rev-dur",Math.max(24,Math.round(reps*list.length*CARD/55))+"s");
+    // النجوم تتملي لما الكرت يظهر قدام العميل
+    var cards=track.querySelectorAll(".rev-card");
+    if(REDUCE||!("IntersectionObserver" in window)){[].forEach.call(cards,function(c){c.classList.add("lit");}); return;}
+    var io3=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("lit"); io3.unobserve(en.target);}});},{threshold:0.6});
+    [].forEach.call(cards,function(c){io3.observe(c);});
   }
 
   // org chart entrance
@@ -621,6 +635,129 @@
     },{threshold:0.22});
     rows.forEach(function(r){io.observe(r);});
   } else { rows.forEach(function(r){r.classList.add("in");}); }
+  // ===== v43: لمسات الشكل والحركة =====
+  var REDUCE=window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+  Object.assign(D.ar,{st_cvs:"سيرة ذاتية متاحة",st_nats:"جنسيات",st_jobs:"خدمات استقدام",st_days:"يوم مدة الاستقدام",fab_tip:"كلمنا على واتساب"});
+  Object.assign(D.en,{st_cvs:"CVs available",st_nats:"Nationalities",st_jobs:"Services",st_days:"Days to arrival",fab_tip:"Chat with us"});
+  function firstLetter(n){
+    var t=String(n||"").trim(), m=null;
+    try{m=t.match(/\p{L}/u);}catch(e){m=t.match(/[A-Za-z\u0600-\u06FF]/);}
+    return m?m[0].toUpperCase():"★";
+  }
+  var AV=["#0E5C63","#1B7F8C","#2E7D6E","#6A57A5","#9A7B1E","#B5476B","#3D5A99","#00796B"];
+  function avColor(n){var h=0,t=String(n||""); for(var i=0;i<t.length;i++) h=(h*31+t.charCodeAt(i))>>>0; return AV[h%AV.length];}
+  function skelCard(){
+    var c=mk("div","cv-skel"); c.setAttribute("aria-hidden","true");
+    var top=mk("div","sk-top"); top.appendChild(mk("span","sk ic"));
+    var tx=mk("div"); ["w60","w80","w40"].forEach(function(w){tx.appendChild(mk("span","sk "+w));}); top.appendChild(tx);
+    c.appendChild(top);
+    var f=mk("div","sk-facts"); for(var i=0;i<4;i++) f.appendChild(mk("span","sk w60")); c.appendChild(f);
+    c.appendChild(mk("span","sk btn1")); c.appendChild(mk("span","sk btn1"));
+    return c;
+  }
+  // (2) العنوان كلمة كلمة
+  function splitHero(){
+    var h=document.querySelector(".hero h1"); if(!h) return;
+    var words=h.textContent.trim().split(/\s+/); h.textContent="";
+    words.forEach(function(w,i){
+      if(i) h.appendChild(document.createTextNode(" "));
+      var s=mk("span","w",w); s.style.setProperty("--i",i); h.appendChild(s);
+    });
+    h.classList.add("split");
+  }
+  // (3) الأرقام اللي بتعدّ
+  var statsSeen=false, statsDone=false;
+  function countTo(el,to,dur){
+    if(REDUCE){el.textContent=String(to); return;}
+    var t0=null;
+    function step(t){if(t0===null) t0=t; var p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3); el.textContent=String(Math.round(to*e)); if(p<1) requestAnimationFrame(step);}
+    el.textContent="0"; requestAnimationFrame(step);
+  }
+  function statValues(){
+    // السير = نفس العدد اللي بيظهر في "كل الجنسيات"، الجنسيات = الأعلام الظاهرة، الخدمات = خيارات فورم الطلب (من غير "طلب تفويض")
+    var cvs=0, nats=0, jobs=0;
+    document.querySelectorAll(".flags .flag[data-nat]").forEach(function(f){if(!f.hidden) nats++;});
+    Object.keys(CVS).forEach(function(k){ if(natOff(k)) return; (CVS[k]||[]).forEach(function(w){ if(w.status!=="hidden") cvs++; }); });
+    var ft=$("fType"); if(ft) [].forEach.call(ft.options,function(o){if(o.value!=="svc6"&&!o.hidden) jobs++;});
+    return {cvs:cvs,nats:nats,jobs:jobs};
+  }
+  function updateStats(){
+    if(!statsSeen||!cvLoaded||statsDone) return;
+    statsDone=true;
+    var v=statValues();
+    document.querySelectorAll(".stats [data-count]").forEach(function(el){var n=v[el.getAttribute("data-count")]||0; countTo(el,n,n>50?1800:1100);});
+    document.querySelectorAll(".stats [data-to]").forEach(function(el){countTo(el,+el.getAttribute("data-to"),1100);});
+  }
+  (function(){
+    var st=$("stats"); if(!st) return;
+    function seen(){st.classList.add("in"); statsSeen=true; updateStats();}
+    if("IntersectionObserver" in window){
+      var io4=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){io4.disconnect(); seen();}});},{threshold:0.35});
+      io4.observe(st);
+    } else seen();
+  })();
+  // (1) + (4) السكرول: الخلفية أبطأ من الكلام، الهيدر الزجاجي، وشريط التقدّم
+  (function(){
+    var hero=document.querySelector(".hero"), top=document.querySelector(".top"), ticking=false;
+    var mobile=window.matchMedia("(max-width:980px)");
+    function upd(){
+      ticking=false;
+      var y=window.scrollY||window.pageYOffset||0, max=document.documentElement.scrollHeight-window.innerHeight;
+      if(top){top.classList.toggle("scrolled",y>24); top.style.setProperty("--sp",max>0?Math.min(1,y/max).toFixed(4):"0");}
+      if(hero&&!REDUCE&&y<hero.offsetHeight+200) hero.style.setProperty("--hp",(y*(mobile.matches?0.18:0.3)).toFixed(1)+"px");
+    }
+    function on(){if(!ticking){ticking=true; requestAnimationFrame(upd);}}
+    window.addEventListener("scroll",on,{passive:true});
+    window.addEventListener("resize",on);
+    upd();
+  })();
+  // (5) الأعلام: ميلة مع الماوس + طبقة الرفرفة
+  document.querySelectorAll(".flags .flag").forEach(function(f){
+    var wv=mk("span","fl-wave"); wv.setAttribute("aria-hidden","true"); f.insertBefore(wv,f.querySelector(".nm"));
+    if(REDUCE) return;
+    f.addEventListener("mousemove",function(e){
+      var r=f.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      f.style.setProperty("--ry",(x*16).toFixed(2)+"deg"); f.style.setProperty("--rx",(-y*14).toFixed(2)+"deg");
+    });
+    f.addEventListener("mouseleave",function(){f.style.removeProperty("--rx"); f.style.removeProperty("--ry");});
+  });
+  // (8) زرار واتساب: "كلمنا" تظهر بعد ثواني وتختفي
+  (function(){
+    var fab=$("fab"); if(!fab) return;
+    var tip=mk("span","fab-tip"); tip.setAttribute("data-i18n","fab_tip"); tip.setAttribute("aria-hidden","true"); fab.appendChild(tip);
+    // تظهر مرة واحدة: أول ما العميل ينزل تحت الصفحة الأولى (علشان ما تغطيش الأرقام)، أو بعد 10 ثواني لو ما نزلش
+    var shown=false, hero=document.querySelector(".hero");
+    function show(){if(shown) return; shown=true; window.removeEventListener("scroll",chk); fab.classList.add("tip-on"); setTimeout(function(){fab.classList.remove("tip-on");},6000);}
+    function chk(){if((window.scrollY||0)>(hero?hero.offsetHeight+200:700)) setTimeout(show,600);}
+    window.addEventListener("scroll",chk,{passive:true});
+    setTimeout(show,10000);
+  })();
+  // (9) موجة مكان الضغطة على الأزرار
+  document.addEventListener("pointerdown",function(e){
+    if(REDUCE) return;
+    var b=e.target.closest&&e.target.closest(".btn"); if(!b||b.disabled) return;
+    var r=b.getBoundingClientRect(), sz=Math.max(r.width,r.height)*2.2, s=mk("span","rip");
+    s.style.width=s.style.height=sz+"px"; s.style.left=(e.clientX-r.left-sz/2)+"px"; s.style.top=(e.clientY-r.top-sz/2)+"px";
+    b.appendChild(s); setTimeout(function(){s.remove();},700);
+  },{passive:true});
+  // (10) الأسئلة الشائعة: تتفتح وتتقفل بنعومة
+  document.querySelectorAll("#faq details").forEach(function(dt){
+    var sm=dt.querySelector("summary"), body=dt.querySelector("p"); if(!sm||!dt.animate) return;
+    sm.addEventListener("click",function(e){
+      if(REDUCE) return;
+      e.preventDefault();
+      if(dt._a){dt._a.cancel(); dt._a=null;}
+      var cs=getComputedStyle(dt), closed=sm.offsetHeight+parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom)+parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth);
+      var from=dt.offsetHeight, closing=dt.open, to;
+      dt.style.overflow="hidden";
+      if(closing){dt.classList.add("closing"); to=closed;}
+      else {dt.classList.remove("closing"); dt.open=true; to=dt.offsetHeight; if(body) body.animate([{opacity:0,transform:"translateY(-8px)"},{opacity:1,transform:"none"}],{duration:380,easing:"ease-out"});}
+      var a=dt.animate({height:[from+"px",to+"px"]},{duration:380,easing:"cubic-bezier(.2,.8,.2,1)"});
+      dt._a=a;
+      a.onfinish=function(){dt._a=null; if(closing) dt.open=false; dt.classList.remove("closing"); dt.style.overflow="";};
+    });
+  });
+  function polishApply(){splitHero();}
   apply();
   var _q=new URLSearchParams(location.search), _n=_q.get("nat"), _s=_q.get("svc");
   if(_s&&D.ar.svcs[_s]&&$("fType")) $("fType").value=_s;
