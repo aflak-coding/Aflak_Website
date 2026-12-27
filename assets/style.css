@@ -433,10 +433,9 @@ body::before{background:linear-gradient(var(--veil),var(--veil)),url("img/site-b
 .cv-f select{min-height:42px;padding:6px 10px;font-size:15px;text-align:center;text-align-last:center}
 .cv-reset{min-height:42px;padding:6px 14px;font-size:14px}
 .cv-f-acts{display:flex;gap:8px;grid-column:1/-1;justify-content:center}
-.cv-f-acts .cv-search{flex:0 1 300px;min-width:0;min-height:52px}
-.cv-search .bf-in{padding:12px 20px}
-.cv-f-acts .cv-reset{flex:0 1 140px;white-space:nowrap;min-height:52px;border-radius:14px}
-@media (max-width:600px){.cv-f-acts .cv-search{flex:3 2 0;width:auto}.cv-search .bf-in{padding:12px 10px;gap:8px}.cv-f-acts .cv-reset{flex:2 1 0;padding:6px 10px}}
+.cv-search{flex:0 1 260px;min-height:46px;font-size:16px;font-weight:700}
+.cv-f-acts .cv-reset{flex:0 1 140px;white-space:nowrap}
+@media (max-width:600px){.cv-search{flex:3 2 0}.cv-f-acts .cv-reset{flex:2 1 0;padding:6px 10px}}
 .cv-none{grid-column:1/-1;margin:0;padding:22px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:14px}
 .cv-badge{display:inline-block;margin-top:6px;padding:2px 12px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.7}
 .cv-badge.available{background:var(--ok-bg);color:var(--ok-ink)}
@@ -778,6 +777,3 @@ html.js .rev-card:not(.lit) .rev-stars .on{color:var(--line);transform:scale(.55
 .rev-who{display:flex;align-items:center;gap:10px;min-width:0}
 .rev-av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--av,var(--brand-teal));color:var(--white);font-weight:700;font-size:15px;line-height:1;box-shadow:0 2px 6px var(--black-15)}
 @media (prefers-reduced-motion:reduce){.rev-stars span{transition:none}}
-/* v45: زرار البحث في الفلاتر بنفس شكل زرار "كل الجنسيات" */
-.cv-f-acts .cv-search.btn-flags{min-width:0;width:auto}
-@media (max-width:600px){.cv-f-acts .cv-search.btn-flags{flex:3 1 0}.cv-f-acts .cv-reset{flex:2 1 0;min-width:0}}
