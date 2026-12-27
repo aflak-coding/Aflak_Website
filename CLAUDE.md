@@ -26,8 +26,8 @@ Read this first. The owner (Medo / ميدو) is not a developer and is worried a
 ## Key files
 | File | Purpose |
 |---|---|
-| `index.html` | Main page. Asset links carry cache-busting `?v=N` (currently 44). **Bump N whenever `assets/app.js` or `assets/style.css` change**, otherwise visitors see old files. |
-| `assets/app.js` | All behaviour + i18n dictionary `D{ar,en}`, CV list/filters/pagination (10 per page, also after a search; filters apply only when the Search button is pressed; newest first; pager always shows first and last page), share bar, CV viewer dialog, order form. |
+| `index.html` | Main page. Asset links carry cache-busting `?v=N` (currently 45). **Bump N whenever `assets/app.js` or `assets/style.css` change**, otherwise visitors see old files. |
+| `assets/app.js` | All behaviour + i18n dictionary `D{ar,en}`, CV list/filters/pagination (10 per page, also after a search; filters apply live as soon as a filter changes (age after a short pause); the Search button (styled like "ابحث في كل الجنسيات") also scrolls to the results; newest first; pager always shows first and last page), share bar, CV viewer dialog, order form. |
 | `assets/style.css` | All styling. |
 | `.pages.yml` | CMS config. Job/nationality select options exist in **twelve collections** (six "السير الذاتية" + six inside the "أصحاب العقود" group) — a new option must be added to all twelve. |
 | `scripts/process_cvs.py` | CV parser (job, age, religion, status, experience, passport-hash dedupe). |

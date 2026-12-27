@@ -205,7 +205,7 @@
     [["amin",d.f_from],["amax",d.f_to]].forEach(function(a){
       var inp=document.createElement("input"); inp.type="number"; inp.min="16"; inp.max="70"; inp.inputMode="numeric"; inp.placeholder=a[1]; inp.setAttribute("aria-label",d.f_age+" "+a[1]); inp.value=draft[a[0]]||"";
       ins[a[0]]=inp;
-      inp.addEventListener("input",function(){draft[a[0]]=inp.value;});
+      inp.addEventListener("input",function(){draft[a[0]]=inp.value; liveSearch(600);});
       inp.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault(); runSearch();}});
       aw.appendChild(inp);
     });
@@ -216,19 +216,35 @@
       var o0=document.createElement("option"); o0.value=""; o0.textContent=d.flt_all; sel.appendChild(o0);
       df[2].forEach(function(o){var op=document.createElement("option"); op.value=o[0]; op.textContent=o[1]; sel.appendChild(op);});
       sel.value=draft[df[0]]||"";
-      sel.addEventListener("change",function(){draft[df[0]]=sel.value;});
+      sel.addEventListener("change",function(){draft[df[0]]=sel.value; liveSearch(0);});
       lab.appendChild(sel); box.appendChild(lab);
     });
     var acts=mk("div","cv-f-acts");
-    var sb=mk("button","btn btn-wa cv-search",d.flt_search); sb.type="button";
-    sb.insertAdjacentHTML("afterbegin",SEARCH_ICON);
+    // زرار البحث بنفس شكل زرار "كل الجنسيات": خلفيته الأعلام المتاحة
+    var sb=mk("button","btn-flags cv-search"); sb.type="button";
+    var sbStrip=mk("span","bf-strip"); sbStrip.setAttribute("aria-hidden","true");
+    Array.prototype.forEach.call(document.querySelectorAll(".flags .flag[data-nat]"),function(li){
+      var k=li.getAttribute("data-nat"), sv=li.querySelector("svg");
+      if(!sv||li.hidden||natOff(k)) return;
+      var c=sv.cloneNode(true); c.removeAttribute("id"); sbStrip.appendChild(c);
+    });
+    var sbIn=mk("span","bf-in"); sbIn.insertAdjacentHTML("afterbegin",SEARCH_ICON.replace('width="20" height="20"','class="bf-ic"'));
+    sbIn.appendChild(mk("span","bf-t",d.flt_search)); var sbGo=mk("span","bf-go"); sbGo.setAttribute("aria-hidden","true"); sbIn.appendChild(sbGo);
+    sb.appendChild(sbStrip); sb.appendChild(sbIn);
     sb.addEventListener("click",runSearch);
     var rs=mk("button","btn btn-line cv-reset",d.flt_reset); rs.type="button";
     rs.addEventListener("click",function(){flt=newFlt(); page=0; renderFilters(); renderList();});
     acts.appendChild(sb); acts.appendChild(rs); box.appendChild(acts); box.hidden=false;
   }
   var SEARCH_ICON='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
+  // النتايج بتتحدث لوحدها أول ما العميل يغيّر أي فلتر (السن بعد ما يخلص كتابة)، وزرار البحث بينزله للنتايج
+  var liveT=0;
+  function liveSearch(ms){
+    clearTimeout(liveT);
+    liveT=setTimeout(function(){flt=Object.assign(newFlt(),draft); page=0; renderList();},ms);
+  }
   function runSearch(){
+    clearTimeout(liveT);
     flt=Object.assign(newFlt(),draft); page=0; renderList();
     var g=$("cvGrid"); if(g) g.scrollIntoView({behavior:"smooth",block:"start"});
   }
