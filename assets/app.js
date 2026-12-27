@@ -220,8 +220,17 @@
       lab.appendChild(sel); box.appendChild(lab);
     });
     var acts=mk("div","cv-f-acts");
-    var sb=mk("button","btn btn-wa cv-search",d.flt_search); sb.type="button";
-    sb.insertAdjacentHTML("afterbegin",SEARCH_ICON);
+    // زرار البحث بنفس شكل زرار "كل الجنسيات": خلفيته الأعلام المتاحة
+    var sb=mk("button","btn-flags cv-search"); sb.type="button";
+    var sbStrip=mk("span","bf-strip"); sbStrip.setAttribute("aria-hidden","true");
+    Array.prototype.forEach.call(document.querySelectorAll(".flags .flag[data-nat]"),function(li){
+      var k=li.getAttribute("data-nat"), sv=li.querySelector("svg");
+      if(!sv||li.hidden||natOff(k)) return;
+      var c=sv.cloneNode(true); c.removeAttribute("id"); sbStrip.appendChild(c);
+    });
+    var sbIn=mk("span","bf-in"); sbIn.insertAdjacentHTML("afterbegin",SEARCH_ICON.replace('width="20" height="20"','class="bf-ic"'));
+    sbIn.appendChild(mk("span","bf-t",d.flt_search)); var sbGo=mk("span","bf-go"); sbGo.setAttribute("aria-hidden","true"); sbIn.appendChild(sbGo);
+    sb.appendChild(sbStrip); sb.appendChild(sbIn);
     sb.addEventListener("click",runSearch);
     var rs=mk("button","btn btn-line cv-reset",d.flt_reset); rs.type="button";
     rs.addEventListener("click",function(){flt=newFlt(); page=0; renderFilters(); renderList();});
