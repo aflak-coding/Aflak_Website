@@ -4257,7 +4257,8 @@
       "exp": "new",
       "ref": "E-436",
       "status": "available",
-      "pp": "22d1cee360d66114"
+      "pp": "22d1cee360d66114",
+      "xd": 1
     },
     {
       "name": "Almaz Abebe Girma",
@@ -4271,7 +4272,8 @@
       "exp": "new",
       "ref": "E-437",
       "status": "available",
-      "pp": "8abaa41bad19f42b"
+      "pp": "8abaa41bad19f42b",
+      "xd": 1
     },
     {
       "name": "Chaltu Kebeba Kalbessa",
@@ -4285,7 +4287,8 @@
       "exp": "new",
       "ref": "E-438",
       "status": "available",
-      "pp": "fe33594afc5109eb"
+      "pp": "fe33594afc5109eb",
+      "xd": 1
     },
     {
       "name": "Fatuma Seid Abera",
@@ -4299,7 +4302,9 @@
       "exp": "prev",
       "ref": "E-439",
       "status": "available",
-      "pp": "3fb17bbf84871832"
+      "pp": "3fb17bbf84871832",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Genet Kebeba Kalbesa",
@@ -4313,7 +4318,8 @@
       "exp": "new",
       "ref": "E-440",
       "status": "available",
-      "pp": "3efdb5144140abf8"
+      "pp": "3efdb5144140abf8",
+      "xd": 1
     },
     {
       "name": "Genet Werku Beyene",
@@ -4327,7 +4333,9 @@
       "exp": "prev",
       "ref": "E-441",
       "status": "available",
-      "pp": "0f690729ea276c39"
+      "pp": "0f690729ea276c39",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Hayat Ali Maruf",
@@ -4341,7 +4349,8 @@
       "exp": "new",
       "ref": "E-442",
       "status": "available",
-      "pp": "e8a8f5bf1c62125c"
+      "pp": "e8a8f5bf1c62125c",
+      "xd": 1
     },
     {
       "name": "Hindiya Kedir Husen",
@@ -4355,7 +4364,8 @@
       "exp": "new",
       "ref": "E-443",
       "status": "available",
-      "pp": "4c372a49907c2774"
+      "pp": "4c372a49907c2774",
+      "xd": 1
     },
     {
       "name": "Medina Seid Mustefa",
@@ -4369,7 +4379,9 @@
       "exp": "prev",
       "ref": "E-444",
       "status": "available",
-      "pp": "e05ffc068d60ac63"
+      "pp": "e05ffc068d60ac63",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Tigist Demeke Girma",
@@ -4383,7 +4395,8 @@
       "exp": "new",
       "ref": "E-445",
       "status": "available",
-      "pp": "975d2a762e872196"
+      "pp": "975d2a762e872196",
+      "xd": 1
     },
     {
       "name": "Tigist Biset Moges",
@@ -4397,7 +4410,8 @@
       "exp": "new",
       "ref": "E-446",
       "status": "available",
-      "pp": "fb5d8e5e5fab559b"
+      "pp": "fb5d8e5e5fab559b",
+      "xd": 1
     },
     {
       "name": "Toyba Seid Yimer",
@@ -4411,7 +4425,9 @@
       "exp": "prev",
       "ref": "E-447",
       "status": "reserved",
-      "pp": "923bbf117230d087"
+      "pp": "923bbf117230d087",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Yadashi Dereje Garoma",
@@ -4425,7 +4441,8 @@
       "exp": "new",
       "ref": "E-448",
       "status": "available",
-      "pp": "c7b3a5444b863d6d"
+      "pp": "c7b3a5444b863d6d",
+      "xd": 1
     }
   ]
 }
