@@ -597,7 +597,7 @@
     });
   }
 
-  // ---- reviews ticker (moves left to right; pauses on hover / touch) ----
+  // ---- reviews ticker (moves left to right, never stops) ----
   var revBuilt=false;
   function renderReviews(){
     var sec=$("reviews"); if(!sec) return;
@@ -625,12 +625,6 @@
     var s1=buildSet(), s2=buildSet(); s2.setAttribute("aria-hidden","true");
     track.appendChild(s1); track.appendChild(s2);
     track.style.setProperty("--rev-dur",Math.max(24,Math.round(reps*list.length*CARD/55))+"s");
-    // يقف لما العميل يلمس الشريط على الموبايل (والماوس بيوقفه من الـ CSS)
-    var tk=track.parentNode;
-    if(tk&&!tk._held){tk._held=1;
-      tk.addEventListener("touchstart",function(){tk.classList.add("held");},{passive:true});
-      ["touchend","touchcancel"].forEach(function(ev){tk.addEventListener(ev,function(){tk.classList.remove("held");},{passive:true});});
-    }
     // النجوم تتملي لما الكرت يظهر قدام العميل
     var cards=track.querySelectorAll(".rev-card");
     if(REDUCE||!("IntersectionObserver" in window)){[].forEach.call(cards,function(c){c.classList.add("lit");}); return;}
