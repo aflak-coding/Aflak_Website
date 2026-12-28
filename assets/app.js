@@ -1,5 +1,6 @@
 (function(){
-  var WA = "966554084322";
+  var REF = window.AFLAK_REF || {}; // assets/ref.js: رقم الموظف اللي العميل جاي من رابطه
+  var WA = REF.phone || "966554084322";
   var D = {
     ar:{
       brand:"أفلاك للاستقدام", nav_services:"الخدمات", nav_faq:"أسئلة شائعة", nav_contact:"تواصل معنا", nav_team:"فريقنا", nav_home:"الرئيسية", nav_nat:"الجنسيات", map_h:"موقعنا", ft_links:"روابط سريعة", ft_about:"شركة أفلاك للاستقدام مرخّصة من وزارة الموارد البشرية والتنمية الاجتماعية، يقدّم خدمات استقدام العمالة المنزلية في الرياض بخدمة احترافية ومتابعة مستمرة.", ft_rights:"جميع الحقوق محفوظة © 2026 أفلاك للاستقدام",
@@ -28,7 +29,7 @@
       q5:"أين مقر الشركة ومتى تفتح؟", a5:"في الرياض، حي قرطبة، شارع خالد بن الوليد، الدور الأول فوق صيدلية كنوز، مكتب 34. نعمل يوميًا من 9 صباحًا حتى 5 مساءً.",
       foot1:"أفلاك للاستقدام | الرياض، المملكة العربية السعودية", foot2:"ترخيص 3801238 | سجل تجاري 7004359431",
       msg_hello:"السلام عليكم، لدي استفسار بخصوص: ", msg_nat:"الجنسية المفضلة: ", msg_name:"الاسم: ", msg_phone:"الجوال: ", msg_note:"ملاحظات: ",
-      msg_gen:"السلام عليكم، أريد الاستفسار عن خدمات الاستقدام.",
+      msg_gen:"السلام عليكم، أريد الاستفسار عن خدمات الاستقدام.", msg_via:"عن طريق: ",
       svcs:{svc1:"عاملة منزلية",svc2:"سائق شخصي",svc3:"طباخ / طباخة",svc4:"ممرضة منزلية",svc5:"مساعدة شخصية",svc6:"طلب تفويض",svc7:"خياطة"}, title:"شركة أفلاك للاستقدام | استقدام مرخّص في الرياض", alt:"أفلاك للاستقدام"
     },
     en:{
@@ -58,14 +59,16 @@
       q5:"Where is the company located and when is it open?", a5:"In Riyadh, Qurtubah district, Khalid Bin Al Waleed Street, first floor above Kunooz Pharmacy, office 34. Open daily from 9 AM to 5 PM.",
       foot1:"Aflaak Recruitment | Riyadh, Saudi Arabia", foot2:"License 3801238 | Commercial registration 7004359431",
       msg_hello:"Hello, I have an inquiry about: ", msg_nat:"Preferred nationality: ", msg_name:"Name: ", msg_phone:"Mobile: ", msg_note:"Notes: ",
-      msg_gen:"Hello, I would like to ask about your recruitment services.",
+      msg_gen:"Hello, I would like to ask about your recruitment services.", msg_via:"Via: ",
       svcs:{svc1:"Housemaid",svc2:"Personal driver",svc3:"Cook",svc4:"Home nurse",svc5:"Personal assistant",svc6:"Authorization request",svc7:"Seamstress / Tailor"}, title:"Aflaak Recruitment Company | Licensed recruitment in Riyadh", alt:"Aflaak Recruitment Company"
     }
   };
   var lang="ar";
   try{var s=localStorage.getItem("aflak-lang"); if(s==="en"||s==="ar") lang=s;}catch(e){}
   function $(id){return document.getElementById(id);}
-  function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t);}
+  // لو العميل جاي من رابط موظف: سطر "عن طريق: الاسم" في آخر الرسالة
+  function via(t){return REF.staff ? t+"\n\n"+D[lang].msg_via+REF.staff.name : t;}
+  function wa(t){return "https://wa.me/"+WA+"?text="+encodeURIComponent(via(t));}
 
   function apply(){
     if(!revBuilt){revBuilt=true; renderReviews();}
@@ -131,8 +134,8 @@
     var d=D[lang], nat=$("fNat").value;
     var msg=d.msg_hello+d.svcs[$("fType").value]+"\n"+d.msg_nat+(nat==="any"?d.any:d[nat])+"\n"+d.msg_name+$("fName").value.trim()+"\n"+d.msg_phone+$("fPhone").value.trim();
     var note=$("fNote").value.trim(); if(note) msg+="\n"+d.msg_note+note;
-    window.open(waTo(WA,msg),"_blank","noopener");
-    sendSheet({service:$("fType").value,nationality:nat,name:$("fName").value.trim(),phone:$("fPhone").value.trim(),note:note,lang:lang,page:location.href,website:($("fWebsite")||{}).value||""});
+    window.open(wa(msg),"_blank","noopener");
+    sendSheet({service:$("fType").value,nationality:nat,name:$("fName").value.trim(),phone:$("fPhone").value.trim(),note:note,lang:lang,page:location.href,ref:REF.code||"",website:($("fWebsite")||{}).value||""});
   });
   function sendSheet(p){
     var u=window.SHEET_URL;
@@ -274,7 +277,7 @@
   }
   function legacyCopy(t){var ta=document.createElement("textarea"); ta.value=t; ta.style.cssText="position:fixed;opacity:0"; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");}catch(e){} ta.remove();}
   function shareLink(){
-    var q=new URLSearchParams(); q.set("nat",curNat);
+    var q=new URLSearchParams(); if(REF.code) q.set("r",REF.code); q.set("nat",curNat);
     ["nat","job","rel","st","exp","amin","amax"].forEach(function(k){if(flt[k]) q.set(k==="nat"?"nf":k,flt[k]);});
     return location.origin+location.pathname+"?"+q.toString()+"#cvs";
   }

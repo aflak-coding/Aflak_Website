@@ -69,3 +69,6 @@ Inline `<script>`/`<style>` in `index.html` `<head>` + `.intro-splash` right aft
 
 ## Open items
 Uganda still hidden · "كيف تتم الخدمة؟" content not written · service sub-pages' own WhatsApp buttons unchanged · optional: hide the share bar.
+
+## Staff links (`assets/ref.js`)
+Each employee has a personal site link `https://aflakrecruitment.com/?r=<code>`. A visitor who opens it gets all WhatsApp actions (CV pick, order form, floating/header buttons, service sub-pages) sent to that employee's number, with a line "عن طريق: <name>" at the end of the message. Remembered 30 days in `localStorage.aflakRef`; a newer link with another code replaces it. No code → owner number. "فريق العمل" buttons and the footer phone are NOT changed. The share bar keeps `r=` in shared links. Codes/numbers live in `STAFF` in `assets/ref.js` (bump its `?v=` in `index.html` and in `scripts/build_pages.py`, then regenerate). Current codes: hamam, fahad, khaled, amer, abbas, ibrahim, azzam, roshdy, faisal.
