@@ -575,7 +575,7 @@
       "st": "s",
       "exp": "new",
       "ref": "E-144",
-      "status": "available",
+      "status": "reserved",
       "pp": "d30ae913c9d7b074",
       "xd": 1
     },
@@ -4332,7 +4332,7 @@
       "st": "s",
       "exp": "prev",
       "ref": "E-441",
-      "status": "available",
+      "status": "reserved",
       "pp": "0f690729ea276c39",
       "xc": 1,
       "xe": 1
