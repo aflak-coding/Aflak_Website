@@ -119,6 +119,8 @@ def footer(p, wa):
   <div class="ft-bottom"><span>أفلاك للاستقدام | الرياض، المملكة العربية السعودية</span><span>ترخيص {LICENSE} | سجل تجاري {CR}</span><a href="{p}privacy.html">سياسة الخصوصية</a></div>
 </div></footer>
 <a class="fab" href="{wa}" target="_blank" rel="noopener" aria-label="WhatsApp">{WA_SVG}</a>
+<script src="{p}assets/ref.js?v=1"></script>
+<script>window.AFLAK_REF&&AFLAK_REF.fixLinks();</script>
 </body>
 </html>
 '''
