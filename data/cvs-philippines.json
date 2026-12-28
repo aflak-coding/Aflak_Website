@@ -131,7 +131,7 @@
       "st": "s",
       "exp": "prev",
       "ref": "P-125",
-      "status": "available",
+      "status": "reserved",
       "xc": 1,
       "xe": 1
     },
@@ -318,7 +318,7 @@
       "st": "s",
       "exp": "prev",
       "ref": "P-138",
-      "status": "available",
+      "status": "reserved",
       "pp": "73ce185cdea3c8d3",
       "xc": 1,
       "xe": 1
