@@ -6,6 +6,12 @@
       "skillPath": "skills/hallmark/SKILL.md",
       "source": "nutlope/hallmark",
       "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "86c7e48a902b3ebab404a79489efdf16ae068773",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "heydamir/unslop",
+      "sourceType": "github"
     }
   },
   "version": 2
