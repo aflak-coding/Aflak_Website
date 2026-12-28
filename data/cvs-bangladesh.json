@@ -68,7 +68,7 @@
       "st": "m",
       "exp": "prev",
       "ref": "A-715",
-      "status": "available",
+      "status": "reserved",
       "xc": 1,
       "xe": 1
     },
@@ -128,7 +128,7 @@
       "st": "m",
       "exp": "new",
       "ref": "S-978",
-      "status": "available",
+      "status": "hidden",
       "xd": 1
     },
     {
@@ -476,7 +476,7 @@
       "st": "m",
       "exp": "prev",
       "ref": "B-125",
-      "status": "available",
+      "status": "reserved",
       "xc": 1,
       "xe": 1
     },
