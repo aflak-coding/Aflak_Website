@@ -166,6 +166,22 @@
       "xd": 1
     },
     {
+      "name": " LESLEY FUENTES LEGARTERA",
+      "nat": "n3",
+      "file": "cvs/philippines/House Worker Filipino.pdf",
+      "photo": "/cvs/photos/2026-12-10-122242.png",
+      "job": "svc1",
+      "age": 46,
+      "rel": "o",
+      "st": "s",
+      "exp": "prev",
+      "ref": "P-128",
+      "status": "hidden",
+      "pp": "cade9240968bc40f",
+      "xc": 1,
+      "xe": 1
+    },
+    {
       "name": "Evelyn Flores Masangkay",
       "nat": "n3",
       "file": "cvs/philippines/evelyn-flores-masangkay-1.pdf",
@@ -244,6 +260,22 @@
       "xe": 1
     },
     {
+      "name": "Chanco, Amelia",
+      "nat": "n3",
+      "file": "cvs/philippines/AFLAAK CV- CHANCO, AMELIA.pdf",
+      "photo": "/cvs/photos/philippines-aflaak-cv-chanco-amelia-b.jpg",
+      "job": "svc1",
+      "age": 49,
+      "rel": "o",
+      "st": "m",
+      "exp": "prev",
+      "ref": "P-134",
+      "status": "hidden",
+      "pp": "8dee3cb7a5fa0b52",
+      "xc": 1,
+      "xe": 1
+    },
+    {
       "name": "Ganado, Rowena",
       "nat": "n3",
       "file": "cvs/philippines/AFLAAK CV- GANADO, ROWENA.pdf",
@@ -270,7 +302,7 @@
       "st": "s",
       "exp": "prev",
       "ref": "P-137",
-      "status": "available",
+      "status": "hidden",
       "pp": "45a49e4b42676642",
       "xc": 1,
       "xe": 1
@@ -411,7 +443,7 @@
       "st": "m",
       "exp": "prev",
       "ref": "P-148",
-      "status": "available",
+      "status": "reserved",
       "xc": 1,
       "xe": 1
     },
