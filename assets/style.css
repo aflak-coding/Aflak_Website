@@ -653,19 +653,31 @@ html[lang="en"] .flag .nm::after{content:"View CVs \2192"}
 }
 
 /* 3) شريط الأرقام */
+/* شريط الأرقام: لوحة واحدة، الرقم الأساسي (السير المتاحة) أكبر، وفواصل رفيعة بين الأرقام */
 .stats{position:relative;z-index:3;margin-top:-56px}
-.st-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.st{background:color-mix(in srgb,var(--surface) 86%,transparent);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);border:1px solid var(--line);border-radius:16px;padding:16px 12px 16px;text-align:center;box-shadow:var(--sh-2);display:grid;gap:2px;align-content:center}
-.st-n{font-family:var(--font-head);font-size:clamp(26px,3.4vw,36px);font-weight:600;color:var(--teal);line-height:1.25;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
-.st-l{color:var(--muted);font-size:14.5px;font-weight:500;line-height:1.5}
-html.js .stats .st{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
-html.js .stats .st:nth-child(2){transition-delay:.1s}
-html.js .stats .st:nth-child(3){transition-delay:.2s}
-html.js .stats .st:nth-child(4){transition-delay:.3s}
-html.js .stats.in .st{opacity:1;transform:none}
+.st-grid{list-style:none;margin:0;padding:8px;display:grid;grid-template-columns:1.5fr 1fr 1fr;background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:0 12px 32px rgba(11,42,46,.10),0 2px 6px rgba(11,42,46,.05)}
+.st{position:relative;padding:20px 28px;display:grid;gap:4px;align-content:center;text-align:start}
+.st+.st::before{content:"";position:absolute;inset-inline-start:0;top:20px;bottom:20px;width:1px;background:var(--line)}
+.st-n{font-family:var(--font-head);font-size:clamp(28px,3vw,36px);font-weight:600;color:var(--ink);line-height:1.2;font-variant-numeric:tabular-nums;justify-self:start}
+.st-l{color:var(--muted);font-size:15px;font-weight:500;line-height:1.5;display:flex;align-items:center;gap:8px}
+.st:first-child{background:var(--tint);border-radius:12px}
+.st:first-child .st-n{font-size:clamp(40px,4.4vw,52px);color:var(--teal)}
+.st:first-child .st-l{color:var(--ink)}
+.st:first-child .st-l::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 3px color-mix(in srgb,var(--wa) 18%,transparent)}
+.st:first-child+.st::before{display:none}
+html.js .stats .st-grid{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1)}
+html.js .stats.in .st-grid{opacity:1;transform:none}
 @media (max-width:980px){.stats{margin-top:0}}
-@media (max-width:600px){.st-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.st{padding:12px 8px 12px;border-radius:16px}.st-l{font-size:13.5px}}
-@media (prefers-reduced-motion:reduce){html.js .stats .st{opacity:1;transform:none;transition:none}}
+@media (max-width:600px){
+  .st-grid{grid-template-columns:1fr 1fr;padding:6px;border-radius:16px}
+  .st{padding:14px 16px}
+  .st:first-child{grid-column:1/-1;border-radius:10px;grid-template-columns:auto 1fr;align-items:center;gap:12px;padding:12px 16px}
+  .st:first-child .st-n{font-size:40px}
+  .st:nth-child(3)::before{top:14px;bottom:14px}
+  .st:nth-child(2)::before{display:none}
+  .st-l{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){html.js .stats .st-grid{opacity:1;transform:none;transition:none}}
 
 /* 4) الهيدر زجاجي مع السكرول + شريط التقدّم */
 .top{transition:box-shadow .35s,background-color .35s,border-color .35s}
