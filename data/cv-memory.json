@@ -2395,12 +2395,6 @@
    "ref": "E-187",
    "pp": "33cc78e6e3aa4724"
   },
-  "e827cc540c6a28987f02644b844047937841ce24e7a7f35aa00d148f2988ec86": {
-   "file": "cvs/ethiopia/CHEKOLECH CV.pdf",
-   "name": "Chekole Gedamu Molalign",
-   "ref": "E-210",
-   "pp": "34a3ef85da5caf52"
-  },
   "e829ade75fd09e56f93aa9f86ce53a97355ff139dbecf7d85370da898c82a995": {
    "file": "cvs/ethiopia/ABERASH  AYELE  GIRMA.pdf",
    "name": "Aberash Ayele Girma",
@@ -2747,6 +2741,13 @@
    "ref": "P-120",
    "pp": "0a87e10ca8049bb3",
    "deleted": "2026-12-13"
+  },
+  "e827cc540c6a28987f02644b844047937841ce24e7a7f35aa00d148f2988ec86": {
+   "file": "cvs/ethiopia/CHEKOLECH CV.pdf",
+   "name": "Chekole Gedamu Molalign",
+   "ref": "E-210",
+   "pp": "34a3ef85da5caf52",
+   "deleted": "2026-12-30"
   },
   "f8e9ae97a02c67561e80c3801aa5ef2cbcf204558c0c55810aacb02c6b9b5bb8": {
    "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41330-pm-1.pdf",
