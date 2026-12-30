@@ -770,3 +770,39 @@ html.js .rev-card:not(.lit) .rev-stars .on{color:var(--line);transform:scale(.55
 .rev-who{display:flex;align-items:center;gap:12px;min-width:0}
 .rev-av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--av,#0E5C63);color:#fff;font-weight:600;font-size:15px;line-height:1;box-shadow:var(--sh-1)}
 @media (prefers-reduced-motion:reduce){.rev-stars span{transition:none}}
+
+/* ===== unslop (full pass): حركات أهدى. كل بند لوحده، ممكن يتشال لوحده لو عايز ترجّع الحركة ===== */
+:root{--ease:cubic-bezier(.2,.8,.2,1)}
+/* U1) خلفية الصفحة الأولى: من غير تكبير مستمر ومن غير parallax */
+.hero::before,.hero::after{translate:none}
+@media (prefers-reduced-motion:no-preference){
+  .hero::before{animation:bgIn 1.6s ease both}
+  html.intro .hero::before{animation:isBg 1.3s ease 1.35s both}
+  html[dir="ltr"].intro .hero::before{animation-name:isBgL}
+}
+/* U2) العنوان: لسه كلمة كلمة، بس من غير blur */
+@keyframes wIn{from{opacity:0;transform:translateY(.3em)}to{opacity:1;transform:none}}
+/* U3) الأعلام: من غير رفرفة مستمرة ومن غير ميلة، رفعة صغيرة بس */
+.flag svg,.flag-img,.fl-wave{animation:none!important}
+.fl-wave{display:none!important}
+.flag[data-nat]:hover,.flag[data-nat]:focus-visible{transform:translateY(-2px)!important;box-shadow:var(--sh-2)}
+.flag::after{display:none}
+/* U4) زرار واتساب: من غير نبض */
+.fab::before{animation:none!important;opacity:0}
+/* U5) لمعة الأزرار المتكررة */
+.btn-wa::after,.hdr-cta::after{animation:none!important;display:none}
+/* U6) رسومات الخدمات (المكنسة، العربية، الطاسة): ثابتة */
+.broom,.spark,.car,.wheel,.roadline,.speed,.pan,.bit{animation:none!important}
+.spark{opacity:.7}
+/* U7) كروت الفريق والآراء: من غير طلوع لفوق، تغيير لون الحافة بس */
+.tm{transition:border-color .2s var(--ease)}
+.tm:hover{transform:none;box-shadow:none;border-color:color-mix(in srgb,var(--teal) 40%,var(--line))}
+/* U8) شريط التقدّم فوق: لون واحد بدل تدرّج أخضر/ذهبي */
+.top::after,html[dir="rtl"] .top::after{background:var(--teal-2)}
+/* U9) تقليب صفحات السير: fade بسيط بدل الانزلاق */
+@keyframes pgInL{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+@keyframes pgInR{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+.cv-grid.pg-l,.cv-grid.pg-r{animation-duration:.3s;animation-timing-function:var(--ease)}
+@keyframes cardIn{from{opacity:0;transform:translateY(8px)}}
+/* U10) مربع الفريق الرابع: أزرق غامق من نفس عيلة ألوان الموقع بدل البنفسجي */
+.org-box.c4{--bx:#2F5D73}
