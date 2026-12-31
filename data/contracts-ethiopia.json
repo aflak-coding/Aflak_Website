@@ -1,6 +1,22 @@
 {
   "cvs": [
     {
+      "name": "Zinet Ebrahim Asen",
+      "nat": "n4",
+      "file": "cvs/ethiopia/ZINET  EBRAHIM  ASEN.pdf",
+      "photo": "/cvs/photos/ethiopia-zinet-ebrahim-asen-b.jpg",
+      "job": "svc1",
+      "age": 30,
+      "rel": "m",
+      "st": "s",
+      "exp": "prev",
+      "ref": "E-401",
+      "status": "hidden",
+      "pp": "b68bcd35be9a851c",
+      "xc": 1,
+      "xe": 1
+    },
+    {
       "name": "Tigist Adamu Teshoma",
       "nat": "n4",
       "file": "cvs/ethiopia/TIGIST ADAMU TESHOMA CHRIS.pdf",
