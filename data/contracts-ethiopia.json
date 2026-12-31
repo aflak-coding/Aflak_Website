@@ -1,6 +1,21 @@
 {
   "cvs": [
     {
+      "name": "Tigist Adamu Teshoma",
+      "nat": "n4",
+      "file": "cvs/ethiopia/TIGIST ADAMU TESHOMA CHRIS.pdf",
+      "photo": "/cvs/photos/ethiopia-tigist-adamu-teshoma-chris-b.jpg",
+      "job": "svc1",
+      "age": 25,
+      "rel": "o",
+      "st": "s",
+      "exp": "new",
+      "ref": "E-398",
+      "status": "hidden",
+      "pp": "9e39939a4bbd5952",
+      "xd": 1
+    },
+    {
       "name": "Birtukan Asen Yesuf",
       "nat": "n4",
       "file": "cvs/ethiopia/BIRTUKAN ASEN YESUF.pdf",
