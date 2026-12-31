@@ -3163,21 +3163,6 @@
       "xd": 1
     },
     {
-      "name": "Birtukan Asen Yesuf",
-      "nat": "n4",
-      "file": "cvs/ethiopia/BIRTUKAN ASEN YESUF.pdf",
-      "photo": "/cvs/photos/ethiopia-birtukan-asen-yesuf-b.jpg",
-      "job": "svc1",
-      "age": 24,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-354",
-      "status": "hidden",
-      "pp": "a62e453f828301bd",
-      "xd": 1
-    },
-    {
       "name": "Halima Seid Ali",
       "nat": "n4",
       "file": "cvs/ethiopia/HALIMA SEID ALI.pdf",
@@ -3840,21 +3825,6 @@
       "xd": 1
     },
     {
-      "name": "Halima Assen Mohammed",
-      "nat": "n4",
-      "file": "cvs/ethiopia/HALIMA ASSEN MOHAMMED .pdf",
-      "photo": "/cvs/photos/ethiopia-halima-assen-mohammed-b.jpg",
-      "job": "svc1",
-      "age": 24,
-      "rel": "m",
-      "st": "s",
-      "exp": "new",
-      "ref": "E-408",
-      "status": "hidden",
-      "pp": "3993d555ff98f259",
-      "xd": 1
-    },
-    {
       "name": "Jemila Gelato Fate",
       "nat": "n4",
       "file": "cvs/ethiopia/JEMILA  GELATO  FATE.pdf",
@@ -4396,22 +4366,6 @@
       "status": "available",
       "pp": "fb5d8e5e5fab559b",
       "xd": 1
-    },
-    {
-      "name": "Toyba Seid Yimer",
-      "nat": "n4",
-      "file": "cvs/ethiopia/TOYBA  SEID  YIMER.pdf",
-      "photo": "/cvs/photos/ethiopia-toyba-seid-yimer-b.jpg",
-      "job": "svc1",
-      "age": 24,
-      "rel": "m",
-      "st": "s",
-      "exp": "prev",
-      "ref": "E-447",
-      "status": "hidden",
-      "pp": "923bbf117230d087",
-      "xc": 1,
-      "xe": 1
     },
     {
       "name": "Yadashi Dereje Garoma",
