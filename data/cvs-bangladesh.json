@@ -838,7 +838,9 @@
       "exp": "prev",
       "status": "available",
       "file": "cvs/bangladesh/A07303900 A.pdf",
-      "photo": "cvs/photos/bangladesh-a07303900-a-b.jpg"
+      "photo": "cvs/photos/bangladesh-a07303900-a-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n2",
@@ -851,7 +853,9 @@
       "exp": "prev",
       "status": "available",
       "file": "cvs/bangladesh/A20153317 A.pdf",
-      "photo": "cvs/photos/bangladesh-a20153317-a-b.jpg"
+      "photo": "cvs/photos/bangladesh-a20153317-a-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n2",
@@ -864,7 +868,9 @@
       "exp": "prev",
       "status": "available",
       "file": "cvs/bangladesh/A22793574 A.pdf",
-      "photo": "cvs/photos/bangladesh-a22793574-a-b.jpg"
+      "photo": "cvs/photos/bangladesh-a22793574-a-b.jpg",
+      "xc": 1,
+      "xe": 1
     }
   ]
 }
