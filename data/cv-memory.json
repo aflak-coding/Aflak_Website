@@ -140,11 +140,6 @@
    "ref": "E-189",
    "pp": "59937833973a6b9f"
   },
-  "0fe1359c28e9e11fae24764b0cda018f94b28569eef65f0f24642a28e7a04553": {
-   "file": "cvs/bangladesh/A07303900 A.pdf",
-   "name": "Akhi Akter",
-   "ref": "B-162"
-  },
   "10f39ce9004841efe08ec7cf3f011eedb36641ab5b1ed034d631e9619ad6efb4": {
    "file": "cvs/bangladesh/a20669500-a-1029.pdf",
    "name": "Shahana",
@@ -2742,6 +2737,12 @@
    "name": "Aklima",
    "ref": "B-137",
    "deleted": "2026-12-24"
+  },
+  "0fe1359c28e9e11fae24764b0cda018f94b28569eef65f0f24642a28e7a04553": {
+   "file": "cvs/bangladesh/A07303900 A.pdf",
+   "name": "Akhi Akter",
+   "ref": "B-162",
+   "deleted": "2026-12-31"
   },
   "1385e777f78d46e63f1cf28f18dfc05034bdf9d73ec2fc7e133e8e9e79b8fcdd": {
    "file": "cvs/philippines/whatsapp-image-2026-11-02-at-41331-pm.pdf",

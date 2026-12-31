@@ -4379,7 +4379,8 @@
       "status": "available",
       "pp": "a8419ccd7a48300e",
       "file": "cvs/ethiopia/MEKIDAS MESELE MAGULO CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-mekidas-mesele-magulo-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-mekidas-mesele-magulo-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4393,7 +4394,8 @@
       "status": "available",
       "pp": "fb232d6f7fe152de",
       "file": "cvs/ethiopia/MESERET MARKOS BOKE CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-meseret-markos-boke-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-meseret-markos-boke-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4407,7 +4409,8 @@
       "status": "available",
       "pp": "01ce8ca29a96a5d6",
       "file": "cvs/ethiopia/MISRACH LEGESSE MAGULO CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-misrach-legesse-magulo-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-misrach-legesse-magulo-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4421,7 +4424,8 @@
       "status": "available",
       "pp": "c1f6a47cb8232381",
       "file": "cvs/ethiopia/SEADA EBRAHIM OUSMAN.pdf",
-      "photo": "cvs/photos/ethiopia-seada-ebrahim-ousman-b.jpg"
+      "photo": "cvs/photos/ethiopia-seada-ebrahim-ousman-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4435,7 +4439,8 @@
       "status": "available",
       "pp": "0ea1059f525bc723",
       "file": "cvs/ethiopia/TANASH DEMSE HASENA  CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-tanash-demse-hasena-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-tanash-demse-hasena-chris-b.jpg",
+      "xd": 1
     }
   ]
 }
