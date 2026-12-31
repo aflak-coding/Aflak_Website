@@ -1487,7 +1487,7 @@
       "st": "m",
       "exp": "new",
       "ref": "E-213",
-      "status": "available",
+      "status": "reserved",
       "pp": "9fcc0db81a10af2c",
       "xd": 1
     },
@@ -3716,6 +3716,22 @@
       "status": "available",
       "pp": "a29cbd215b79380b",
       "xd": 1
+    },
+    {
+      "name": "Zinet Ebrahim Asen",
+      "nat": "n4",
+      "file": "cvs/ethiopia/ZINET  EBRAHIM  ASEN.pdf",
+      "photo": "/cvs/photos/ethiopia-zinet-ebrahim-asen-b.jpg",
+      "job": "svc1",
+      "age": 30,
+      "rel": "m",
+      "st": "s",
+      "exp": "prev",
+      "ref": "E-401",
+      "status": "hidden",
+      "pp": "b68bcd35be9a851c",
+      "xc": 1,
+      "xe": 1
     },
     {
       "name": "Mekdes Abate Semaw",
