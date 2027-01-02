@@ -4438,7 +4438,9 @@
       "status": "available",
       "pp": "57922589737f0672",
       "file": "cvs/ethiopia/AGER  KEBEDE  ABATE (1).pdf",
-      "photo": "cvs/photos/ethiopia-ager-kebede-abate-1-b.jpg"
+      "photo": "cvs/photos/ethiopia-ager-kebede-abate-1-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n4",
@@ -4452,7 +4454,8 @@
       "status": "available",
       "pp": "d7dd326d90bc2ef7",
       "file": "cvs/ethiopia/ALEMITU BURUSA GELGELU         .pdf",
-      "photo": "cvs/photos/ethiopia-alemitu-burusa-gelgelu-b.jpg"
+      "photo": "cvs/photos/ethiopia-alemitu-burusa-gelgelu-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4466,7 +4469,8 @@
       "status": "available",
       "pp": "4b9ff8e4b7f7a7a9",
       "file": "cvs/ethiopia/ALIMA ESMAN GUDETA .pdf",
-      "photo": "cvs/photos/ethiopia-alima-esman-gudeta-b.jpg"
+      "photo": "cvs/photos/ethiopia-alima-esman-gudeta-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4480,7 +4484,8 @@
       "status": "available",
       "pp": "a085685997af4202",
       "file": "cvs/ethiopia/AMINA ZINZB ABAGOJEM       .pdf",
-      "photo": "cvs/photos/ethiopia-amina-zinzb-abagojem-b.jpg"
+      "photo": "cvs/photos/ethiopia-amina-zinzb-abagojem-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4494,7 +4499,9 @@
       "status": "available",
       "pp": "b1bd4dd2b46f311f",
       "file": "cvs/ethiopia/ASTER TEREFE GARE  EXPER CHRI (1).pdf",
-      "photo": "cvs/photos/ethiopia-aster-terefe-gare-exper-chri-1-b.jpg"
+      "photo": "cvs/photos/ethiopia-aster-terefe-gare-exper-chri-1-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n4",
@@ -4508,7 +4515,8 @@
       "status": "available",
       "pp": "ca7b7a82964599f0",
       "file": "cvs/ethiopia/BETELEM KEBEDE ALEMU CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-betelem-kebede-alemu-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-betelem-kebede-alemu-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4522,7 +4530,8 @@
       "status": "available",
       "pp": "88bfff5c93b24ac2",
       "file": "cvs/ethiopia/BETELHEM KASSANEW MERA  CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-betelhem-kassanew-mera-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-betelhem-kassanew-mera-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4536,7 +4545,8 @@
       "status": "available",
       "pp": "a9d38b4a6aafe4ac",
       "file": "cvs/ethiopia/DURETI  DUBE  BEDANE.pdf",
-      "photo": "cvs/photos/ethiopia-dureti-dube-bedane-b.jpg"
+      "photo": "cvs/photos/ethiopia-dureti-dube-bedane-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4550,7 +4560,8 @@
       "status": "available",
       "pp": "587baac573b9d21f",
       "file": "cvs/ethiopia/EMAN  ADISU  YIMAM.pdf",
-      "photo": "cvs/photos/ethiopia-eman-adisu-yimam-b.jpg"
+      "photo": "cvs/photos/ethiopia-eman-adisu-yimam-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4564,7 +4575,8 @@
       "status": "available",
       "pp": "f17954a9c5ae4a3a",
       "file": "cvs/ethiopia/GENET YIHDEGO GEBREHIWOT CHRIS.pdf",
-      "photo": "cvs/photos/ethiopia-genet-yihdego-gebrehiwot-chris-b.jpg"
+      "photo": "cvs/photos/ethiopia-genet-yihdego-gebrehiwot-chris-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4577,7 +4589,8 @@
       "exp": "new",
       "status": "available",
       "file": "cvs/ethiopia/HIWOT  BEREHANE  BELAYGEBAW (1).pdf",
-      "photo": "cvs/photos/ethiopia-hiwot-berehane-belaygebaw-1-b.jpg"
+      "photo": "cvs/photos/ethiopia-hiwot-berehane-belaygebaw-1-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4591,7 +4604,8 @@
       "status": "available",
       "pp": "6f938ad9c6259e22",
       "file": "cvs/ethiopia/KONJITU  BEYENE  OLA.pdf",
-      "photo": "cvs/photos/ethiopia-konjitu-beyene-ola-b.jpg"
+      "photo": "cvs/photos/ethiopia-konjitu-beyene-ola-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4605,7 +4619,8 @@
       "status": "available",
       "pp": "092d6af9b4cbaf58",
       "file": "cvs/ethiopia/MEKDES  TSEGAW  AYELE (1).pdf",
-      "photo": "cvs/photos/ethiopia-mekdes-tsegaw-ayele-1-b.jpg"
+      "photo": "cvs/photos/ethiopia-mekdes-tsegaw-ayele-1-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4619,7 +4634,8 @@
       "status": "available",
       "pp": "347eb51248b4957d",
       "file": "cvs/ethiopia/MIHRET  ABERA  HIRA (1).pdf",
-      "photo": "cvs/photos/ethiopia-mihret-abera-hira-1-b.jpg"
+      "photo": "cvs/photos/ethiopia-mihret-abera-hira-1-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4633,7 +4649,8 @@
       "status": "available",
       "pp": "cf48a2a2150c6c7c",
       "file": "cvs/ethiopia/MIHRET  ABERA  HIRA.pdf",
-      "photo": "cvs/photos/ethiopia-mihret-abera-hira-b.jpg"
+      "photo": "cvs/photos/ethiopia-mihret-abera-hira-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4647,7 +4664,8 @@
       "status": "available",
       "pp": "e1fee0b82c1c2e96",
       "file": "cvs/ethiopia/NETSANET  SOLOMON  KAHSAY.pdf",
-      "photo": "cvs/photos/ethiopia-netsanet-solomon-kahsay-b.jpg"
+      "photo": "cvs/photos/ethiopia-netsanet-solomon-kahsay-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4661,7 +4679,8 @@
       "status": "available",
       "pp": "6b7dc1e8383036c6",
       "file": "cvs/ethiopia/RADIYA FEYISA  DUBE.pdf",
-      "photo": "cvs/photos/ethiopia-radiya-feyisa-dube-b.jpg"
+      "photo": "cvs/photos/ethiopia-radiya-feyisa-dube-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4675,7 +4694,8 @@
       "status": "available",
       "pp": "a3eb48913a9f80c2",
       "file": "cvs/ethiopia/SADIYA  AHMADIN  HABIB.pdf",
-      "photo": "cvs/photos/ethiopia-sadiya-ahmadin-habib-b.jpg"
+      "photo": "cvs/photos/ethiopia-sadiya-ahmadin-habib-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4689,7 +4709,8 @@
       "status": "available",
       "pp": "f063a5b2e81a9b7f",
       "file": "cvs/ethiopia/SEADA  ABDU  HUSSEN (1).pdf",
-      "photo": "cvs/photos/ethiopia-seada-abdu-hussen-1-b.jpg"
+      "photo": "cvs/photos/ethiopia-seada-abdu-hussen-1-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4703,7 +4724,8 @@
       "status": "available",
       "pp": "5204037619d942e9",
       "file": "cvs/ethiopia/SEBL  ASEFA  YIMER.pdf",
-      "photo": "cvs/photos/ethiopia-sebl-asefa-yimer-b.jpg"
+      "photo": "cvs/photos/ethiopia-sebl-asefa-yimer-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4717,7 +4739,8 @@
       "status": "available",
       "pp": "9bc58d36910f987a",
       "file": "cvs/ethiopia/SEMIRA MUHAMMED HUSSEN.pdf",
-      "photo": "cvs/photos/ethiopia-semira-muhammed-hussen-b.jpg"
+      "photo": "cvs/photos/ethiopia-semira-muhammed-hussen-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4731,7 +4754,8 @@
       "status": "available",
       "pp": "f34fc8ea98ec6a21",
       "file": "cvs/ethiopia/TIGIST  YEMANE  MERSU.pdf",
-      "photo": "cvs/photos/ethiopia-tigist-yemane-mersu-b.jpg"
+      "photo": "cvs/photos/ethiopia-tigist-yemane-mersu-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4745,7 +4769,8 @@
       "status": "available",
       "pp": "25d29c32f6cb098b",
       "file": "cvs/ethiopia/ZARA  MOHAMMED  WEDESO.pdf",
-      "photo": "cvs/photos/ethiopia-zara-mohammed-wedeso-b.jpg"
+      "photo": "cvs/photos/ethiopia-zara-mohammed-wedeso-b.jpg",
+      "xd": 1
     },
     {
       "nat": "n4",
@@ -4759,7 +4784,9 @@
       "status": "available",
       "pp": "c5023d80236035e0",
       "file": "cvs/ethiopia/ZEBIBA ASSEN KEBEDE EXPE.pdf",
-      "photo": "cvs/photos/ethiopia-zebiba-assen-kebede-expe-b.jpg"
+      "photo": "cvs/photos/ethiopia-zebiba-assen-kebede-expe-b.jpg",
+      "xc": 1,
+      "xe": 1
     },
     {
       "nat": "n4",
@@ -4773,7 +4800,8 @@
       "status": "available",
       "pp": "4ae4d131417d9ce4",
       "file": "cvs/ethiopia/ZEHARA YIMER HUSSEN    .pdf",
-      "photo": "cvs/photos/ethiopia-zehara-yimer-hussen-b.jpg"
+      "photo": "cvs/photos/ethiopia-zehara-yimer-hussen-b.jpg",
+      "xd": 1
     }
   ]
 }
